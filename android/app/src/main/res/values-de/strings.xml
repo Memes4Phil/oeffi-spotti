@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Öffi-Spotti</string>
+
+    <!-- Notification channels -->
+    <string name="channel_watch_status">Watch-Modus Status</string>
+    <string name="channel_alerts">Störungsmeldungen</string>
+    <string name="channel_health">App-Zustand</string>
+
+    <!-- Sources: names as the operators write them -->
+    <string name="source_wl">Wiener Linien</string>
+    <string name="source_oebb">ÖBB</string>
+    <string name="source_wl_short">WL</string>
+    <string name="source_oebb_short">ÖBB</string>
+
+    <!-- Status notification of watch mode -->
+    <string name="watch_title">Watch-Modus</string>
+    <string name="watch_stop">Stopp</string>
+    <string name="status_until">bis %1$s</string>
+    <string name="status_starting">startet …</string>
+    <string name="status_offline">kein Netz</string>
+    <string name="status_ok">%1$s ok</string>
+    <string name="status_no_data_since">%1$s keine Daten seit %2$s</string>
+    <string name="status_no_data_yet">%1$s noch keine Daten</string>
+    <string name="status_no_answer">keine Antwort</string>
+    <string name="status_next_attempt">nächster Versuch %1$s</string>
+    <string name="status_new">%1$d neu</string>
+
+    <!-- Alerts -->
+    <string name="alert_summary">%1$d neue Meldungen</string>
+
+    <!-- Health -->
+    <string name="health_refused_title">Watch-Modus nicht gestartet</string>
+    <string name="health_refused_text">Tippen, um die App zu öffnen und ihn zu starten.</string>
+
+    <!-- Main screen -->
+    <string name="ui_status_title">Status</string>
+    <string name="ui_mode_idle">Nicht aktiv</string>
+    <string name="ui_mode_watching">Aktiv bis %1$s</string>
+    <string name="ui_mode_suppressed">Gestoppt: kein automatischer Start vor %1$s</string>
+    <string name="ui_mode_refused">Android hat den Start des Watch-Modus verweigert. Start tippen.</string>
+    <string name="ui_window_none">Kein automatischer Start</string>
+    <string name="ui_window_value">Automatischer Start täglich %1$s–%2$s</string>
+    <string name="ui_src_no_data_yet">Noch keine Daten</string>
+    <string name="ui_src_ok">OK um %1$s · Einträge: %2$d</string>
+    <string name="ui_src_stale">Keine aktuellen Daten · letzte Daten %1$s · Einträge: %2$d</string>
+    <string name="ui_src_refused">Abgelehnt (%1$s) um %2$s</string>
+    <string name="ui_src_no_answer">Keine Antwort (%1$s) um %2$s</string>
+    <string name="ui_src_last_ok">Letzte Daten %1$s · Einträge: %2$d</string>
+    <string name="ui_src_never_ok">Keine Daten</string>
+    <string name="ui_src_next">Nächste Anfrage ab %1$s</string>
+    <string name="ui_start">Watch-Modus starten (2 h)</string>
+    <string name="ui_stop">Stopp</string>
+    <string name="ui_window_clear">Entfernen</string>
+    <string name="ui_test_title">Testfenster</string>
+    <string name="ui_test_in">Beginn in (min)</string>
+    <string name="ui_test_for">Dauer (min)</string>
+    <string name="ui_test_hint">Startet den Watch-Modus täglich zu dieser Zeit, bis das Fenster entfernt wird.</string>
+    <string name="ui_test_invalid">Beginn in 0–1439 min, Dauer 1–1439 min.</string>
+    <string name="ui_test_set">Testfenster setzen</string>
+    <string name="ui_banner_notif">Benachrichtigungen sind aus: keine Meldungen und keine Statuszeile.</string>
+    <string name="ui_banner_notif_fix">Benachrichtigungen erlauben</string>
+    <string name="ui_banner_battery">Akku-Optimierung ist aktiv: Der Watch-Modus startet eventuell nicht oder endet im Standby.</string>
+    <string name="ui_banner_battery_fix">App ausnehmen</string>
+    <string name="ui_attribution_oebb">ÖBB-Meldungen: Quelle ÖBB</string>
+    <string name="ui_version">Version %1$s</string>
+</resources>

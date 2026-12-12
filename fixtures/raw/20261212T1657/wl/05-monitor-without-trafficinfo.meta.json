@@ -1,0 +1,16 @@
+{
+  "requestedAt": "2026-12-12T15:58:10.120Z",
+  "request": {
+    "url": "https://www.wienerlinien.at/ogd_realtime/monitor?stopId=293"
+  },
+  "status": 200,
+  "ms": 175,
+  "bytes": 2953,
+  "headers": {
+    "content-type": "application/json;charset=UTF-8",
+    "content-length": "2953",
+    "connection": "keep-alive",
+    "date": "Sat, 12 Dec 2026 15:58:10 GMT",
+    "server-timing": "dtSInfo;desc=\"1\""
+  }
+}

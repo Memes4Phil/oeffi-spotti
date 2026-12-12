@@ -1,0 +1,20 @@
+--- Wiener Linien
+wl/01-version.json: HTTP 200, 989 bytes, 222 ms | content-type=application/json;charset=UTF-8
+    version payload: {"versions":[{"comingSoon":{"version":"V1.7.0","releaseDate":"2026-10-19","info":"Hier werden wir Ihnen in Zukunft eine Vorschau neuer, zukünftiger Entwicklungen geben"}},{"current":{"version":"V1.6.0","releaseDate":"2026-10-19","info":"XML-Response entfernt\r\nNeue Parameter:\r\n.) monitor:\r\no tr
+wl/02-trafficInfoList-default.json: HTTP 200, 44545 bytes, 270 ms | content-type=application/json;charset=UTF-8
+    default list: 87 items, by category {"1":8,"2":4,"3":75}
+    serverTime 2026-12-12T16:57:21.000+0100
+wl/03-trafficInfoList-all4.json: HTTP 200, 63266 bytes, 366 ms | content-type=application/json;charset=UTF-8
+    four-name list: 113 items, by category {"1":8,"2":4,"3":75,"4":26}
+    stoerunglang status: {"active":4}
+    monitor stops: 293 (fallback) and 4201
+wl/04-monitor-with-trafficinfo.json: HTTP 200, 9995 bytes, 171 ms | content-type=application/json;charset=UTF-8
+    monitor (two stopIds): 2 monitors, 0 embedded trafficInfos
+wl/05-monitor-without-trafficinfo.json: HTTP 200, 2953 bytes, 175 ms | content-type=application/json;charset=UTF-8
+    monitor without activateTrafficInfo: trafficInfos absent
+wl/06-newsList.json: HTTP 200, 157323 bytes, 610 ms | content-type=application/json;charset=UTF-8
+    newsList: 75 items, by category {"13296":48,"-1":27}
+wl/07-trafficInfo-single.json: HTTP 200, 113 bytes, 175 ms | content-type=application/json;charset=UTF-8
+    single trafficInfo I20261212-0022: {"data":{"trafficInfos":[]},"message":{"value":"OK","messageCode":1,"serverTime":"2026-12-12T16:58:43.000+0100"}}
+wl/08-news-single.json: HTTP 200, 147 bytes, 162 ms | content-type=application/json;charset=UTF-8
+    single news ftazW_352: {"data":{"pois":[],"poiCategories":[],"poiCategoryGroups":[]},"message":{"value":"OK","messageCode":1,"serverTime":"2026-12-12T16:58:59.000+0100"}}

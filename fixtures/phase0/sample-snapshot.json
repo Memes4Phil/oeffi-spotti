@@ -1,0 +1,189 @@
+{
+  "generatedAt": "2026-12-12T15:57:38.000Z",
+  "source": "Wiener Linien",
+  "attribution": "Datenquelle: Stadt Wien – data.wien.gv.at",
+  "license": "CC BY 4.0",
+  "items": [
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 60,
+      "alertCause": "heavy traffic",
+      "reasonId": 46,
+      "reasonName": "Verkehrsüberlastung",
+      "name": "I20261212-0022",
+      "parentName": "I20261212-0022",
+      "priority": "1",
+      "owner": "WL",
+      "title": "O: Verkehrsüberlastung",
+      "description": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+      "descriptionHTML": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Verkehrsüberlastung.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "O: Verkehrsüberlastung",
+            "descriptionPlain": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+            "descriptionHtml": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Verkehrsüberlastung.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-12T14:34:00.000+0100",
+        "created": "2026-12-12T14:35:00.000+0100",
+        "lastUpdate": "2026-12-12T14:35:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "O": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "O"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 170,
+          "lineName": "O",
+          "vehicleType": "ptTram"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 77,
+      "alertCause": "accident",
+      "reasonId": 12,
+      "reasonName": "Verkehrsunfall",
+      "name": "I20261212-0030",
+      "parentName": "I20261212-0030",
+      "priority": "1",
+      "owner": "WL",
+      "title": "1: Verkehrsunfall",
+      "description": "Linie 1: Fahrtbehinderung in Richtung Stefan-Fadinger-Platz. Voraussichtliche Dauer: 17:15 Uhr. Grund: Verkehrsunfall im Bereich Schwedenplatz.",
+      "descriptionHTML": "<p><strong>Linie 1:</strong><br>Fahrtbehinderung in Richtung Stefan-Fadinger-Platz.</p><p>Voraussichtliche Dauer: 17:15 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Schwedenplatz.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "1: Verkehrsunfall",
+            "descriptionPlain": "Linie 1: Fahrtbehinderung in Richtung Stefan-Fadinger-Platz. Voraussichtliche Dauer: 17:15 Uhr. Grund: Verkehrsunfall im Bereich Schwedenplatz.",
+            "descriptionHtml": "<p><strong>Linie 1:</strong><br>Fahrtbehinderung in Richtung Stefan-Fadinger-Platz.</p><p>Voraussichtliche Dauer: 17:15 Uhr.</p><p>Grund: Verkehrsunfall im Bereich Schwedenplatz.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-12T16:51:00.000+0100",
+        "created": "2026-12-12T16:52:00.000+0100",
+        "lastUpdate": "2026-12-12T16:52:00.000+0100"
+      },
+      "location": "Schwedenplatz",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "1": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "1"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 101,
+          "lineName": "1",
+          "vehicleType": "ptTram"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 122,
+      "alertCause": "demonstration",
+      "reasonId": 22,
+      "reasonName": "Demonstration",
+      "name": "I20261212-0020-F01",
+      "parentName": "I20261212-0020",
+      "priority": "1",
+      "owner": "WL",
+      "title": "71: Demonstration",
+      "description": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "71: Demonstration",
+            "descriptionPlain": "Linie 71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-12T13:56:00.000+0100",
+        "resume": "2026-12-12T15:06:00.000+0100",
+        "created": "2026-12-12T15:06:00.000+0100",
+        "lastUpdate": "2026-12-12T15:06:00.000+0100"
+      },
+      "location": "Schwarzenbergplatz",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "71": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "71"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 171,
+          "lineName": "71",
+          "vehicleType": "ptTram"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 71,
+      "alertCause": "vehicle on the line",
+      "reasonId": 25,
+      "reasonName": "Falschparker",
+      "name": "I20261212-0029-F01",
+      "parentName": "I20261212-0029",
+      "priority": "1",
+      "owner": "WL",
+      "title": "31: Falschparker",
+      "description": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "31: Falschparker",
+            "descriptionPlain": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-12T16:15:00.000+0100",
+        "end": "2026-12-12T17:09:00.000+0100",
+        "created": "2026-12-12T16:20:00.000+0100",
+        "lastUpdate": "2026-12-12T16:36:00.000+0100"
+      },
+      "location": "Klosterneuburger Straße 7",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "31": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "31"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 131,
+          "lineName": "31",
+          "vehicleType": "ptTram"
+        }
+      ]
+    }
+  ]
+}

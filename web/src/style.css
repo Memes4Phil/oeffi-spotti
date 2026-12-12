@@ -1,0 +1,77 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+  line-height: 1.4;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 48rem;
+  padding: 1rem;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+h1 {
+  font-size: 1.4rem;
+}
+
+h2 {
+  font-size: 1.05rem;
+  margin: 1.5rem 0 0.4rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+input,
+textarea {
+  box-sizing: border-box;
+  width: 100%;
+  font: 0.85rem ui-monospace, monospace;
+  padding: 0.4rem;
+}
+
+button {
+  font: inherit;
+  padding: 0.5rem 1rem;
+  margin-top: 0.75rem;
+}
+
+#run {
+  font-weight: 600;
+}
+
+.result {
+  font: 0.85rem ui-monospace, monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.ok {
+  color: #1a7f37;
+  font-weight: 600;
+}
+
+.fail {
+  color: #c8102e;
+  font-weight: 600;
+}
+
+.note {
+  font-style: italic;
+}
+
+footer {
+  margin-top: 2rem;
+  font-size: 0.85rem;
+  opacity: 0.85;
+}

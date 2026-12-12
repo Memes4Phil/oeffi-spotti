@@ -1,0 +1,29 @@
+# Local-only material: never commit
+.local/
+seed.local.json
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# OEBB responses are not licensed for republishing; kept local until decided
+fixtures/raw/*/oebb/
+oebb/
+
+# Pulled from the phone: evidence logs and raw response bodies stay local, wherever they are put
+*.jsonl
+/raw/
+*-refused_*
+
+# Build output and caches
+node_modules/
+dist/
+build/
+.gradle/
+.kotlin/
+*.apk
+*.aab
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

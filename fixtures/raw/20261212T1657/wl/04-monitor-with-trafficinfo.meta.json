@@ -1,0 +1,16 @@
+{
+  "requestedAt": "2026-12-12T15:57:53.941Z",
+  "request": {
+    "url": "https://www.wienerlinien.at/ogd_realtime/monitor?stopId=293&stopId=4201&activateTrafficInfo=stoerunglang&activateTrafficInfo=stoerungkurz&activateTrafficInfo=aufzugsinfo"
+  },
+  "status": 200,
+  "ms": 171,
+  "bytes": 9995,
+  "headers": {
+    "content-type": "application/json;charset=UTF-8",
+    "content-length": "9995",
+    "connection": "keep-alive",
+    "date": "Sat, 12 Dec 2026 15:57:54 GMT",
+    "server-timing": "dtSInfo;desc=\"1\""
+  }
+}

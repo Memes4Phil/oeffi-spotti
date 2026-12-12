@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Öffi-Spotti</string>
+
+    <!-- Notification channels -->
+    <string name="channel_watch_status">Watch mode status</string>
+    <string name="channel_alerts">Disruption alerts</string>
+    <string name="channel_health">App health</string>
+
+    <!-- Sources: names as the operators write them -->
+    <string name="source_wl">Wiener Linien</string>
+    <string name="source_oebb">ÖBB</string>
+    <string name="source_wl_short">WL</string>
+    <string name="source_oebb_short">ÖBB</string>
+
+    <!-- Status notification of watch mode -->
+    <string name="watch_title">Watch mode</string>
+    <string name="watch_stop">Stop</string>
+    <string name="status_until">until %1$s</string>
+    <string name="status_starting">starting…</string>
+    <string name="status_offline">no network</string>
+    <string name="status_ok">%1$s ok</string>
+    <string name="status_no_data_since">%1$s no data since %2$s</string>
+    <string name="status_no_data_yet">%1$s no data yet</string>
+    <string name="status_no_answer">no answer</string>
+    <string name="status_next_attempt">next attempt %1$s</string>
+    <string name="status_new">%1$d new</string>
+
+    <!-- Alerts -->
+    <string name="alert_summary">%1$d new messages</string>
+
+    <!-- Health -->
+    <string name="health_refused_title">Watch mode did not start</string>
+    <string name="health_refused_text">Tap to open the app and start it.</string>
+
+    <!-- Main screen -->
+    <string name="ui_status_title">Status</string>
+    <string name="ui_mode_idle">Not watching</string>
+    <string name="ui_mode_watching">Watching until %1$s</string>
+    <string name="ui_mode_suppressed">Stopped: no automatic start before %1$s</string>
+    <string name="ui_mode_refused">Android refused to start watch mode. Tap Start.</string>
+    <string name="ui_window_none">No automatic start set</string>
+    <string name="ui_window_value">Automatic start daily %1$s–%2$s</string>
+    <string name="ui_src_no_data_yet">No data yet</string>
+    <string name="ui_src_ok">OK at %1$s · entries: %2$d</string>
+    <string name="ui_src_stale">No current data · last data %1$s · entries: %2$d</string>
+    <string name="ui_src_refused">Refused (%1$s) at %2$s</string>
+    <string name="ui_src_no_answer">No answer (%1$s) at %2$s</string>
+    <string name="ui_src_last_ok">Last data %1$s · entries: %2$d</string>
+    <string name="ui_src_never_ok">No data</string>
+    <string name="ui_src_next">Next request from %1$s</string>
+    <string name="ui_start">Start watch (2 h)</string>
+    <string name="ui_stop">Stop</string>
+    <string name="ui_window_clear">Remove</string>
+    <string name="ui_test_title">Test window</string>
+    <string name="ui_test_in">Start in (min)</string>
+    <string name="ui_test_for">Duration (min)</string>
+    <string name="ui_test_hint">Starts watch mode at that time every day until removed.</string>
+    <string name="ui_test_invalid">Start in 0–1439 min, duration 1–1439 min.</string>
+    <string name="ui_test_set">Set test window</string>
+    <string name="ui_banner_notif">Notifications are off: no alerts and no status line.</string>
+    <string name="ui_banner_notif_fix">Allow notifications</string>
+    <string name="ui_banner_battery">Battery optimisation is on: watch mode may not start or may stop in standby.</string>
+    <string name="ui_banner_battery_fix">Exempt the app</string>
+    <!-- Licence attribution of the Wiener Linien open data: fixed German wording in every language. -->
+    <string name="ui_attribution_wl" translatable="false">Datenquelle: Stadt Wien – data.wien.gv.at</string>
+    <string name="ui_attribution_oebb">ÖBB messages: source ÖBB</string>
+    <string name="ui_version">Version %1$s</string>
+</resources>

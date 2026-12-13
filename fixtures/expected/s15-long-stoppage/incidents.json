@@ -1,0 +1,535 @@
+[
+  {
+    "id": "wl:kurz:175:bf94f28b16b6@20261213T090000Z",
+    "key": "wl:kurz:175:bf94f28b16b6",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "UNKNOWN_CAUSE",
+    "causeRaw": null,
+    "effect": "NO_SERVICE",
+    "effectRule": "kein_betrieb",
+    "severity": "SEVERE",
+    "title": "75: Störung",
+    "lines": [
+      {
+        "id": 175,
+        "name": "75",
+        "type": null
+      }
+    ],
+    "stops": [
+      9501,
+      9502
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T10:00:05.000+01:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": null,
+      "body": "Störung\nKein Betrieb zwischen Musterplatz und Beispielgasse",
+      "headRawId": "R9501-175"
+    },
+    "parts": [
+      {
+        "id": "wl:kurz:175:bf94f28b16b6@20261213T090000Z",
+        "key": "wl:kurz:175:bf94f28b16b6",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:00:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": "75",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Störung\nKein Betrieb zwischen Musterplatz und Beispielgasse",
+          "headRawId": "R9501-175"
+        },
+        "category": "DISRUPTION",
+        "effect": "NO_SERVICE",
+        "effectRule": "kein_betrieb",
+        "severity": "SEVERE",
+        "stops": [
+          9501,
+          9502
+        ],
+        "copies": 2,
+        "statedStart": "2026-12-13T10:00:05.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:00:00.000+01:00",
+        "lastSeen": "2026-12-13T23:00:00.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9501-175",
+        "part": "wl:kurz:175:bf94f28b16b6",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:00.000+01:00",
+        "lastSeen": "2026-12-13T23:00:00.000+01:00",
+        "present": true
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9502-175",
+        "part": "wl:kurz:175:bf94f28b16b6",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:00.000+01:00",
+        "lastSeen": "2026-12-13T23:00:00.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T10:00:05.000+01:00",
+      "sourceCreated": null,
+      "firstSeen": "2026-12-13T10:00:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-13T09:40:00.000+01:00",
+      "pollGapMs": 1200000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T10:00:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:00:00.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:kurz:176:f0f176679c99@20261213T090000Z",
+    "key": "wl:kurz:176:f0f176679c99",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "DEMONSTRATION",
+    "causeRaw": null,
+    "effect": "DETOUR",
+    "effectRule": "umleitung",
+    "severity": "WARNING",
+    "title": "76: Demonstration",
+    "lines": [
+      {
+        "id": 176,
+        "name": "76",
+        "type": null
+      }
+    ],
+    "stops": [
+      9601
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T10:00:00.000+01:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": "2026-12-13T23:30:00.000+01:00",
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": null,
+      "body": "Demonstration\nUmleitung über Testgasse",
+      "headRawId": "R9601-176"
+    },
+    "parts": [
+      {
+        "id": "wl:kurz:176:f0f176679c99@20261213T090000Z",
+        "key": "wl:kurz:176:f0f176679c99",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:00:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": "76",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Demonstration\nUmleitung über Testgasse",
+          "headRawId": "R9601-176"
+        },
+        "category": "DISRUPTION",
+        "effect": "DETOUR",
+        "effectRule": "umleitung",
+        "severity": "WARNING",
+        "stops": [
+          9601
+        ],
+        "copies": 1,
+        "statedStart": "2026-12-13T10:00:00.000+01:00",
+        "displayUntil": "2026-12-13T23:30:00.000+01:00",
+        "firstSeen": "2026-12-13T10:00:00.000+01:00",
+        "lastSeen": "2026-12-13T23:00:00.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9601-176",
+        "part": "wl:kurz:176:f0f176679c99",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:00.000+01:00",
+        "lastSeen": "2026-12-13T23:00:00.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T10:00:00.000+01:00",
+      "sourceCreated": null,
+      "firstSeen": "2026-12-13T10:00:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-13T09:40:00.000+01:00",
+      "pollGapMs": 1200000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T10:00:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:00:00.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:kurz:177:0c6ed0199185@20261213T090000Z",
+    "key": "wl:kurz:177:0c6ed0199185",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "WORKS",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "UNKNOWN_CAUSE",
+    "causeRaw": null,
+    "effect": "MODIFIED_SERVICE",
+    "effectRule": "kein_halt",
+    "severity": "WARNING",
+    "title": "77: Haltestelle Testgasse",
+    "lines": [
+      {
+        "id": 177,
+        "name": "77",
+        "type": null
+      }
+    ],
+    "stops": [
+      9701
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T10:00:00.000+01:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": "2026-12-13T23:59:00.000+01:00",
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": null,
+      "body": "Kein Halt\nHaltestelle Testgasse",
+      "headRawId": "R9701-177"
+    },
+    "parts": [
+      {
+        "id": "wl:kurz:177:0c6ed0199185@20261213T090000Z",
+        "key": "wl:kurz:177:0c6ed0199185",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:00:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": "77",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Kein Halt\nHaltestelle Testgasse",
+          "headRawId": "R9701-177"
+        },
+        "category": "WORKS",
+        "effect": "MODIFIED_SERVICE",
+        "effectRule": "kein_halt",
+        "severity": "WARNING",
+        "stops": [
+          9701
+        ],
+        "copies": 1,
+        "statedStart": "2026-12-13T10:00:00.000+01:00",
+        "displayUntil": "2026-12-13T23:59:00.000+01:00",
+        "firstSeen": "2026-12-13T10:00:00.000+01:00",
+        "lastSeen": "2026-12-13T23:00:00.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9701-177",
+        "part": "wl:kurz:177:0c6ed0199185",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:00.000+01:00",
+        "lastSeen": "2026-12-13T23:00:00.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T10:00:00.000+01:00",
+      "sourceCreated": null,
+      "firstSeen": "2026-12-13T10:00:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-13T09:40:00.000+01:00",
+      "pollGapMs": 1200000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T10:00:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:00:00.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:lift:ftazS_9901@20261213T084000Z",
+    "key": "wl:lift:ftazS_9901",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LIFT",
+    "category": "FACILITY",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "TECHNICAL_PROBLEM",
+    "causeRaw": {
+      "reason": "Defekt"
+    },
+    "effect": "ACCESSIBILITY_ISSUE",
+    "effectRule": "facility",
+    "severity": "INFO",
+    "title": "Musterplatz",
+    "lines": [],
+    "stops": [
+      9900
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": null,
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": "Musterplatz",
+      "body": "Bahnsteig - Ausgang Beispielgasse",
+      "headRawId": "ftazS_9901"
+    },
+    "parts": [
+      {
+        "id": "wl:lift:ftazS_9901@20261213T084000Z",
+        "key": "wl:lift:ftazS_9901",
+        "type": "DEVICE",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T09:40:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "Musterplatz",
+          "body": "Bahnsteig - Ausgang Beispielgasse",
+          "headRawId": "ftazS_9901"
+        },
+        "category": "FACILITY",
+        "effect": "ACCESSIBILITY_ISSUE",
+        "effectRule": "facility",
+        "severity": "INFO",
+        "stops": [
+          9900
+        ],
+        "copies": 1,
+        "statedStart": null,
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T09:40:00.000+01:00",
+        "lastSeen": "2026-12-13T23:00:00.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "aufzugsinfo",
+        "rawId": "ftazS_9901",
+        "part": "wl:lift:ftazS_9901",
+        "role": "DEVICE",
+        "n": 0,
+        "firstSeen": "2026-12-13T09:40:00.000+01:00",
+        "lastSeen": "2026-12-13T23:00:00.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": null,
+      "sourceCreated": null,
+      "firstSeen": "2026-12-13T09:40:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "BASELINE",
+      "previousOkPoll": null,
+      "pollGapMs": null
+    },
+    "end": null,
+    "extra": {
+      "window": null,
+      "deviceId": "MP 01",
+      "station": "Musterplatz"
+    },
+    "timeline": [
+      {
+        "at": "2026-12-13T09:40:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  }
+]

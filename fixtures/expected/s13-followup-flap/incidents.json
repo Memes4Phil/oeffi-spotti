@@ -1,0 +1,762 @@
+[
+  {
+    "id": "wl:lang:I20261213-1301@20261213T090030Z",
+    "key": "wl:lang:I20261213-1301",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "RESOLVED",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "TECHNICAL_PROBLEM",
+    "causeRaw": {
+      "alertCauseId": 7,
+      "alertCause": "defective vehicle",
+      "reasonId": 9,
+      "reasonName": "Schadhaftes Fahrzeug"
+    },
+    "effect": "SIGNIFICANT_DELAYS",
+    "effectRule": "nachwirkung",
+    "severity": "INFO",
+    "title": "67: Schadhaftes Fahrzeug",
+    "lines": [
+      {
+        "id": 167,
+        "name": "67",
+        "type": "ptBusCity"
+      }
+    ],
+    "stops": [],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T09:15:00.000+01:00",
+      "end": "2026-12-13T10:01:50.000+01:00"
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 1,
+    "text": {
+      "lang": "de",
+      "title": "67: Schadhaftes Fahrzeug",
+      "body": "Linie 67: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "headRawId": "I20261213-1301-F01"
+    },
+    "parts": [
+      {
+        "id": "wl:lang:I20261213-1301@20261213T090030Z",
+        "key": "wl:lang:I20261213-1301",
+        "type": "MESSAGE",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:00:30.000+01:00",
+          "evidence": null
+        },
+        "open": false,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "67: Schadhaftes Fahrzeug",
+          "body": "Linie 67: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+          "headRawId": "I20261213-1301-F01"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "nachwirkung",
+        "severity": "INFO",
+        "stops": [],
+        "copies": 2,
+        "statedStart": "2026-12-13T09:15:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:02:00.000+01:00",
+        "firstAbsent": null,
+        "end": {
+          "at": "2026-12-13T10:02:00.000+01:00",
+          "evidence": "SOURCE_STATUS",
+          "statedEnd": "2026-12-13T10:01:50.000+01:00"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerunglang",
+        "rawId": "I20261213-1301",
+        "part": "wl:lang:I20261213-1301",
+        "role": "ROOT",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:02:00.000+01:00",
+        "present": false
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerunglang",
+        "rawId": "I20261213-1301-F01",
+        "part": "wl:lang:I20261213-1301",
+        "role": "FOLLOW_UP",
+        "n": 1,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:02:00.000+01:00",
+        "present": false
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T09:15:00.000+01:00",
+      "sourceCreated": "2026-12-13T09:16:00.000+01:00",
+      "firstSeen": "2026-12-13T10:00:30.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-13T10:00:00.000+01:00",
+      "pollGapMs": 30000
+    },
+    "end": {
+      "confirmedAt": "2026-12-13T10:02:00.000+01:00",
+      "evidence": "SOURCE_STATUS",
+      "statedEnd": "2026-12-13T10:01:50.000+01:00",
+      "lastSeen": "2026-12-13T10:02:00.000+01:00",
+      "firstAbsent": null
+    },
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "ROOT",
+        "rawId": "I20261213-1301",
+        "part": null,
+        "n": 0,
+        "sourceAt": "2026-12-13T09:16:00.000+01:00",
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": "67: Schadhaftes Fahrzeug",
+          "body": "Linie 67: Wegen eines schadhaften Fahrzeugs kommt es zu Verspätungen.",
+          "headRawId": "I20261213-1301"
+        }
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "FOLLOW_UP",
+        "rawId": "I20261213-1301-F01",
+        "part": null,
+        "n": 1,
+        "sourceAt": "2026-12-13T09:21:00.000+01:00",
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": "67: Schadhaftes Fahrzeug",
+          "body": "Linie 67: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+          "headRawId": "I20261213-1301-F01"
+        }
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:02:00.000+01:00",
+        "type": "PART_ENDED",
+        "rawId": null,
+        "part": "wl:lang:I20261213-1301",
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": "SOURCE_STATUS",
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:02:00.000+01:00",
+        "type": "EVENT:ENDED",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:lang:I20261213-1302@20261213T090030Z",
+    "key": "wl:lang:I20261213-1302",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "RESOLVED",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "TECHNICAL_PROBLEM",
+    "causeRaw": {
+      "alertCauseId": 7,
+      "alertCause": "defective vehicle",
+      "reasonId": 9,
+      "reasonName": "Schadhaftes Fahrzeug"
+    },
+    "effect": "SIGNIFICANT_DELAYS",
+    "effectRule": "nachwirkung",
+    "severity": "INFO",
+    "title": "68: Schadhaftes Fahrzeug",
+    "lines": [
+      {
+        "id": 168,
+        "name": "68",
+        "type": "ptBusCity"
+      }
+    ],
+    "stops": [],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T09:15:00.000+01:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 1,
+    "text": {
+      "lang": "de",
+      "title": "68: Schadhaftes Fahrzeug",
+      "body": "Linie 68: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "headRawId": "I20261213-1302-F01"
+    },
+    "parts": [
+      {
+        "id": "wl:lang:I20261213-1302@20261213T090030Z",
+        "key": "wl:lang:I20261213-1302",
+        "type": "MESSAGE",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:00:30.000+01:00",
+          "evidence": null
+        },
+        "open": false,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "68: Schadhaftes Fahrzeug",
+          "body": "Linie 68: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+          "headRawId": "I20261213-1302-F01"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "nachwirkung",
+        "severity": "INFO",
+        "stops": [],
+        "copies": 2,
+        "statedStart": "2026-12-13T09:15:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:00:30.000+01:00",
+        "firstAbsent": "2026-12-13T10:01:00.000+01:00",
+        "end": {
+          "at": "2026-12-13T10:01:30.000+01:00",
+          "evidence": "ABSENT_2",
+          "statedEnd": null
+        }
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerunglang",
+        "rawId": "I20261213-1302",
+        "part": "wl:lang:I20261213-1302",
+        "role": "ROOT",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:02:00.000+01:00",
+        "present": false
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerunglang",
+        "rawId": "I20261213-1302-F01",
+        "part": "wl:lang:I20261213-1302",
+        "role": "FOLLOW_UP",
+        "n": 1,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:00:30.000+01:00",
+        "present": false
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T09:15:00.000+01:00",
+      "sourceCreated": "2026-12-13T09:16:00.000+01:00",
+      "firstSeen": "2026-12-13T10:00:30.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-13T10:00:00.000+01:00",
+      "pollGapMs": 30000
+    },
+    "end": {
+      "confirmedAt": "2026-12-13T10:01:30.000+01:00",
+      "evidence": "ABSENT_2",
+      "statedEnd": null,
+      "lastSeen": "2026-12-13T10:00:30.000+01:00",
+      "firstAbsent": "2026-12-13T10:01:00.000+01:00"
+    },
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "ROOT",
+        "rawId": "I20261213-1302",
+        "part": null,
+        "n": 0,
+        "sourceAt": "2026-12-13T09:16:00.000+01:00",
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": "68: Schadhaftes Fahrzeug",
+          "body": "Linie 68: Wegen eines schadhaften Fahrzeugs kommt es zu Verspätungen.",
+          "headRawId": "I20261213-1302"
+        }
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "FOLLOW_UP",
+        "rawId": "I20261213-1302-F01",
+        "part": null,
+        "n": 1,
+        "sourceAt": "2026-12-13T09:21:00.000+01:00",
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": "68: Schadhaftes Fahrzeug",
+          "body": "Linie 68: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+          "headRawId": "I20261213-1302-F01"
+        }
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:01:30.000+01:00",
+        "type": "PART_ENDED",
+        "rawId": null,
+        "part": "wl:lang:I20261213-1302",
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": "ABSENT_2",
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:01:30.000+01:00",
+        "type": "EVENT:ENDED",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:lang:I20261213-1303@20261213T090030Z",
+    "key": "wl:lang:I20261213-1303",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "RESOLVED",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "TECHNICAL_PROBLEM",
+    "causeRaw": {
+      "alertCauseId": 7,
+      "alertCause": "defective vehicle",
+      "reasonId": 9,
+      "reasonName": "Schadhaftes Fahrzeug"
+    },
+    "effect": "SIGNIFICANT_DELAYS",
+    "effectRule": "nachwirkung",
+    "severity": "INFO",
+    "title": "69: Schadhaftes Fahrzeug",
+    "lines": [
+      {
+        "id": 169,
+        "name": "69",
+        "type": "ptBusCity"
+      }
+    ],
+    "stops": [],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T09:15:00.000+01:00",
+      "end": "2026-12-13T10:00:50.000+01:00"
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 1,
+    "text": {
+      "lang": "de",
+      "title": "69: Schadhaftes Fahrzeug",
+      "body": "Linie 69: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "headRawId": "I20261213-1303-F01"
+    },
+    "parts": [
+      {
+        "id": "wl:lang:I20261213-1303@20261213T090030Z",
+        "key": "wl:lang:I20261213-1303",
+        "type": "MESSAGE",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:00:30.000+01:00",
+          "evidence": null
+        },
+        "open": false,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "69: Schadhaftes Fahrzeug",
+          "body": "Linie 69: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+          "headRawId": "I20261213-1303-F01"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "nachwirkung",
+        "severity": "INFO",
+        "stops": [],
+        "copies": 2,
+        "statedStart": "2026-12-13T09:15:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:01:00.000+01:00",
+        "firstAbsent": null,
+        "end": {
+          "at": "2026-12-13T10:01:00.000+01:00",
+          "evidence": "SOURCE_STATUS",
+          "statedEnd": "2026-12-13T10:00:50.000+01:00"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerunglang",
+        "rawId": "I20261213-1303",
+        "part": "wl:lang:I20261213-1303",
+        "role": "ROOT",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:01:30.000+01:00",
+        "present": false
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerunglang",
+        "rawId": "I20261213-1303-F01",
+        "part": "wl:lang:I20261213-1303",
+        "role": "FOLLOW_UP",
+        "n": 1,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:01:30.000+01:00",
+        "present": false
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T09:15:00.000+01:00",
+      "sourceCreated": "2026-12-13T09:16:00.000+01:00",
+      "firstSeen": "2026-12-13T10:00:30.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-13T10:00:00.000+01:00",
+      "pollGapMs": 30000
+    },
+    "end": {
+      "confirmedAt": "2026-12-13T10:01:00.000+01:00",
+      "evidence": "SOURCE_STATUS",
+      "statedEnd": "2026-12-13T10:00:50.000+01:00",
+      "lastSeen": "2026-12-13T10:01:00.000+01:00",
+      "firstAbsent": null
+    },
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "ROOT",
+        "rawId": "I20261213-1303",
+        "part": null,
+        "n": 0,
+        "sourceAt": "2026-12-13T09:16:00.000+01:00",
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": "69: Schadhaftes Fahrzeug",
+          "body": "Linie 69: Wegen eines schadhaften Fahrzeugs kommt es zu Verspätungen.",
+          "headRawId": "I20261213-1303"
+        }
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "FOLLOW_UP",
+        "rawId": "I20261213-1303-F01",
+        "part": null,
+        "n": 1,
+        "sourceAt": "2026-12-13T09:21:00.000+01:00",
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": "69: Schadhaftes Fahrzeug",
+          "body": "Linie 69: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+          "headRawId": "I20261213-1303-F01"
+        }
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:01:00.000+01:00",
+        "type": "PART_ENDED",
+        "rawId": null,
+        "part": "wl:lang:I20261213-1303",
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": "SOURCE_STATUS",
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:01:00.000+01:00",
+        "type": "EVENT:ENDED",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:lift:ftazS_9901@20261213T090000Z",
+    "key": "wl:lift:ftazS_9901",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LIFT",
+    "category": "FACILITY",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "TECHNICAL_PROBLEM",
+    "causeRaw": {
+      "reason": "Defekt"
+    },
+    "effect": "ACCESSIBILITY_ISSUE",
+    "effectRule": "facility",
+    "severity": "INFO",
+    "title": "Musterplatz",
+    "lines": [],
+    "stops": [
+      9900
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": null,
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": "Musterplatz",
+      "body": "Bahnsteig - Ausgang Beispielgasse",
+      "headRawId": "ftazS_9901"
+    },
+    "parts": [
+      {
+        "id": "wl:lift:ftazS_9901@20261213T090000Z",
+        "key": "wl:lift:ftazS_9901",
+        "type": "DEVICE",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:00:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "Musterplatz",
+          "body": "Bahnsteig - Ausgang Beispielgasse",
+          "headRawId": "ftazS_9901"
+        },
+        "category": "FACILITY",
+        "effect": "ACCESSIBILITY_ISSUE",
+        "effectRule": "facility",
+        "severity": "INFO",
+        "stops": [
+          9900
+        ],
+        "copies": 1,
+        "statedStart": null,
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:00:00.000+01:00",
+        "lastSeen": "2026-12-13T10:02:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "aufzugsinfo",
+        "rawId": "ftazS_9901",
+        "part": "wl:lift:ftazS_9901",
+        "role": "DEVICE",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:00.000+01:00",
+        "lastSeen": "2026-12-13T10:02:30.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": null,
+      "sourceCreated": null,
+      "firstSeen": "2026-12-13T10:00:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "BASELINE",
+      "previousOkPoll": null,
+      "pollGapMs": null
+    },
+    "end": null,
+    "extra": {
+      "window": null,
+      "deviceId": "MP 01",
+      "station": "Musterplatz"
+    },
+    "timeline": [
+      {
+        "at": "2026-12-13T10:00:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  }
+]

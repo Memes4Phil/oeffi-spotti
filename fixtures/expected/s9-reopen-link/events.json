@@ -1,0 +1,233 @@
+[
+  {
+    "id": 1,
+    "at": "2026-12-13T10:00:00.000+01:00",
+    "pollId": 1,
+    "type": "BASELINE",
+    "source": "wl",
+    "incidentId": null,
+    "kind": null,
+    "category": null,
+    "severity": null,
+    "audience": "SYSTEM",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": null,
+    "lines": [],
+    "detail": {
+      "incidents": 1,
+      "rawItems": 1
+    }
+  },
+  {
+    "id": 2,
+    "at": "2026-12-13T10:00:30.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:kurz:161:5c71092344b5@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "61: Rettungseinsatz",
+    "lines": [
+      "61"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 30000
+    }
+  },
+  {
+    "id": 3,
+    "at": "2026-12-13T10:00:30.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:kurz:162:a5e765062776@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "62: Polizeieinsatz",
+    "lines": [
+      "62"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 30000
+    }
+  },
+  {
+    "id": 4,
+    "at": "2026-12-13T10:00:30.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261213-0901@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "INFO",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "60: Rettungseinsatz",
+    "lines": [
+      "60"
+    ],
+    "detail": {
+      "lagMs": 90000,
+      "pollGapMs": 30000
+    }
+  },
+  {
+    "id": 5,
+    "at": "2026-12-13T10:01:30.000+01:00",
+    "pollId": 4,
+    "type": "ENDED",
+    "source": "wl",
+    "incidentId": "wl:kurz:161:5c71092344b5@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "61: Rettungseinsatz",
+    "lines": [
+      "61"
+    ],
+    "detail": {
+      "evidence": "ABSENT_2",
+      "endedBetween": [
+        "2026-12-13T10:00:30.000+01:00",
+        "2026-12-13T10:01:00.000+01:00"
+      ],
+      "statedEnd": null
+    }
+  },
+  {
+    "id": 6,
+    "at": "2026-12-13T10:01:30.000+01:00",
+    "pollId": 4,
+    "type": "ENDED",
+    "source": "wl",
+    "incidentId": "wl:kurz:162:a5e765062776@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "62: Polizeieinsatz",
+    "lines": [
+      "62"
+    ],
+    "detail": {
+      "evidence": "ABSENT_2",
+      "endedBetween": [
+        "2026-12-13T10:00:30.000+01:00",
+        "2026-12-13T10:01:00.000+01:00"
+      ],
+      "statedEnd": null
+    }
+  },
+  {
+    "id": 7,
+    "at": "2026-12-13T10:01:30.000+01:00",
+    "pollId": 4,
+    "type": "ENDED",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261213-0901@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "INFO",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "60: Rettungseinsatz",
+    "lines": [
+      "60"
+    ],
+    "detail": {
+      "evidence": "ABSENT_2",
+      "endedBetween": [
+        "2026-12-13T10:00:30.000+01:00",
+        "2026-12-13T10:01:00.000+01:00"
+      ],
+      "statedEnd": null
+    }
+  },
+  {
+    "id": 8,
+    "at": "2026-12-13T10:05:00.000+01:00",
+    "pollId": 5,
+    "type": "REOPENED",
+    "source": "wl",
+    "incidentId": "wl:kurz:161:5c71092344b5@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "61: Rettungseinsatz",
+    "lines": [
+      "61"
+    ],
+    "detail": {}
+  },
+  {
+    "id": 9,
+    "at": "2026-12-13T10:05:00.000+01:00",
+    "pollId": 5,
+    "type": "REOPENED",
+    "source": "wl",
+    "incidentId": "wl:kurz:162:a5e765062776@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "62: Polizeieinsatz",
+    "lines": [
+      "62"
+    ],
+    "detail": {}
+  },
+  {
+    "id": 10,
+    "at": "2026-12-13T10:05:00.000+01:00",
+    "pollId": 5,
+    "type": "REOPENED",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261213-0901@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "60: Rettungseinsatz",
+    "lines": [
+      "60"
+    ],
+    "detail": {}
+  }
+]

@@ -1,0 +1,8 @@
+ a  a
+ aaaa aaaa aaaa aaa     bbbb bbbb ooooo bbbbb bbbbb bbb
+ a  a a    a     a      b    b  b o ooo   b     b    b
+ a  a aaa  aaa   a  hhh bbbb bbbb ooooo   b     b    b
+ a  a a    a     a         b b    ooo o   b     b    b
+ aaaa a    a    aaa     bbbb b    ooooo   b     b   bbb
+ rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+         t t t t t t t t t t t t t t   t t t t

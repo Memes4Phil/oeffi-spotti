@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "at": "2026-12-13T10:00:00.000+01:00",
+    "pollId": 1,
+    "type": "BASELINE",
+    "source": "wl",
+    "incidentId": null,
+    "kind": null,
+    "category": null,
+    "severity": null,
+    "audience": "SYSTEM",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": null,
+    "lines": [],
+    "detail": {
+      "incidents": 1,
+      "rawItems": 1
+    }
+  },
+  {
+    "id": 2,
+    "at": "2026-12-13T10:00:30.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:kurz:170:5c71092344b5@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "70: Rettungseinsatz",
+    "lines": [
+      "70"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 30000
+    }
+  },
+  {
+    "id": 3,
+    "at": "2026-12-13T10:00:30.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:kurz:172:a6cfad5728e1@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "72: Falschparker",
+    "lines": [
+      "72"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 30000
+    }
+  },
+  {
+    "id": 4,
+    "at": "2026-12-13T10:00:30.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:kurz:173:a6cfad5728e1@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "73: Falschparker",
+    "lines": [
+      "73"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 30000
+    }
+  },
+  {
+    "id": 5,
+    "at": "2026-12-13T10:01:00.000+01:00",
+    "pollId": 3,
+    "type": "UPDATED",
+    "source": "wl",
+    "incidentId": "wl:kurz:170:5c71092344b5@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "70: Rettungseinsatz",
+    "lines": [
+      "70"
+    ],
+    "detail": {
+      "facets": [
+        "EFFECT"
+      ],
+      "from": {
+        "EFFECT": "SIGNIFICANT_DELAYS"
+      },
+      "to": {
+        "EFFECT": "REDUCED_SERVICE"
+      }
+    }
+  },
+  {
+    "id": 6,
+    "at": "2026-12-13T10:01:00.000+01:00",
+    "pollId": 3,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:kurz:173:ee97e88e1bee@20261213T090100Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "73: Verkehrsunfall",
+    "lines": [
+      "73"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 30000
+    }
+  },
+  {
+    "id": 7,
+    "at": "2026-12-13T10:01:30.000+01:00",
+    "pollId": 4,
+    "type": "ENDED",
+    "source": "wl",
+    "incidentId": "wl:kurz:173:a6cfad5728e1@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "73: Falschparker",
+    "lines": [
+      "73"
+    ],
+    "detail": {
+      "evidence": "ABSENT_2",
+      "endedBetween": [
+        "2026-12-13T10:00:30.000+01:00",
+        "2026-12-13T10:01:00.000+01:00"
+      ],
+      "statedEnd": null
+    }
+  },
+  {
+    "id": 8,
+    "at": "2026-12-13T11:00:00.000+01:00",
+    "pollId": 6,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:kurz:172:41b9bcfdb64e@20261213T100000Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": true,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "72: Falschparker",
+    "lines": [
+      "72"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 3480000
+    }
+  },
+  {
+    "id": 9,
+    "at": "2026-12-13T11:00:30.000+01:00",
+    "pollId": 7,
+    "type": "ENDED",
+    "source": "wl",
+    "incidentId": "wl:kurz:172:a6cfad5728e1@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": true,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "72: Falschparker",
+    "lines": [
+      "72"
+    ],
+    "detail": {
+      "evidence": "ABSENT_2",
+      "endedBetween": [
+        "2026-12-13T10:02:00.000+01:00",
+        "2026-12-13T11:00:00.000+01:00"
+      ],
+      "statedEnd": null
+    }
+  }
+]

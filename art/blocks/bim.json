@@ -1,0 +1,48 @@
+{
+  "background": "#0b0f14",
+  "slot": { "row": 4, "col": 47, "width": 4, "drawn": "49", "textKey": "n", "blank": "█", "blankKey": "b" },
+  "keys": {
+    "d": {
+      "name": "doors",
+      "from": "#9ad4f0",
+      "to": "#5fa8d3",
+      "dir": "v"
+    },
+    "g": {
+      "name": "wire, pantograph, roof and rails",
+      "from": "#8494a6",
+      "to": "#d4dce6",
+      "dir": "h"
+    },
+    "b": {
+      "name": "body",
+      "from": "#e3000f",
+      "to": "#ff6a3d",
+      "dir": "h"
+    },
+    "s": {
+      "name": "stripe",
+      "from": "#f4f4f4",
+      "to": "#ffd9c7",
+      "dir": "h"
+    },
+    "i": {
+      "name": "windows",
+      "from": "#ffcf6b",
+      "to": "#ff9f43",
+      "dir": "v"
+    },
+    "n": {
+      "name": "line number and lights",
+      "from": "#ffe066",
+      "to": "#fff3b0",
+      "dir": "h"
+    },
+    "k": {
+      "name": "wheels",
+      "from": "#5b6b7e",
+      "to": "#8796a8",
+      "dir": "h"
+    }
+  }
+}

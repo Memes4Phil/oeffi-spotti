@@ -1,0 +1,47 @@
+{
+  "polls": [
+    {
+      "pollId": 1,
+      "at": "2026-12-12T16:57:38.000+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 113,
+      "changed": true
+    },
+    {
+      "pollId": 2,
+      "at": "2026-12-12T21:53:18.484+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 65,
+      "changed": true
+    }
+  ],
+  "sources": [
+    {
+      "source": "wl",
+      "seeded": true,
+      "lastAttemptAt": "2026-12-12T21:53:18.484+01:00",
+      "lastOkAt": "2026-12-12T21:53:18.484+01:00",
+      "outcome": "OK",
+      "why": "",
+      "consecutiveFails": 0,
+      "down": false,
+      "lastItemCount": 65,
+      "prevCounts": {
+        "aufzugsinfo": 12,
+        "fahrtreppeninfo": 32,
+        "stoerungkurz": 19,
+        "stoerunglang": 2
+      },
+      "holds": {
+        "aufzugsinfo": 0,
+        "fahrtreppeninfo": 0,
+        "stoerungkurz": 0,
+        "stoerunglang": 0
+      }
+    }
+  ]
+}

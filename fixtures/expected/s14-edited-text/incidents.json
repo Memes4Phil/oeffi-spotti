@@ -1,0 +1,1055 @@
+[
+  {
+    "id": "wl:kurz:170:5c71092344b5@20261213T090030Z",
+    "key": "wl:kurz:170:5c71092344b5",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "MEDICAL_EMERGENCY",
+    "causeRaw": null,
+    "effect": "REDUCED_SERVICE",
+    "effectRule": "kurzfuehrung",
+    "severity": "WARNING",
+    "title": "70: Rettungseinsatz",
+    "lines": [
+      {
+        "id": 170,
+        "name": "70",
+        "type": null
+      }
+    ],
+    "stops": [
+      9401,
+      9402
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T10:00:10.000+01:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": null,
+      "body": "Fahrtbehinderung\nRettungseinsatz\nBetrieb ab Musterplatz",
+      "headRawId": "R9401-170"
+    },
+    "parts": [
+      {
+        "id": "wl:kurz:170:32b3c2fbfb11@20261213T090100Z",
+        "key": "wl:kurz:170:32b3c2fbfb11",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "L2",
+          "pollAt": "2026-12-13T10:01:00.000+01:00",
+          "evidence": {
+            "line": "70",
+            "cause": "rettungseinsatz",
+            "via": "absent"
+          }
+        },
+        "open": true,
+        "line": "70",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Fahrtbehinderung\nRettungseinsatz\nBetrieb ab Musterplatz",
+          "headRawId": "R9401-170"
+        },
+        "category": "DISRUPTION",
+        "effect": "REDUCED_SERVICE",
+        "effectRule": "kurzfuehrung",
+        "severity": "WARNING",
+        "stops": [
+          9401,
+          9402
+        ],
+        "copies": 2,
+        "statedStart": "2026-12-13T10:00:10.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:01:00.000+01:00",
+        "lastSeen": "2026-12-13T11:00:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      },
+      {
+        "id": "wl:kurz:170:5c71092344b5@20261213T090030Z",
+        "key": "wl:kurz:170:5c71092344b5",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:00:30.000+01:00",
+          "evidence": null
+        },
+        "open": false,
+        "line": "70",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Fahrtbehinderung\nRettungseinsatz",
+          "headRawId": "R9401-170"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "fahrtbehinderung",
+        "severity": "WARNING",
+        "stops": [
+          9401,
+          9402
+        ],
+        "copies": 2,
+        "statedStart": "2026-12-13T10:00:10.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:00:30.000+01:00",
+        "firstAbsent": "2026-12-13T10:01:00.000+01:00",
+        "end": {
+          "at": "2026-12-13T10:01:30.000+01:00",
+          "evidence": "ABSENT_2",
+          "statedEnd": null
+        }
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9401-170",
+        "part": "wl:kurz:170:5c71092344b5",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:00:30.000+01:00",
+        "present": false
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9401-170",
+        "part": "wl:kurz:170:32b3c2fbfb11",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:01:00.000+01:00",
+        "lastSeen": "2026-12-13T11:00:30.000+01:00",
+        "present": true
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9402-170",
+        "part": "wl:kurz:170:5c71092344b5",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:00:30.000+01:00",
+        "present": false
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9402-170",
+        "part": "wl:kurz:170:32b3c2fbfb11",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:01:00.000+01:00",
+        "lastSeen": "2026-12-13T11:00:30.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T10:00:10.000+01:00",
+      "sourceCreated": null,
+      "firstSeen": "2026-12-13T10:00:30.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-13T10:00:00.000+01:00",
+      "pollGapMs": 30000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:01:00.000+01:00",
+        "type": "PART_JOINED",
+        "rawId": null,
+        "part": "wl:kurz:170:32b3c2fbfb11",
+        "n": null,
+        "sourceAt": null,
+        "rule": "L2",
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Fahrtbehinderung\nRettungseinsatz\nBetrieb ab Musterplatz",
+          "headRawId": "R9401-170"
+        }
+      },
+      {
+        "at": "2026-12-13T10:01:00.000+01:00",
+        "type": "EVENT:UPDATED",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": [
+          "EFFECT"
+        ],
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:01:30.000+01:00",
+        "type": "PART_ENDED",
+        "rawId": null,
+        "part": "wl:kurz:170:5c71092344b5",
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": "ABSENT_2",
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:kurz:172:41b9bcfdb64e@20261213T100000Z",
+    "key": "wl:kurz:172:41b9bcfdb64e",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "UNKNOWN_CAUSE",
+    "causeRaw": null,
+    "effect": "REDUCED_SERVICE",
+    "effectRule": "kurzfuehrung",
+    "severity": "WARNING",
+    "title": "72: Falschparker",
+    "lines": [
+      {
+        "id": 172,
+        "name": "72",
+        "type": null
+      }
+    ],
+    "stops": [
+      9422
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T10:50:00.000+01:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": null,
+      "body": "Falschparker\nBetrieb ab Teststraße",
+      "headRawId": "R9422-172"
+    },
+    "parts": [
+      {
+        "id": "wl:kurz:172:41b9bcfdb64e@20261213T100000Z",
+        "key": "wl:kurz:172:41b9bcfdb64e",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T11:00:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": "72",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Falschparker\nBetrieb ab Teststraße",
+          "headRawId": "R9422-172"
+        },
+        "category": "DISRUPTION",
+        "effect": "REDUCED_SERVICE",
+        "effectRule": "kurzfuehrung",
+        "severity": "WARNING",
+        "stops": [
+          9422
+        ],
+        "copies": 1,
+        "statedStart": "2026-12-13T10:50:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T11:00:00.000+01:00",
+        "lastSeen": "2026-12-13T11:00:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9422-172",
+        "part": "wl:kurz:172:41b9bcfdb64e",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T11:00:00.000+01:00",
+        "lastSeen": "2026-12-13T11:00:30.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T10:50:00.000+01:00",
+      "sourceCreated": null,
+      "firstSeen": "2026-12-13T11:00:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "CATCH_UP",
+      "previousOkPoll": "2026-12-13T10:02:00.000+01:00",
+      "pollGapMs": 3480000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T11:00:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T11:00:00.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:kurz:172:a6cfad5728e1@20261213T090030Z",
+    "key": "wl:kurz:172:a6cfad5728e1",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "RESOLVED",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "UNKNOWN_CAUSE",
+    "causeRaw": null,
+    "effect": "SIGNIFICANT_DELAYS",
+    "effectRule": "fahrtbehinderung",
+    "severity": "WARNING",
+    "title": "72: Falschparker",
+    "lines": [
+      {
+        "id": 172,
+        "name": "72",
+        "type": null
+      }
+    ],
+    "stops": [
+      9421
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T10:00:10.000+01:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": null,
+      "body": "Fahrtbehinderung\nFalschparker\nUnregelmäßige Intervalle",
+      "headRawId": "R9421-172"
+    },
+    "parts": [
+      {
+        "id": "wl:kurz:172:6a78561645bd@20261213T090100Z",
+        "key": "wl:kurz:172:6a78561645bd",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "L2",
+          "pollAt": "2026-12-13T10:01:00.000+01:00",
+          "evidence": {
+            "line": "72",
+            "cause": "falschparker",
+            "via": "absent"
+          }
+        },
+        "open": false,
+        "line": "72",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Fahrtbehinderung\nFalschparker\nUnregelmäßige Intervalle",
+          "headRawId": "R9421-172"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "fahrtbehinderung",
+        "severity": "WARNING",
+        "stops": [
+          9421
+        ],
+        "copies": 1,
+        "statedStart": "2026-12-13T10:00:10.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:01:00.000+01:00",
+        "lastSeen": "2026-12-13T10:02:00.000+01:00",
+        "firstAbsent": "2026-12-13T11:00:00.000+01:00",
+        "end": {
+          "at": "2026-12-13T11:00:30.000+01:00",
+          "evidence": "ABSENT_2",
+          "statedEnd": null
+        }
+      },
+      {
+        "id": "wl:kurz:172:a6cfad5728e1@20261213T090030Z",
+        "key": "wl:kurz:172:a6cfad5728e1",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:00:30.000+01:00",
+          "evidence": null
+        },
+        "open": false,
+        "line": "72",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Fahrtbehinderung\nFalschparker",
+          "headRawId": "R9421-172"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "fahrtbehinderung",
+        "severity": "WARNING",
+        "stops": [
+          9421
+        ],
+        "copies": 1,
+        "statedStart": "2026-12-13T10:00:10.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:00:30.000+01:00",
+        "firstAbsent": "2026-12-13T10:01:00.000+01:00",
+        "end": {
+          "at": "2026-12-13T10:01:30.000+01:00",
+          "evidence": "ABSENT_2",
+          "statedEnd": null
+        }
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9421-172",
+        "part": "wl:kurz:172:a6cfad5728e1",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:00:30.000+01:00",
+        "present": false
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9421-172",
+        "part": "wl:kurz:172:6a78561645bd",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:01:00.000+01:00",
+        "lastSeen": "2026-12-13T10:02:00.000+01:00",
+        "present": false
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T10:00:10.000+01:00",
+      "sourceCreated": null,
+      "firstSeen": "2026-12-13T10:00:30.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-13T10:00:00.000+01:00",
+      "pollGapMs": 30000
+    },
+    "end": {
+      "confirmedAt": "2026-12-13T11:00:30.000+01:00",
+      "evidence": "ABSENT_2",
+      "statedEnd": null,
+      "lastSeen": "2026-12-13T10:02:00.000+01:00",
+      "firstAbsent": "2026-12-13T11:00:00.000+01:00"
+    },
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:01:00.000+01:00",
+        "type": "PART_JOINED",
+        "rawId": null,
+        "part": "wl:kurz:172:6a78561645bd",
+        "n": null,
+        "sourceAt": null,
+        "rule": "L2",
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Fahrtbehinderung\nFalschparker\nUnregelmäßige Intervalle",
+          "headRawId": "R9421-172"
+        }
+      },
+      {
+        "at": "2026-12-13T10:01:30.000+01:00",
+        "type": "PART_ENDED",
+        "rawId": null,
+        "part": "wl:kurz:172:a6cfad5728e1",
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": "ABSENT_2",
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T11:00:30.000+01:00",
+        "type": "PART_ENDED",
+        "rawId": null,
+        "part": "wl:kurz:172:6a78561645bd",
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": "ABSENT_2",
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T11:00:30.000+01:00",
+        "type": "EVENT:ENDED",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:kurz:173:a6cfad5728e1@20261213T090030Z",
+    "key": "wl:kurz:173:a6cfad5728e1",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "RESOLVED",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "UNKNOWN_CAUSE",
+    "causeRaw": null,
+    "effect": "SIGNIFICANT_DELAYS",
+    "effectRule": "fahrtbehinderung",
+    "severity": "WARNING",
+    "title": "73: Falschparker",
+    "lines": [
+      {
+        "id": 173,
+        "name": "73",
+        "type": null
+      }
+    ],
+    "stops": [
+      9431
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T10:00:10.000+01:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": null,
+      "body": "Fahrtbehinderung\nFalschparker",
+      "headRawId": "R9431-173"
+    },
+    "parts": [
+      {
+        "id": "wl:kurz:173:a6cfad5728e1@20261213T090030Z",
+        "key": "wl:kurz:173:a6cfad5728e1",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:00:30.000+01:00",
+          "evidence": null
+        },
+        "open": false,
+        "line": "73",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Fahrtbehinderung\nFalschparker",
+          "headRawId": "R9431-173"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "fahrtbehinderung",
+        "severity": "WARNING",
+        "stops": [
+          9431
+        ],
+        "copies": 1,
+        "statedStart": "2026-12-13T10:00:10.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:00:30.000+01:00",
+        "firstAbsent": "2026-12-13T10:01:00.000+01:00",
+        "end": {
+          "at": "2026-12-13T10:01:30.000+01:00",
+          "evidence": "ABSENT_2",
+          "statedEnd": null
+        }
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9431-173",
+        "part": "wl:kurz:173:a6cfad5728e1",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:00:30.000+01:00",
+        "present": false
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T10:00:10.000+01:00",
+      "sourceCreated": null,
+      "firstSeen": "2026-12-13T10:00:30.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-13T10:00:00.000+01:00",
+      "pollGapMs": 30000
+    },
+    "end": {
+      "confirmedAt": "2026-12-13T10:01:30.000+01:00",
+      "evidence": "ABSENT_2",
+      "statedEnd": null,
+      "lastSeen": "2026-12-13T10:00:30.000+01:00",
+      "firstAbsent": "2026-12-13T10:01:00.000+01:00"
+    },
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:01:30.000+01:00",
+        "type": "PART_ENDED",
+        "rawId": null,
+        "part": "wl:kurz:173:a6cfad5728e1",
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": "ABSENT_2",
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:01:30.000+01:00",
+        "type": "EVENT:ENDED",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:kurz:173:ee97e88e1bee@20261213T090100Z",
+    "key": "wl:kurz:173:ee97e88e1bee",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "ACCIDENT",
+    "causeRaw": null,
+    "effect": "SIGNIFICANT_DELAYS",
+    "effectRule": "fahrtbehinderung",
+    "severity": "WARNING",
+    "title": "73: Verkehrsunfall",
+    "lines": [
+      {
+        "id": 173,
+        "name": "73",
+        "type": null
+      }
+    ],
+    "stops": [
+      9431
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T10:00:10.000+01:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": null,
+      "body": "Fahrtbehinderung\nVerkehrsunfall",
+      "headRawId": "R9431-173"
+    },
+    "parts": [
+      {
+        "id": "wl:kurz:173:ee97e88e1bee@20261213T090100Z",
+        "key": "wl:kurz:173:ee97e88e1bee",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:01:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": "73",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Fahrtbehinderung\nVerkehrsunfall",
+          "headRawId": "R9431-173"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "fahrtbehinderung",
+        "severity": "WARNING",
+        "stops": [
+          9431
+        ],
+        "copies": 1,
+        "statedStart": "2026-12-13T10:00:10.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:01:00.000+01:00",
+        "lastSeen": "2026-12-13T11:00:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9431-173",
+        "part": "wl:kurz:173:ee97e88e1bee",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:01:00.000+01:00",
+        "lastSeen": "2026-12-13T11:00:30.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T10:00:10.000+01:00",
+      "sourceCreated": null,
+      "firstSeen": "2026-12-13T10:01:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-13T10:00:30.000+01:00",
+      "pollGapMs": 30000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T10:01:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:01:00.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:lift:ftazS_9901@20261213T090000Z",
+    "key": "wl:lift:ftazS_9901",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LIFT",
+    "category": "FACILITY",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "TECHNICAL_PROBLEM",
+    "causeRaw": {
+      "reason": "Defekt"
+    },
+    "effect": "ACCESSIBILITY_ISSUE",
+    "effectRule": "facility",
+    "severity": "INFO",
+    "title": "Musterplatz",
+    "lines": [],
+    "stops": [
+      9900
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": null,
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": "Musterplatz",
+      "body": "Bahnsteig - Ausgang Beispielgasse",
+      "headRawId": "ftazS_9901"
+    },
+    "parts": [
+      {
+        "id": "wl:lift:ftazS_9901@20261213T090000Z",
+        "key": "wl:lift:ftazS_9901",
+        "type": "DEVICE",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:00:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "Musterplatz",
+          "body": "Bahnsteig - Ausgang Beispielgasse",
+          "headRawId": "ftazS_9901"
+        },
+        "category": "FACILITY",
+        "effect": "ACCESSIBILITY_ISSUE",
+        "effectRule": "facility",
+        "severity": "INFO",
+        "stops": [
+          9900
+        ],
+        "copies": 1,
+        "statedStart": null,
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:00:00.000+01:00",
+        "lastSeen": "2026-12-13T11:00:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "aufzugsinfo",
+        "rawId": "ftazS_9901",
+        "part": "wl:lift:ftazS_9901",
+        "role": "DEVICE",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:00.000+01:00",
+        "lastSeen": "2026-12-13T11:00:30.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": null,
+      "sourceCreated": null,
+      "firstSeen": "2026-12-13T10:00:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "BASELINE",
+      "previousOkPoll": null,
+      "pollGapMs": null
+    },
+    "end": null,
+    "extra": {
+      "window": null,
+      "deviceId": "MP 01",
+      "station": "Musterplatz"
+    },
+    "timeline": [
+      {
+        "at": "2026-12-13T10:00:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  }
+]

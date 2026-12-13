@@ -1,0 +1,407 @@
+[
+  {
+    "id": "wl:kurz:414:16b1ab4d1bf4@20260715T140030Z",
+    "key": "wl:kurz:414:16b1ab4d1bf4",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "UNKNOWN_CAUSE",
+    "causeRaw": null,
+    "effect": "MODIFIED_SERVICE",
+    "effectRule": "kein_halt",
+    "severity": "WARNING",
+    "title": "14A: Kein Halt",
+    "lines": [
+      {
+        "id": 414,
+        "name": "14A",
+        "type": null
+      }
+    ],
+    "stops": [
+      9851
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-07-15T16:00:10.000+02:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "AT",
+      "at": "2026-07-15T22:30:00.000+02:00",
+      "precision": "MINUTE",
+      "from": "text",
+      "raw": "bis 22:30 Uhr"
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": null,
+      "body": "Kein Halt\nbis 22:30 Uhr",
+      "headRawId": "R9851-414"
+    },
+    "parts": [
+      {
+        "id": "wl:kurz:414:16b1ab4d1bf4@20260715T140030Z",
+        "key": "wl:kurz:414:16b1ab4d1bf4",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-07-15T16:00:30.000+02:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": "14A",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Kein Halt\nbis 22:30 Uhr",
+          "headRawId": "R9851-414"
+        },
+        "category": "DISRUPTION",
+        "effect": "MODIFIED_SERVICE",
+        "effectRule": "kein_halt",
+        "severity": "WARNING",
+        "stops": [
+          9851
+        ],
+        "copies": 1,
+        "statedStart": "2026-07-15T16:00:10.000+02:00",
+        "displayUntil": null,
+        "firstSeen": "2026-07-15T16:00:30.000+02:00",
+        "lastSeen": "2026-07-15T16:01:00.000+02:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9851-414",
+        "part": "wl:kurz:414:16b1ab4d1bf4",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-07-15T16:00:30.000+02:00",
+        "lastSeen": "2026-07-15T16:01:00.000+02:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-07-15T16:00:10.000+02:00",
+      "sourceCreated": null,
+      "firstSeen": "2026-07-15T16:00:30.000+02:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-07-15T16:00:00.000+02:00",
+      "pollGapMs": 30000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-07-15T16:00:30.000+02:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-07-15T16:00:30.000+02:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:lang:I20260715-1201@20260715T140030Z",
+    "key": "wl:lang:I20260715-1201",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "TECHNICAL_PROBLEM",
+    "causeRaw": {
+      "alertCauseId": 7,
+      "alertCause": "defective vehicle",
+      "reasonId": 9,
+      "reasonName": "Schadhaftes Fahrzeug"
+    },
+    "effect": "SIGNIFICANT_DELAYS",
+    "effectRule": "unregelmaessig",
+    "severity": "INFO",
+    "title": "13A: Schadhaftes Fahrzeug",
+    "lines": [
+      {
+        "id": 413,
+        "name": "13A",
+        "type": "ptBusCity"
+      }
+    ],
+    "stops": [],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-07-15T16:00:00.000+02:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "AT",
+      "at": "2026-07-15T17:15:00.000+02:00",
+      "precision": "MINUTE",
+      "from": "text",
+      "raw": "Voraussichtliche Dauer: 17:15 Uhr"
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": "13A: Schadhaftes Fahrzeug",
+      "body": "Linie 13A: Wegen eines schadhaften Fahrzeugs kommt es zu Verspätungen. Voraussichtliche Dauer: 17:15 Uhr.",
+      "headRawId": "I20260715-1201"
+    },
+    "parts": [
+      {
+        "id": "wl:lang:I20260715-1201@20260715T140030Z",
+        "key": "wl:lang:I20260715-1201",
+        "type": "MESSAGE",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-07-15T16:00:30.000+02:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "13A: Schadhaftes Fahrzeug",
+          "body": "Linie 13A: Wegen eines schadhaften Fahrzeugs kommt es zu Verspätungen. Voraussichtliche Dauer: 17:15 Uhr.",
+          "headRawId": "I20260715-1201"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "unregelmaessig",
+        "severity": "INFO",
+        "stops": [],
+        "copies": 1,
+        "statedStart": "2026-07-15T16:00:00.000+02:00",
+        "displayUntil": null,
+        "firstSeen": "2026-07-15T16:00:30.000+02:00",
+        "lastSeen": "2026-07-15T16:01:00.000+02:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerunglang",
+        "rawId": "I20260715-1201",
+        "part": "wl:lang:I20260715-1201",
+        "role": "ROOT",
+        "n": 0,
+        "firstSeen": "2026-07-15T16:00:30.000+02:00",
+        "lastSeen": "2026-07-15T16:01:00.000+02:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-07-15T16:00:00.000+02:00",
+      "sourceCreated": "2026-07-15T16:00:00.000+02:00",
+      "firstSeen": "2026-07-15T16:00:30.000+02:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-07-15T16:00:00.000+02:00",
+      "pollGapMs": 30000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-07-15T16:00:30.000+02:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-07-15T16:00:30.000+02:00",
+        "type": "ROOT",
+        "rawId": "I20260715-1201",
+        "part": null,
+        "n": 0,
+        "sourceAt": "2026-07-15T16:00:00.000+02:00",
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": "13A: Schadhaftes Fahrzeug",
+          "body": "Linie 13A: Wegen eines schadhaften Fahrzeugs kommt es zu Verspätungen. Voraussichtliche Dauer: 17:15 Uhr.",
+          "headRawId": "I20260715-1201"
+        }
+      },
+      {
+        "at": "2026-07-15T16:00:30.000+02:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:lift:ftazS_9902@20260715T140000Z",
+    "key": "wl:lift:ftazS_9902",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LIFT",
+    "category": "FACILITY",
+    "status": "ACTIVE",
+    "longRunning": true,
+    "scope": "LOCAL",
+    "cause": "CONSTRUCTION",
+    "causeRaw": {
+      "reason": "Bauarbeiten bis 31.07.2026"
+    },
+    "effect": "ACCESSIBILITY_ISSUE",
+    "effectRule": "facility",
+    "severity": "INFO",
+    "title": "Beispielgasse",
+    "lines": [],
+    "stops": [
+      9900
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": null,
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "AT",
+      "at": "2026-07-31T23:59:00.000+02:00",
+      "precision": "DAY",
+      "from": "text",
+      "raw": "bis 31.07.2026"
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": "Beispielgasse",
+      "body": "Bahnsteig - Ausgang Beispielgasse",
+      "headRawId": "ftazS_9902"
+    },
+    "parts": [
+      {
+        "id": "wl:lift:ftazS_9902@20260715T140000Z",
+        "key": "wl:lift:ftazS_9902",
+        "type": "DEVICE",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-07-15T16:00:00.000+02:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "Beispielgasse",
+          "body": "Bahnsteig - Ausgang Beispielgasse",
+          "headRawId": "ftazS_9902"
+        },
+        "category": "FACILITY",
+        "effect": "ACCESSIBILITY_ISSUE",
+        "effectRule": "facility",
+        "severity": "INFO",
+        "stops": [
+          9900
+        ],
+        "copies": 1,
+        "statedStart": null,
+        "displayUntil": null,
+        "firstSeen": "2026-07-15T16:00:00.000+02:00",
+        "lastSeen": "2026-07-15T16:01:00.000+02:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "aufzugsinfo",
+        "rawId": "ftazS_9902",
+        "part": "wl:lift:ftazS_9902",
+        "role": "DEVICE",
+        "n": 0,
+        "firstSeen": "2026-07-15T16:00:00.000+02:00",
+        "lastSeen": "2026-07-15T16:01:00.000+02:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": null,
+      "sourceCreated": null,
+      "firstSeen": "2026-07-15T16:00:00.000+02:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "BASELINE",
+      "previousOkPoll": null,
+      "pollGapMs": null
+    },
+    "end": null,
+    "extra": {
+      "window": null,
+      "deviceId": "MP 01",
+      "station": "Beispielgasse"
+    },
+    "timeline": [
+      {
+        "at": "2026-07-15T16:00:00.000+02:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  }
+]

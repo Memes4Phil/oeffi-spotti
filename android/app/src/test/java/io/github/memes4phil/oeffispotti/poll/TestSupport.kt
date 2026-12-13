@@ -1,5 +1,9 @@
 package io.github.memes4phil.oeffispotti.poll
 
+import io.github.memes4phil.oeffispotti.core.engine.PollInput
+import io.github.memes4phil.oeffispotti.core.engine.PollResult
+import io.github.memes4phil.oeffispotti.core.engine.PollSink
+import io.github.memes4phil.oeffispotti.core.engine.PollSummary
 import java.io.File
 import org.junit.Assume.assumeTrue
 
@@ -56,5 +60,28 @@ object Fixtures {
         val f = file("oebb/$path")
         assumeTrue("ÖBB fixture absent (git-ignored): oebb/$path", f.isFile)
         return f.readText(Charsets.UTF_8)
+    }
+}
+
+/** A sink that keeps every poll it is handed and answers with [summary]. */
+class RecordingSink(private val summary: (PollInput) -> PollSummary = { PollSummary(newIncidents = 0, events = 0) }) : PollSink {
+    val inputs = ArrayList<PollInput>()
+
+    override suspend fun onPoll(input: PollInput): PollSummary {
+        inputs += input
+        return summary(input)
+    }
+
+    /** One line per poll: "wl ok 113", "wl refused http_403", "oebb noAnswer ConnectException", "wl skipped gate", "wl cancelled". */
+    fun lines(): List<String> = inputs.map { "${it.source.token} ${describe(it.result)}" }
+
+    companion object {
+        fun describe(result: PollResult): String = when (result) {
+            is PollResult.Ok -> "ok ${result.answer.items.size}"
+            is PollResult.Refused -> "refused ${result.why}"
+            is PollResult.NoAnswer -> "noAnswer ${result.why}"
+            is PollResult.Skipped -> "skipped ${result.why}"
+            PollResult.Cancelled -> "cancelled"
+        }
     }
 }

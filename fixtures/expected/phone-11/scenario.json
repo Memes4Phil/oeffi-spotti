@@ -1,0 +1,21 @@
+{
+  "name": "phone-11",
+  "rulesVersion": 1,
+  "zone": "Europe/Vienna",
+  "sources": {
+    "wl": {}
+  },
+  "polls": [
+    {"at":"2026-12-12T21:23:18.484+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T212318-484-seed.json"},
+    {"at":"2026-12-12T21:23:59.260+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T212359-260-gone.json"},
+    {"at":"2026-12-12T21:24:29.371+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T212429-371-gone.json"},
+    {"at":"2026-12-12T21:35:00.590+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T213500-590-change.json"},
+    {"at":"2026-12-12T21:40:01.637+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T214001-637-change.json"},
+    {"at":"2026-12-12T21:55:01.535+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T215501-535-change.json"},
+    {"at":"2026-12-12T22:05:01.372+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T220501-372-gone.json"},
+    {"at":"2026-12-12T22:09:50.012+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T220950-012-change.json"},
+    {"at":"2026-12-12T22:11:19.853+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221119-853-gone.json"},
+    {"at":"2026-12-12T22:13:49.623+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221349-623-gone.json"},
+    {"at":"2026-12-12T22:14:49.638+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json"}
+  ]
+}

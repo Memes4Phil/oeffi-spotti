@@ -18,7 +18,7 @@ import kotlinx.serialization.json.put
 import kotlinx.serialization.json.putJsonArray
 
 /**
- * Evidence log of phase 0.
+ * Evidence log of phase 0, kept in phase 1.
  *
  * Where: `getExternalFilesDir("evidence")/evidence-YYYYMMDD.jsonl`, one file per Vienna calendar day,
  * one JSON object per line, appended and closed per line. Ids, counts, codes and class names only:
@@ -82,18 +82,17 @@ import kotlinx.serialization.json.putJsonArray
  *   - skip: gate (not open within the allowed wait) | clock | store
  * - `wait` long gate_wait_ms; for skip the ms the gate would have stayed closed
  * - `dur` long dur_ms · `st_up`, `end_up` long elapsedRealtime at request start and end (0 for skip)
- * - `code` int HTTP status, 0 none · `bytes` int body size · `items` int · `new` int new ids
+ * - `code` int HTTP status, 0 none · `bytes` int body size · `items` int · `new` int new incidents (NEW events) of this poll
  * - `fails` int consecutive failures after this call · `next` long epoch ms next allowed start
  *   Minimum Wiener Linien gap: over the `wl` lines with out != skip, st_up of a line minus end_up of the
  *   line before it. `up` values compare only within one boot (`boot` in proc_start); across boots use
  *   `t` - (`up` - `st_up`) and `t` - (`up` - `end_up`).
  *
- * `change`: the id set of a healthy answer differs from what was known
- * - `src` string wl | oebb · `ids` array of string new ids (at most 50; empty for seed) · `n` int count
- * - `gone` int ids missing since the previous answer · `seed` bool first answer, nothing notified
- * - `notified_at` long epoch ms the alert was posted; 0 none
+ * `delta`: a stored poll whose item list changed (an item appeared, changed or went)
+ * - `src` string wl | oebb · `poll` long poll id · `out` string OK | PARTIAL · `items` int items delivered
+ * - `appeared`, `changed`, `gone` int log rows of the poll · `events` int feed events · `new` int NEW events
  *
- * `raw`: a response body was saved
+ * `raw`: a response body was saved (a healthy answer whose content changed, or the first refusal of a kind)
  * - `src` string · `file` string · `bytes` long
  *
  * `oebb_cfg`: the live ÖBB config differs from the built-in values
@@ -107,7 +106,8 @@ import kotlinx.serialization.json.putJsonArray
  * - `idle` bool · `lidle` bool · `psave` bool · `scr` bool · `from` string tick | work
  *
  * `err`: an exception was caught where none is expected
- * - `where` string: tick | work | proc_start | periodic_ensure | digest_<src> | alert_<src>
+ * - `where` string: tick | work | proc_start | periodic_ensure | refresh | sink_<src> |
+ *   store_load | store_write | store_prune | engine_apply
  * - `cls` string exception class
  */
 object Evidence {
@@ -255,14 +255,18 @@ object Evidence {
         put("next", line.nextWall)
     }
 
-    fun change(src: String, ids: List<String>, count: Int, gone: Int, seed: Boolean, notifiedAt: Long) = log("change") {
-        put("src", src)
-        putJsonArray("ids") { ids.take(MAX_IDS).forEach { add(it) } }
-        put("n", count)
-        put("gone", gone)
-        put("seed", seed)
-        put("notified_at", notifiedAt)
-    }
+    fun delta(src: String, poll: Long, out: String, items: Int, appeared: Int, changed: Int, gone: Int, events: Int, new: Int) =
+        log("delta") {
+            put("src", src)
+            put("poll", poll)
+            put("out", out)
+            put("items", items)
+            put("appeared", appeared)
+            put("changed", changed)
+            put("gone", gone)
+            put("events", events)
+            put("new", new)
+        }
 
     fun raw(src: String, file: String, bytes: Long) = log("raw") {
         put("src", src)
@@ -294,6 +298,4 @@ object Evidence {
         put("where", where)
         put("cls", e.javaClass.simpleName)
     }
-
-    private const val MAX_IDS = 50
 }

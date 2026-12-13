@@ -1,0 +1,11 @@
+{
+  "background": "#0b0f14",
+  "keys": {
+    "l": { "name": "wordmark", "from": "#e3000f", "to": "#ffb02e", "dir": "d" },
+    "u": { "name": "umlaut dots and hyphen", "from": "#ffd54a", "to": "#fff1a8", "dir": "h" },
+    "r": { "name": "radar ring", "from": "#00b3ff", "to": "#3dffc0", "dir": "d" },
+    "w": { "name": "sweep trail", "from": "#2fd6a0", "to": "#8ff7ff", "dir": "d" },
+    "b": { "name": "sweep beam", "from": "#ffffff", "to": "#b8ffe6", "dir": "d" },
+    "p": { "name": "blips", "from": "#ffe066", "to": "#ff8a3d", "dir": "h" }
+  }
+}

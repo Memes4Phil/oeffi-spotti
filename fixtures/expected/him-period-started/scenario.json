@@ -1,0 +1,16 @@
+{
+  "name": "him-period-started",
+  "rulesVersion": 1,
+  "zone": "Europe/Vienna",
+  "sources": {
+    "oebb": {
+      "maxNum": 100
+    }
+  },
+  "polls": [
+    {"at":"2026-12-12T22:00:00.000+01:00","source":"oebb","status":200,"body":"../../synthetic/him/planned.json"},
+    {"at":"2026-12-12T22:01:00.000+01:00","source":"oebb","status":200,"body":"../../synthetic/him/planned.json","patch":[{"op":"setField","name":"HIM_FREETEXT_9000002","path":"eDate","value":"20270731"}],"synthetic":"end of HIM_FREETEXT_9000002 moved by a month"},
+    {"at":"2026-12-12T23:11:00.000+01:00","source":"oebb","status":200,"body":"@same","synthetic":"same as before, polled after the start of HIM_FREETEXT_9000008"},
+    {"at":"2026-12-12T23:12:00.000+01:00","source":"oebb","status":200,"body":"../../synthetic/him/planned.json","patch":[{"op":"setField","name":"HIM_FREETEXT_9000002","path":"eDate","value":"20270731"},{"op":"setField","name":"HIM_FREETEXT_9000001","path":"act","value":false}],"synthetic":"act set to false on HIM_FREETEXT_9000001"}
+  ]
+}

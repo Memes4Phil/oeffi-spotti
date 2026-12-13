@@ -1,0 +1,59 @@
+{
+  "polls": [
+    {
+      "pollId": 1,
+      "at": "2026-12-12T22:00:00.000+01:00",
+      "source": "oebb",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 7,
+      "changed": true
+    },
+    {
+      "pollId": 2,
+      "at": "2026-12-12T22:01:00.000+01:00",
+      "source": "oebb",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 7,
+      "changed": true
+    },
+    {
+      "pollId": 3,
+      "at": "2026-12-12T23:11:00.000+01:00",
+      "source": "oebb",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 7,
+      "changed": false
+    },
+    {
+      "pollId": 4,
+      "at": "2026-12-12T23:12:00.000+01:00",
+      "source": "oebb",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 7,
+      "changed": true
+    }
+  ],
+  "sources": [
+    {
+      "source": "oebb",
+      "seeded": true,
+      "lastAttemptAt": "2026-12-12T23:12:00.000+01:00",
+      "lastOkAt": "2026-12-12T23:12:00.000+01:00",
+      "outcome": "OK",
+      "why": "",
+      "consecutiveFails": 0,
+      "down": false,
+      "lastItemCount": 7,
+      "prevCounts": {
+        "him": 7
+      },
+      "holds": {
+        "him": 0
+      }
+    }
+  ]
+}

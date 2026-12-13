@@ -1,0 +1,153 @@
+{
+  "asOf": "2026-07-15T16:01:00.000+02:00",
+  "sections": [
+    {
+      "id": "NOW",
+      "incidentCount": 2,
+      "rows": [
+        {
+          "rowId": "wl:kurz:414:16b1ab4d1bf4@20260715T140030Z",
+          "incidentIds": [
+            "wl:kurz:414:16b1ab4d1bf4@20260715T140030Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 414,
+              "name": "14A",
+              "type": null
+            }
+          ],
+          "title": "14A: Kein Halt",
+          "severity": "WARNING",
+          "effect": "MODIFIED_SERVICE",
+          "effectRule": "kein_halt",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-07-15T16:00:10.000+02:00",
+          "expectedEnd": {
+            "kind": "AT",
+            "at": "2026-07-15T22:30:00.000+02:00",
+            "precision": "MINUTE",
+            "from": "text",
+            "raw": "bis 22:30 Uhr"
+          },
+          "displayUntil": null,
+          "stopCount": 1,
+          "firstSeenKind": "LIVE"
+        },
+        {
+          "rowId": "wl:lang:I20260715-1201@20260715T140030Z",
+          "incidentIds": [
+            "wl:lang:I20260715-1201@20260715T140030Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 413,
+              "name": "13A",
+              "type": "ptBusCity"
+            }
+          ],
+          "title": "13A: Schadhaftes Fahrzeug",
+          "severity": "INFO",
+          "effect": "SIGNIFICANT_DELAYS",
+          "effectRule": "unregelmaessig",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-07-15T16:00:00.000+02:00",
+          "expectedEnd": {
+            "kind": "AT",
+            "at": "2026-07-15T17:15:00.000+02:00",
+            "precision": "MINUTE",
+            "from": "text",
+            "raw": "Voraussichtliche Dauer: 17:15 Uhr"
+          },
+          "displayUntil": null,
+          "stopCount": 0,
+          "firstSeenKind": "LIVE"
+        }
+      ],
+      "stations": []
+    },
+    {
+      "id": "PLANNED",
+      "incidentCount": 0,
+      "rows": [],
+      "stations": []
+    },
+    {
+      "id": "FACILITIES",
+      "incidentCount": 1,
+      "rows": [],
+      "stations": [
+        {
+          "station": "Beispielgasse",
+          "operator": "WL",
+          "lifts": [
+            {
+              "rowId": "wl:lift:ftazS_9902@20260715T140000Z",
+              "incidentIds": [
+                "wl:lift:ftazS_9902@20260715T140000Z"
+              ],
+              "operator": "WL",
+              "kind": "LIFT",
+              "lines": [],
+              "title": "Beispielgasse",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "AT",
+                "at": "2026-07-31T23:59:00.000+02:00",
+                "precision": "DAY",
+                "from": "text",
+                "raw": "bis 31.07.2026"
+              },
+              "displayUntil": null,
+              "stopCount": 1,
+              "firstSeenKind": "BASELINE"
+            }
+          ],
+          "escalators": []
+        }
+      ]
+    },
+    {
+      "id": "LONG_RUNNING",
+      "incidentCount": 0,
+      "rows": [],
+      "stations": []
+    }
+  ],
+  "lineStatus": [
+    {
+      "line": {
+        "id": 413,
+        "name": "13A",
+        "type": "ptBusCity"
+      },
+      "worst": "INFO",
+      "incidentIds": [
+        "wl:lang:I20260715-1201@20260715T140030Z"
+      ]
+    },
+    {
+      "line": {
+        "id": 414,
+        "name": "14A",
+        "type": null
+      },
+      "worst": "WARNING",
+      "incidentIds": [
+        "wl:kurz:414:16b1ab4d1bf4@20260715T140030Z"
+      ]
+    }
+  ],
+  "hiddenCount": 0
+}

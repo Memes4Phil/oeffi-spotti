@@ -1,0 +1,21 @@
+{
+  "name": "him-vanish-return",
+  "rulesVersion": 1,
+  "zone": "Europe/Vienna",
+  "sources": {
+    "oebb": {
+      "maxNum": 100
+    }
+  },
+  "polls": [
+    {"at":"2026-12-12T22:00:00.000+01:00","source":"oebb","status":200,"body":"../../synthetic/him/base.json"},
+    {"at":"2026-12-12T22:01:00.000+01:00","source":"oebb","status":200,"body":"../../synthetic/him/base.json","patch":[{"op":"removeItems","names":["HIM_FREETEXT_9000001"]}],"synthetic":"synthetic answer without HIM_FREETEXT_9000001"},
+    {"at":"2026-12-12T22:02:00.000+01:00","source":"oebb","status":200,"body":"input/answer-err.json","synthetic":"invented refusal"},
+    {"at":"2026-12-12T22:03:00.000+01:00","source":"oebb","status":200,"body":"../../synthetic/him/base.json","patch":[{"op":"removeItems","names":["HIM_FREETEXT_9000001"]}],"synthetic":"synthetic answer without HIM_FREETEXT_9000001"},
+    {"at":"2026-12-12T22:04:00.000+01:00","source":"oebb","status":200,"body":"../../synthetic/him/base.json"},
+    {"at":"2026-12-12T22:05:00.000+01:00","source":"oebb","status":503},
+    {"at":"2026-12-12T22:06:00.000+01:00","source":"oebb","error":"SocketTimeoutException"},
+    {"at":"2026-12-12T22:07:00.000+01:00","source":"oebb","error":"UnknownHostException"},
+    {"at":"2026-12-12T22:08:00.000+01:00","source":"oebb","status":200,"body":"../../synthetic/him/base.json"}
+  ]
+}

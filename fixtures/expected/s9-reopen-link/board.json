@@ -1,0 +1,196 @@
+{
+  "asOf": "2026-12-13T10:05:30.000+01:00",
+  "sections": [
+    {
+      "id": "NOW",
+      "incidentCount": 3,
+      "rows": [
+        {
+          "rowId": "wl:kurz:162:a5e765062776@20261213T090030Z",
+          "incidentIds": [
+            "wl:kurz:162:a5e765062776@20261213T090030Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 162,
+              "name": "62",
+              "type": "ptBusCity"
+            }
+          ],
+          "title": "62: Polizeieinsatz",
+          "severity": "WARNING",
+          "effect": "SIGNIFICANT_DELAYS",
+          "effectRule": "fahrtbehinderung",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-13T10:04:00.000+01:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": null,
+          "stopCount": 1,
+          "firstSeenKind": "LIVE"
+        },
+        {
+          "rowId": "wl:kurz:161:5c71092344b5@20261213T090030Z",
+          "incidentIds": [
+            "wl:kurz:161:5c71092344b5@20261213T090030Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 161,
+              "name": "61",
+              "type": null
+            }
+          ],
+          "title": "61: Rettungseinsatz",
+          "severity": "WARNING",
+          "effect": "REDUCED_SERVICE",
+          "effectRule": "kurzfuehrung",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-13T10:00:10.000+01:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": null,
+          "stopCount": 2,
+          "firstSeenKind": "LIVE"
+        },
+        {
+          "rowId": "wl:lang:I20261213-0901@20261213T090030Z",
+          "incidentIds": [
+            "wl:lang:I20261213-0901@20261213T090030Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 160,
+              "name": "60",
+              "type": "ptBusCity"
+            }
+          ],
+          "title": "60: Rettungseinsatz",
+          "severity": "WARNING",
+          "effect": "SIGNIFICANT_DELAYS",
+          "effectRule": "fahrtbehinderung",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-13T09:59:00.000+01:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": null,
+          "stopCount": 1,
+          "firstSeenKind": "LIVE"
+        }
+      ],
+      "stations": []
+    },
+    {
+      "id": "PLANNED",
+      "incidentCount": 0,
+      "rows": [],
+      "stations": []
+    },
+    {
+      "id": "FACILITIES",
+      "incidentCount": 1,
+      "rows": [],
+      "stations": [
+        {
+          "station": "Musterplatz",
+          "operator": "WL",
+          "lifts": [
+            {
+              "rowId": "wl:lift:ftazS_9901@20261213T090000Z",
+              "incidentIds": [
+                "wl:lift:ftazS_9901@20261213T090000Z"
+              ],
+              "operator": "WL",
+              "kind": "LIFT",
+              "lines": [],
+              "title": "Musterplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 1,
+              "firstSeenKind": "BASELINE"
+            }
+          ],
+          "escalators": []
+        }
+      ]
+    },
+    {
+      "id": "LONG_RUNNING",
+      "incidentCount": 0,
+      "rows": [],
+      "stations": []
+    }
+  ],
+  "lineStatus": [
+    {
+      "line": {
+        "id": 160,
+        "name": "60",
+        "type": "ptBusCity"
+      },
+      "worst": "WARNING",
+      "incidentIds": [
+        "wl:lang:I20261213-0901@20261213T090030Z"
+      ]
+    },
+    {
+      "line": {
+        "id": 161,
+        "name": "61",
+        "type": null
+      },
+      "worst": "WARNING",
+      "incidentIds": [
+        "wl:kurz:161:5c71092344b5@20261213T090030Z"
+      ]
+    },
+    {
+      "line": {
+        "id": 162,
+        "name": "62",
+        "type": "ptBusCity"
+      },
+      "worst": "WARNING",
+      "incidentIds": [
+        "wl:kurz:162:a5e765062776@20261213T090030Z"
+      ]
+    }
+  ],
+  "hiddenCount": 0
+}

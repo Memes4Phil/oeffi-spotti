@@ -1,0 +1,69 @@
+[
+  {
+    "id": 1,
+    "at": "2026-07-15T16:00:00.000+02:00",
+    "pollId": 1,
+    "type": "BASELINE",
+    "source": "wl",
+    "incidentId": null,
+    "kind": null,
+    "category": null,
+    "severity": null,
+    "audience": "SYSTEM",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": null,
+    "lines": [],
+    "detail": {
+      "incidents": 1,
+      "rawItems": 1
+    }
+  },
+  {
+    "id": 2,
+    "at": "2026-07-15T16:00:30.000+02:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:kurz:414:16b1ab4d1bf4@20260715T140030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "14A: Kein Halt",
+    "lines": [
+      "14A"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 30000
+    }
+  },
+  {
+    "id": 3,
+    "at": "2026-07-15T16:00:30.000+02:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:lang:I20260715-1201@20260715T140030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "INFO",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "13A: Schadhaftes Fahrzeug",
+    "lines": [
+      "13A"
+    ],
+    "detail": {
+      "lagMs": 30000,
+      "pollGapMs": 30000
+    }
+  }
+]

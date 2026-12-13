@@ -1,0 +1,372 @@
+[
+  {
+    "id": 1,
+    "at": "2026-12-12T16:57:38.000+01:00",
+    "pollId": 1,
+    "type": "BASELINE",
+    "source": "wl",
+    "incidentId": null,
+    "kind": null,
+    "category": null,
+    "severity": null,
+    "audience": "SYSTEM",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": null,
+    "lines": [],
+    "detail": {
+      "incidents": 51,
+      "rawItems": 113
+    }
+  },
+  {
+    "id": 2,
+    "at": "2026-12-12T21:53:18.484+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:kurz:160:0c9c2faf0cd3@20261212T205318Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": true,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "60: Rettungseinsatz",
+    "lines": [
+      "60"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 17740484
+    }
+  },
+  {
+    "id": 3,
+    "at": "2026-12-12T21:53:18.484+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261212-0041@20261212T205318Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "INFO",
+    "audience": "MAIN",
+    "catchUp": true,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "U2: Schadhaftes Fahrzeug",
+    "lines": [
+      "U2"
+    ],
+    "detail": {
+      "lagMs": 2238484,
+      "pollGapMs": 17740484
+    }
+  },
+  {
+    "id": 4,
+    "at": "2026-12-12T21:53:18.484+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:lift:ftazS_1353814@20261212T205318Z",
+    "kind": "LIFT",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": true,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Bahnhof Meidling",
+    "lines": [
+      "U6"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 17740484
+    }
+  },
+  {
+    "id": 5,
+    "at": "2026-12-12T21:53:18.484+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:lift:ftazS_1354573@20261212T205318Z",
+    "kind": "LIFT",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": true,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Tscherttegasse",
+    "lines": [
+      "U6"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 17740484
+    }
+  },
+  {
+    "id": 6,
+    "at": "2026-12-12T21:53:18.484+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:lift:ftazS_475@20261212T205318Z",
+    "kind": "LIFT",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": true,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Tscherttegasse",
+    "lines": [
+      "U6"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 17740484
+    }
+  },
+  {
+    "id": 7,
+    "at": "2026-12-12T21:53:18.484+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:lift:ftazS_575@20261212T205318Z",
+    "kind": "LIFT",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": true,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Schönbrunn",
+    "lines": [
+      "U4"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 17740484
+    }
+  },
+  {
+    "id": 8,
+    "at": "2026-12-12T21:53:18.484+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:esc:ftazS_148@20261212T205318Z",
+    "kind": "ESCALATOR",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": true,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Rochusgasse",
+    "lines": [
+      "U3"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 17740484
+    }
+  },
+  {
+    "id": 9,
+    "at": "2026-12-12T21:53:18.484+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:esc:ftazS_252@20261212T205318Z",
+    "kind": "ESCALATOR",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": true,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Karlsplatz",
+    "lines": [
+      "U4"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 17740484
+    }
+  },
+  {
+    "id": 10,
+    "at": "2026-12-12T21:53:18.484+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:esc:ftazS_255@20261212T205318Z",
+    "kind": "ESCALATOR",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": true,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Karlsplatz",
+    "lines": [
+      "U1"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 17740484
+    }
+  },
+  {
+    "id": 11,
+    "at": "2026-12-12T21:53:18.484+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:esc:ftazS_259@20261212T205318Z",
+    "kind": "ESCALATOR",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": true,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Karlsplatz",
+    "lines": [
+      "U2"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 17740484
+    }
+  },
+  {
+    "id": 12,
+    "at": "2026-12-12T21:53:18.484+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:esc:ftazS_285@20261212T205318Z",
+    "kind": "ESCALATOR",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": true,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Kagran",
+    "lines": [
+      "U1"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 17740484
+    }
+  },
+  {
+    "id": 13,
+    "at": "2026-12-12T21:53:18.484+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:esc:ftazS_402@20261212T205318Z",
+    "kind": "ESCALATOR",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": true,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Westbahnhof",
+    "lines": [
+      "U3"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 17740484
+    }
+  },
+  {
+    "id": 14,
+    "at": "2026-12-12T21:53:18.484+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:esc:ftazS_526@20261212T205318Z",
+    "kind": "ESCALATOR",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": true,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Handelskai",
+    "lines": [
+      "U6"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 17740484
+    }
+  },
+  {
+    "id": 15,
+    "at": "2026-12-12T21:53:18.484+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:esc:ftazS_63@20261212T205318Z",
+    "kind": "ESCALATOR",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": true,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Stephansplatz",
+    "lines": [
+      "U1"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 17740484
+    }
+  },
+  {
+    "id": 16,
+    "at": "2026-12-12T21:53:18.484+01:00",
+    "pollId": 2,
+    "type": "ENDED",
+    "source": "wl",
+    "incidentId": "wl:kurz:160:0c9c2faf0cd3@20261212T155738Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": true,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "60: Rettungseinsatz",
+    "lines": [
+      "60"
+    ],
+    "detail": {
+      "evidence": "GAP_SUPERSEDED",
+      "endedBetween": [
+        "2026-12-12T16:57:38.000+01:00",
+        "2026-12-12T21:30:46.000+01:00"
+      ],
+      "statedEnd": null
+    }
+  }
+]

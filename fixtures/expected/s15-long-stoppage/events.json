@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "at": "2026-12-13T09:40:00.000+01:00",
+    "pollId": 1,
+    "type": "BASELINE",
+    "source": "wl",
+    "incidentId": null,
+    "kind": null,
+    "category": null,
+    "severity": null,
+    "audience": "SYSTEM",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": null,
+    "lines": [],
+    "detail": {
+      "incidents": 1,
+      "rawItems": 1
+    }
+  },
+  {
+    "id": 2,
+    "at": "2026-12-13T10:00:00.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:kurz:175:bf94f28b16b6@20261213T090000Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "SEVERE",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "75: Störung",
+    "lines": [
+      "75"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 1200000
+    }
+  },
+  {
+    "id": 3,
+    "at": "2026-12-13T10:00:00.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:kurz:176:f0f176679c99@20261213T090000Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "76: Demonstration",
+    "lines": [
+      "76"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 1200000
+    }
+  },
+  {
+    "id": 4,
+    "at": "2026-12-13T10:00:00.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:kurz:177:0c6ed0199185@20261213T090000Z",
+    "kind": "LINE",
+    "category": "WORKS",
+    "severity": "WARNING",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "77: Haltestelle Testgasse",
+    "lines": [
+      "77"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 1200000
+    }
+  }
+]

@@ -1,0 +1,178 @@
+{
+  "asOf": "2026-12-12T22:08:00.000+01:00",
+  "sections": [
+    {
+      "id": "NOW",
+      "incidentCount": 0,
+      "rows": [],
+      "stations": []
+    },
+    {
+      "id": "PLANNED",
+      "incidentCount": 2,
+      "rows": [
+        {
+          "rowId": "oebb:him:9000001@20261212T210000Z",
+          "incidentIds": [
+            "oebb:him:9000001@20261212T210000Z"
+          ],
+          "operator": "OEBB",
+          "kind": "RAIL",
+          "lines": [],
+          "title": "Bauarbeiten zwischen Wien Beispielbahnhof und Wien Musterstraße",
+          "severity": "WARNING",
+          "effect": "REDUCED_SERVICE",
+          "effectRule": "kurzfuehrung",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-12T21:00:00.000+01:00",
+          "expectedEnd": {
+            "kind": "AT",
+            "at": "2026-12-14T05:00:00.000+01:00",
+            "precision": "MINUTE",
+            "from": "field:eDate+eTime",
+            "raw": "20261214 050000"
+          },
+          "displayUntil": null,
+          "stopCount": 0,
+          "firstSeenKind": "BASELINE"
+        },
+        {
+          "rowId": "oebb:him:9000006@20261212T210000Z",
+          "incidentIds": [
+            "oebb:him:9000006@20261212T210000Z"
+          ],
+          "operator": "OEBB",
+          "kind": "RAIL",
+          "lines": [],
+          "title": "Geänderte Fahrzeiten im Nachtverkehr",
+          "severity": "INFO",
+          "effect": "MODIFIED_SERVICE",
+          "effectRule": "fahrplan",
+          "status": "ACTIVE",
+          "scope": "UNKNOWN",
+          "since": "2026-12-12T00:00:00.000+01:00",
+          "expectedEnd": {
+            "kind": "AT",
+            "at": "2026-12-13T23:59:00.000+01:00",
+            "precision": "MINUTE",
+            "from": "field:eDate+eTime",
+            "raw": "20261213 235900"
+          },
+          "displayUntil": null,
+          "stopCount": 0,
+          "firstSeenKind": "BASELINE"
+        }
+      ],
+      "stations": []
+    },
+    {
+      "id": "FACILITIES",
+      "incidentCount": 2,
+      "rows": [],
+      "stations": [
+        {
+          "station": "9900001",
+          "operator": "OEBB",
+          "lifts": [
+            {
+              "rowId": "oebb:him:9000004@20261212T210000Z",
+              "incidentIds": [
+                "oebb:him:9000004@20261212T210000Z"
+              ],
+              "operator": "OEBB",
+              "kind": "LIFT",
+              "lines": [],
+              "title": "Aufzug außer Betrieb",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": "2026-12-12T06:00:00.000+01:00",
+              "expectedEnd": {
+                "kind": "AT",
+                "at": "2026-12-19T23:59:00.000+01:00",
+                "precision": "MINUTE",
+                "from": "field:eDate+eTime",
+                "raw": "20261219 235900"
+              },
+              "displayUntil": null,
+              "stopCount": 0,
+              "firstSeenKind": "BASELINE"
+            }
+          ],
+          "escalators": []
+        },
+        {
+          "station": "9900005",
+          "operator": "OEBB",
+          "lifts": [],
+          "escalators": [
+            {
+              "rowId": "oebb:him:9000005@20261212T210000Z",
+              "incidentIds": [
+                "oebb:him:9000005@20261212T210000Z"
+              ],
+              "operator": "OEBB",
+              "kind": "ESCALATOR",
+              "lines": [],
+              "title": "Rolltreppe außer Betrieb",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": "2026-12-11T12:00:00.000+01:00",
+              "expectedEnd": {
+                "kind": "AT",
+                "at": "2026-12-22T23:59:00.000+01:00",
+                "precision": "MINUTE",
+                "from": "field:eDate+eTime",
+                "raw": "20261222 235900"
+              },
+              "displayUntil": null,
+              "stopCount": 0,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LONG_RUNNING",
+      "incidentCount": 1,
+      "rows": [
+        {
+          "rowId": "oebb:him:9000002@20261212T210000Z",
+          "incidentIds": [
+            "oebb:him:9000002@20261212T210000Z"
+          ],
+          "operator": "OEBB",
+          "kind": "RAIL",
+          "lines": [],
+          "title": "Gleiserneuerung zwischen Wien Erfundenplatz und Obersdorf Test",
+          "severity": "WARNING",
+          "effect": "DETOUR",
+          "effectRule": "umleitung",
+          "status": "ACTIVE",
+          "scope": "TOUCHES",
+          "since": "2026-12-01T00:00:00.000+01:00",
+          "expectedEnd": {
+            "kind": "AT",
+            "at": "2027-06-30T23:59:00.000+02:00",
+            "precision": "MINUTE",
+            "from": "field:eDate+eTime",
+            "raw": "20270630 235900"
+          },
+          "displayUntil": null,
+          "stopCount": 0,
+          "firstSeenKind": "BASELINE"
+        }
+      ],
+      "stations": []
+    }
+  ],
+  "lineStatus": [],
+  "hiddenCount": 1
+}

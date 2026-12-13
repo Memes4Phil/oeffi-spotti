@@ -1,0 +1,1127 @@
+{
+  "polls": [
+    {
+      "pollId": 1,
+      "at": "2026-12-12T21:12:00.413+01:00",
+      "source": "wl",
+      "outcome": "NO_ANSWER",
+      "why": "UnknownHostException",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 2,
+      "at": "2026-12-12T21:12:09.360+01:00",
+      "source": "wl",
+      "outcome": "SKIPPED",
+      "why": "gate",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 3,
+      "at": "2026-12-12T21:12:45.415+01:00",
+      "source": "wl",
+      "outcome": "NO_ANSWER",
+      "why": "UnknownHostException",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 4,
+      "at": "2026-12-12T21:13:09.361+01:00",
+      "source": "wl",
+      "outcome": "SKIPPED",
+      "why": "gate",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 5,
+      "at": "2026-12-12T21:13:51.497+01:00",
+      "source": "wl",
+      "outcome": "NO_ANSWER",
+      "why": "UnknownHostException",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 6,
+      "at": "2026-12-12T21:14:09.358+01:00",
+      "source": "wl",
+      "outcome": "SKIPPED",
+      "why": "gate",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 7,
+      "at": "2026-12-12T21:14:39.348+01:00",
+      "source": "wl",
+      "outcome": "SKIPPED",
+      "why": "gate",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 8,
+      "at": "2026-12-12T21:15:09.351+01:00",
+      "source": "wl",
+      "outcome": "SKIPPED",
+      "why": "gate",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 9,
+      "at": "2026-12-12T21:15:57.552+01:00",
+      "source": "wl",
+      "outcome": "NO_ANSWER",
+      "why": "UnknownHostException",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 10,
+      "at": "2026-12-12T21:16:09.362+01:00",
+      "source": "wl",
+      "outcome": "SKIPPED",
+      "why": "gate",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 11,
+      "at": "2026-12-12T21:16:39.357+01:00",
+      "source": "wl",
+      "outcome": "SKIPPED",
+      "why": "gate",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 12,
+      "at": "2026-12-12T21:17:09.360+01:00",
+      "source": "wl",
+      "outcome": "SKIPPED",
+      "why": "gate",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 13,
+      "at": "2026-12-12T21:17:57.664+01:00",
+      "source": "wl",
+      "outcome": "NO_ANSWER",
+      "why": "UnknownHostException",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 14,
+      "at": "2026-12-12T21:18:09.359+01:00",
+      "source": "wl",
+      "outcome": "SKIPPED",
+      "why": "gate",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 15,
+      "at": "2026-12-12T21:18:39.365+01:00",
+      "source": "wl",
+      "outcome": "SKIPPED",
+      "why": "gate",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 16,
+      "at": "2026-12-12T21:19:09.356+01:00",
+      "source": "wl",
+      "outcome": "SKIPPED",
+      "why": "gate",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 17,
+      "at": "2026-12-12T21:20:03.714+01:00",
+      "source": "wl",
+      "outcome": "NO_ANSWER",
+      "why": "UnknownHostException",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 18,
+      "at": "2026-12-12T21:20:09.352+01:00",
+      "source": "wl",
+      "outcome": "SKIPPED",
+      "why": "gate",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 19,
+      "at": "2026-12-12T21:20:39.353+01:00",
+      "source": "wl",
+      "outcome": "SKIPPED",
+      "why": "gate",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 20,
+      "at": "2026-12-12T21:21:09.355+01:00",
+      "source": "wl",
+      "outcome": "SKIPPED",
+      "why": "gate",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 21,
+      "at": "2026-12-12T21:21:39.365+01:00",
+      "source": "wl",
+      "outcome": "SKIPPED",
+      "why": "gate",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 22,
+      "at": "2026-12-12T21:22:14.461+01:00",
+      "source": "wl",
+      "outcome": "CANCELLED",
+      "why": "",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 23,
+      "at": "2026-12-12T21:23:18.482+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": true
+    },
+    {
+      "pollId": 24,
+      "at": "2026-12-12T21:23:33.863+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 25,
+      "at": "2026-12-12T21:23:59.259+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": true
+    },
+    {
+      "pollId": 26,
+      "at": "2026-12-12T21:24:29.369+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": true
+    },
+    {
+      "pollId": 27,
+      "at": "2026-12-12T21:24:59.272+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 28,
+      "at": "2026-12-12T21:25:29.368+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 29,
+      "at": "2026-12-12T21:29:00.673+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 30,
+      "at": "2026-12-12T21:29:31.459+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 31,
+      "at": "2026-12-12T21:30:00.615+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": true
+    },
+    {
+      "pollId": 32,
+      "at": "2026-12-12T21:30:31.267+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 33,
+      "at": "2026-12-12T21:31:00.719+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 34,
+      "at": "2026-12-12T21:31:30.553+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 35,
+      "at": "2026-12-12T21:32:00.545+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 36,
+      "at": "2026-12-12T21:32:30.554+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 37,
+      "at": "2026-12-12T21:33:00.474+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 38,
+      "at": "2026-12-12T21:33:30.571+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 39,
+      "at": "2026-12-12T21:34:00.568+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 40,
+      "at": "2026-12-12T21:34:30.415+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 41,
+      "at": "2026-12-12T21:35:00.575+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": true
+    },
+    {
+      "pollId": 42,
+      "at": "2026-12-12T21:35:30.576+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 43,
+      "at": "2026-12-12T21:36:00.580+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 44,
+      "at": "2026-12-12T21:36:30.580+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 45,
+      "at": "2026-12-12T21:37:01.329+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 46,
+      "at": "2026-12-12T21:37:31.319+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 47,
+      "at": "2026-12-12T21:38:01.243+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 48,
+      "at": "2026-12-12T21:38:31.749+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 49,
+      "at": "2026-12-12T21:39:01.606+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 50,
+      "at": "2026-12-12T21:39:32.162+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 51,
+      "at": "2026-12-12T21:40:01.604+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": true
+    },
+    {
+      "pollId": 52,
+      "at": "2026-12-12T21:40:31.335+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 53,
+      "at": "2026-12-12T21:41:01.333+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 54,
+      "at": "2026-12-12T21:41:31.236+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 55,
+      "at": "2026-12-12T21:42:01.452+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 56,
+      "at": "2026-12-12T21:42:31.214+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 57,
+      "at": "2026-12-12T21:43:01.348+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 58,
+      "at": "2026-12-12T21:43:31.354+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 59,
+      "at": "2026-12-12T21:44:01.361+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 60,
+      "at": "2026-12-12T21:44:31.264+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 61,
+      "at": "2026-12-12T21:45:01.271+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 62,
+      "at": "2026-12-12T21:45:31.370+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 63,
+      "at": "2026-12-12T21:46:01.274+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 64,
+      "at": "2026-12-12T21:46:31.377+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 65,
+      "at": "2026-12-12T21:47:01.385+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 66,
+      "at": "2026-12-12T21:47:31.388+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 67,
+      "at": "2026-12-12T21:48:01.284+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 68,
+      "at": "2026-12-12T21:48:31.394+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 69,
+      "at": "2026-12-12T21:49:01.503+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 70,
+      "at": "2026-12-12T21:49:31.305+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 71,
+      "at": "2026-12-12T21:50:01.300+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 72,
+      "at": "2026-12-12T21:50:35.485+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 73,
+      "at": "2026-12-12T21:51:02.125+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 74,
+      "at": "2026-12-12T21:51:32.227+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 75,
+      "at": "2026-12-12T21:52:01.672+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 76,
+      "at": "2026-12-12T21:52:31.745+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 77,
+      "at": "2026-12-12T21:53:01.372+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 78,
+      "at": "2026-12-12T21:53:32.260+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": true
+    },
+    {
+      "pollId": 79,
+      "at": "2026-12-12T21:54:01.785+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 80,
+      "at": "2026-12-12T21:54:31.388+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": true
+    },
+    {
+      "pollId": 81,
+      "at": "2026-12-12T21:55:01.501+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": true
+    },
+    {
+      "pollId": 82,
+      "at": "2026-12-12T21:55:31.598+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 83,
+      "at": "2026-12-12T21:56:01.750+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 84,
+      "at": "2026-12-12T21:56:31.406+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 85,
+      "at": "2026-12-12T21:57:01.405+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 86,
+      "at": "2026-12-12T21:57:31.418+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 87,
+      "at": "2026-12-12T21:58:02.183+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 88,
+      "at": "2026-12-12T21:58:31.631+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 89,
+      "at": "2026-12-12T21:59:02.067+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 90,
+      "at": "2026-12-12T21:59:31.653+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 91,
+      "at": "2026-12-12T22:00:01.993+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 92,
+      "at": "2026-12-12T22:00:32.917+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 93,
+      "at": "2026-12-12T22:01:01.559+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 94,
+      "at": "2026-12-12T22:01:31.910+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 95,
+      "at": "2026-12-12T22:02:02.210+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 96,
+      "at": "2026-12-12T22:02:31.233+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 97,
+      "at": "2026-12-12T22:03:01.468+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 98,
+      "at": "2026-12-12T22:03:31.425+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 99,
+      "at": "2026-12-12T22:04:01.401+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 100,
+      "at": "2026-12-12T22:04:31.353+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 101,
+      "at": "2026-12-12T22:05:01.365+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": true
+    },
+    {
+      "pollId": 102,
+      "at": "2026-12-12T22:05:31.482+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 103,
+      "at": "2026-12-12T22:06:01.376+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 104,
+      "at": "2026-12-12T22:06:31.427+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 105,
+      "at": "2026-12-12T22:07:01.796+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 106,
+      "at": "2026-12-12T22:07:20.570+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 107,
+      "at": "2026-12-12T22:07:49.862+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 108,
+      "at": "2026-12-12T22:08:19.901+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 109,
+      "at": "2026-12-12T22:08:51.070+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 110,
+      "at": "2026-12-12T22:09:20.559+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 111,
+      "at": "2026-12-12T22:09:49.998+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": true
+    },
+    {
+      "pollId": 112,
+      "at": "2026-12-12T22:10:20.531+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 113,
+      "at": "2026-12-12T22:10:50.460+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 114,
+      "at": "2026-12-12T22:11:19.852+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": true
+    },
+    {
+      "pollId": 115,
+      "at": "2026-12-12T22:11:50.444+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": true
+    },
+    {
+      "pollId": 116,
+      "at": "2026-12-12T22:12:19.849+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 117,
+      "at": "2026-12-12T22:12:50.204+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 118,
+      "at": "2026-12-12T22:13:19.614+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 64,
+      "changed": false
+    },
+    {
+      "pollId": 119,
+      "at": "2026-12-12T22:13:49.622+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": true
+    },
+    {
+      "pollId": 120,
+      "at": "2026-12-12T22:14:19.735+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 63,
+      "changed": false
+    },
+    {
+      "pollId": 121,
+      "at": "2026-12-12T22:14:49.636+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": true
+    },
+    {
+      "pollId": 122,
+      "at": "2026-12-12T22:15:19.737+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    }
+  ],
+  "sources": [
+    {
+      "source": "wl",
+      "seeded": true,
+      "lastAttemptAt": "2026-12-12T22:15:19.737+01:00",
+      "lastOkAt": "2026-12-12T22:15:19.737+01:00",
+      "outcome": "OK",
+      "why": "",
+      "consecutiveFails": 0,
+      "down": false,
+      "lastItemCount": 62,
+      "prevCounts": {
+        "aufzugsinfo": 10,
+        "fahrtreppeninfo": 33,
+        "stoerungkurz": 17,
+        "stoerunglang": 2
+      },
+      "holds": {
+        "aufzugsinfo": 0,
+        "fahrtreppeninfo": 0,
+        "stoerungkurz": 0,
+        "stoerunglang": 0
+      }
+    }
+  ]
+}

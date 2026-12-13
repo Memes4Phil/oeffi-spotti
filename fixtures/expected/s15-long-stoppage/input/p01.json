@@ -1,0 +1,57 @@
+{
+  "message": {
+    "value": "OK",
+    "messageCode": 1,
+    "serverTime": "2026-12-13T09:40:00.000+0100"
+  },
+  "data": {
+    "trafficInfoCategories": [
+      {
+        "id": 1,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "aufzugsinfo",
+        "title": "Aufzugsstörungen"
+      },
+      {
+        "id": 2,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "stoerunglang",
+        "title": "Störung Lang"
+      },
+      {
+        "id": 3,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "stoerungkurz",
+        "title": "Störung Kurz"
+      },
+      {
+        "id": 4,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "fahrtreppeninfo",
+        "title": "Fahrtreppenstörungen"
+      }
+    ],
+    "trafficInfos": [
+      {
+        "refTrafficInfoCategoryId": 1,
+        "name": "ftazS_9901",
+        "parentName": "ftazS_9901",
+        "title": "Musterplatz",
+        "description": "Bahnsteig - Ausgang Beispielgasse",
+        "elevatorId": "MP 01",
+        "attributes": {
+          "reason": "Defekt",
+          "station": "Musterplatz",
+          "location": "Bahnsteig - Ausgang Beispielgasse",
+          "status": "außer Betrieb"
+        },
+        "relatedLines": [
+          "U9"
+        ],
+        "relatedStops": [
+          9900
+        ]
+      }
+    ]
+  }
+}

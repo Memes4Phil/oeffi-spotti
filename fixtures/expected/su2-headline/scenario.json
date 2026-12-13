@@ -1,0 +1,14 @@
+{
+  "name": "su2-headline",
+  "rulesVersion": 1,
+  "zone": "Europe/Vienna",
+  "sources": {
+    "wl": {}
+  },
+  "polls": [
+    {"at":"2026-12-12T22:20:30.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"removeItems","names":["I20261212-0041-F01"]}],"synthetic":"last recorded answer without I20261212-0041-F01"},
+    {"at":"2026-12-12T22:21:00.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"removeItems","names":["I20261212-0041-F01"]},{"op":"addItemsFrom","body":"input/u2-items.json","names":["I20261212-0099"]}],"synthetic":"invented U2 message added"},
+    {"at":"2026-12-12T22:21:30.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"removeItems","names":["I20261212-0041-F01"]},{"op":"addItemsFrom","body":"input/u2-items.json","names":["I20261212-0099","R8647-0","R8648-0","R8649-0","R8650-0"]}],"synthetic":"invented U2 message and four headline copies"},
+    {"at":"2026-12-12T22:22:00.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"removeItems","names":["I20261212-0041-F01"]},{"op":"addItemsFrom","body":"input/u2-items.json","names":["I20261212-0099","R8647-0","R8648-0","R8649-0","R8650-0"]}],"synthetic":"invented U2 message and four headline copies"}
+  ]
+}

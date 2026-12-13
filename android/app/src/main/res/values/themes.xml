@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Window theme only; the Material 3 theme itself is applied in Compose (ui/Theme.kt). -->
-    <style name="Theme.OeffiSpotti" parent="android:Theme.Material.Light.NoActionBar" />
+    <!-- Window theme only; the Material 3 theme itself is applied in Compose (ui/Theme.kt). Dark first: the window
+         background is the art background, so no light frame shows before the first screen is drawn. -->
+    <style name="Theme.OeffiSpotti" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/app_background</item>
+        <item name="android:windowSplashScreenBackground">@color/app_background</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
 </resources>

@@ -1,0 +1,1957 @@
+{
+  "asOf": "2026-12-12T22:22:00.000+01:00",
+  "sections": [
+    {
+      "id": "NOW",
+      "incidentCount": 4,
+      "rows": [
+        {
+          "rowId": "wl:lang:I20261212-0099@20261212T212100Z",
+          "incidentIds": [
+            "wl:lang:I20261212-0099@20261212T212100Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 302,
+              "name": "U2",
+              "type": "ptMetro"
+            }
+          ],
+          "title": "U2: Schadhaftes Fahrzeug",
+          "severity": "SEVERE",
+          "effect": "NO_SERVICE",
+          "effectRule": "kein_betrieb",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-12T22:19:00.000+01:00",
+          "expectedEnd": {
+            "kind": "AT",
+            "at": "2026-12-12T21:40:00.000+01:00",
+            "precision": "MINUTE",
+            "from": "text",
+            "raw": "Voraussichtliche Dauer: 21:40 Uhr"
+          },
+          "displayUntil": null,
+          "stopCount": 4,
+          "firstSeenKind": "LIVE"
+        },
+        {
+          "rowId": "wl:kurz:0:92258d4d7bc1@20261212T212030Z",
+          "incidentIds": [
+            "wl:kurz:0:92258d4d7bc1@20261212T212030Z"
+          ],
+          "operator": "WL",
+          "kind": "STOP",
+          "lines": [],
+          "title": "Kein Halt",
+          "severity": "WARNING",
+          "effect": "MODIFIED_SERVICE",
+          "effectRule": "kein_halt",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-12T15:01:37.000+01:00",
+          "expectedEnd": {
+            "kind": "AT",
+            "at": "2026-12-12T22:30:00.000+01:00",
+            "precision": "MINUTE",
+            "from": "text",
+            "raw": "bis 22:30 Uhr"
+          },
+          "displayUntil": "2026-12-12T22:30:00.000+01:00",
+          "stopCount": 2,
+          "firstSeenKind": "BASELINE"
+        },
+        {
+          "rowId": "wl:kurz:171:329ad9d9756e@20261212T212030Z",
+          "incidentIds": [
+            "wl:kurz:171:329ad9d9756e@20261212T212030Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 171,
+              "name": "71",
+              "type": null
+            }
+          ],
+          "title": "71: Demonstration",
+          "severity": "WARNING",
+          "effect": "DETOUR",
+          "effectRule": "umleitung",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-12T14:03:33.000+01:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": "2026-12-12T23:30:00.000+01:00",
+          "stopCount": 7,
+          "firstSeenKind": "BASELINE"
+        },
+        {
+          "rowId": "wl:lang:I20261212-0043@20261212T212030Z",
+          "incidentIds": [
+            "wl:lang:I20261212-0043@20261212T212030Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 495,
+              "name": "95A",
+              "type": "ptBusCity"
+            }
+          ],
+          "title": "95A: Verspätungen",
+          "severity": "INFO",
+          "effect": "SIGNIFICANT_DELAYS",
+          "effectRule": "unregelmaessig",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-12T21:54:00.000+01:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": null,
+          "stopCount": 0,
+          "firstSeenKind": "BASELINE"
+        }
+      ],
+      "stations": []
+    },
+    {
+      "id": "PLANNED",
+      "incidentCount": 3,
+      "rows": [
+        {
+          "rowId": "wl:kurz:480:a3d082a2ebc7@20261212T212030Z",
+          "incidentIds": [
+            "wl:kurz:480:a3d082a2ebc7@20261212T212030Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 480,
+              "name": "80A",
+              "type": null
+            }
+          ],
+          "title": "80A: Bauarbeiten",
+          "severity": "WARNING",
+          "effect": "REDUCED_SERVICE",
+          "effectRule": "kurzfuehrung",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-12T00:00:24.000+01:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": "2026-12-12T23:59:59.000+01:00",
+          "stopCount": 1,
+          "firstSeenKind": "BASELINE"
+        },
+        {
+          "rowId": "wl:kurz:466:0b152c801306@20261212T212030Z",
+          "incidentIds": [
+            "wl:kurz:466:0b152c801306@20261212T212030Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 466,
+              "name": "66A",
+              "type": null
+            }
+          ],
+          "title": "66A: Bauarbeiten",
+          "severity": "INFO",
+          "effect": "STOP_MOVED",
+          "effectRule": "halt_verlegt",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-12T04:40:08.000+01:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": "2026-12-13T01:00:00.000+01:00",
+          "stopCount": 1,
+          "firstSeenKind": "BASELINE"
+        },
+        {
+          "rowId": "wl:kurz:474:6bb57dfd66a2@20261212T212030Z",
+          "incidentIds": [
+            "wl:kurz:474:6bb57dfd66a2@20261212T212030Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 474,
+              "name": "74A",
+              "type": null
+            }
+          ],
+          "title": "74A: Bauarbeiten",
+          "severity": "INFO",
+          "effect": "STOP_MOVED",
+          "effectRule": "halt_verlegt",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-12T00:00:23.000+01:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": "2026-12-12T23:59:59.000+01:00",
+          "stopCount": 1,
+          "firstSeenKind": "BASELINE"
+        }
+      ],
+      "stations": []
+    },
+    {
+      "id": "FACILITIES",
+      "incidentCount": 43,
+      "rows": [],
+      "stations": [
+        {
+          "station": "Alterlaa",
+          "operator": "WL",
+          "lifts": [],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_472@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_472@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U6",
+                  "type": null
+                }
+              ],
+              "title": "Alterlaa",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        },
+        {
+          "station": "Aspernstraße",
+          "operator": "WL",
+          "lifts": [
+            {
+              "rowId": "wl:lift:ftazS_1031289@20261212T212030Z",
+              "incidentIds": [
+                "wl:lift:ftazS_1031289@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "LIFT",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U2",
+                  "type": null
+                }
+              ],
+              "title": "Aspernstraße",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            }
+          ],
+          "escalators": []
+        },
+        {
+          "station": "Bahnhof Meidling",
+          "operator": "WL",
+          "lifts": [
+            {
+              "rowId": "wl:lift:ftazS_1353814@20261212T212030Z",
+              "incidentIds": [
+                "wl:lift:ftazS_1353814@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "LIFT",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U6",
+                  "type": null
+                }
+              ],
+              "title": "Bahnhof Meidling",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 0,
+              "firstSeenKind": "BASELINE"
+            }
+          ],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_217@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_217@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U6",
+                  "type": null
+                }
+              ],
+              "title": "Bahnhof Meidling",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 0,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        },
+        {
+          "station": "Eichenstraße",
+          "operator": "WL",
+          "lifts": [],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_712@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_712@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [],
+              "title": "Eichenstraße",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "AT",
+                "at": "2026-12-21T23:59:00.000+01:00",
+                "precision": "DAY",
+                "from": "text",
+                "raw": "bis 21.12.2026"
+              },
+              "displayUntil": null,
+              "stopCount": 0,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        },
+        {
+          "station": "Enkplatz",
+          "operator": "WL",
+          "lifts": [
+            {
+              "rowId": "wl:lift:ftazS_756@20261212T212030Z",
+              "incidentIds": [
+                "wl:lift:ftazS_756@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "LIFT",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U3",
+                  "type": null
+                }
+              ],
+              "title": "Enkplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            }
+          ],
+          "escalators": []
+        },
+        {
+          "station": "Frankhplatz",
+          "operator": "WL",
+          "lifts": [],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_1354522@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_1354522@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [],
+              "title": "Frankhplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 0,
+              "firstSeenKind": "BASELINE"
+            },
+            {
+              "rowId": "wl:esc:ftazS_1354523@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_1354523@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [],
+              "title": "Frankhplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 0,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        },
+        {
+          "station": "Handelskai",
+          "operator": "WL",
+          "lifts": [],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_526@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_526@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U6",
+                  "type": null
+                }
+              ],
+              "title": "Handelskai",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        },
+        {
+          "station": "Kagran",
+          "operator": "WL",
+          "lifts": [],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_285@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_285@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U1",
+                  "type": null
+                }
+              ],
+              "title": "Kagran",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        },
+        {
+          "station": "Kagraner Platz",
+          "operator": "WL",
+          "lifts": [],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_1017114@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_1017114@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U1",
+                  "type": null
+                }
+              ],
+              "title": "Kagraner Platz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        },
+        {
+          "station": "Karlsplatz",
+          "operator": "WL",
+          "lifts": [],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_241@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_241@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U4",
+                  "type": null
+                }
+              ],
+              "title": "Karlsplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 0,
+              "firstSeenKind": "BASELINE"
+            },
+            {
+              "rowId": "wl:esc:ftazS_245@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_245@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U1",
+                  "type": null
+                }
+              ],
+              "title": "Karlsplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 0,
+              "firstSeenKind": "BASELINE"
+            },
+            {
+              "rowId": "wl:esc:ftazS_252@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_252@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U4",
+                  "type": null
+                }
+              ],
+              "title": "Karlsplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 0,
+              "firstSeenKind": "BASELINE"
+            },
+            {
+              "rowId": "wl:esc:ftazS_253@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_253@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U2",
+                  "type": null
+                }
+              ],
+              "title": "Karlsplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 0,
+              "firstSeenKind": "BASELINE"
+            },
+            {
+              "rowId": "wl:esc:ftazS_254@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_254@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U2",
+                  "type": null
+                }
+              ],
+              "title": "Karlsplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 0,
+              "firstSeenKind": "BASELINE"
+            },
+            {
+              "rowId": "wl:esc:ftazS_255@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_255@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U1",
+                  "type": null
+                }
+              ],
+              "title": "Karlsplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 0,
+              "firstSeenKind": "BASELINE"
+            },
+            {
+              "rowId": "wl:esc:ftazS_261@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_261@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U1",
+                  "type": null
+                }
+              ],
+              "title": "Karlsplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 0,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        },
+        {
+          "station": "Keplerplatz",
+          "operator": "WL",
+          "lifts": [
+            {
+              "rowId": "wl:lift:ftazS_711@20261212T212030Z",
+              "incidentIds": [
+                "wl:lift:ftazS_711@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "LIFT",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U1",
+                  "type": null
+                }
+              ],
+              "title": "Keplerplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "AT",
+                "at": "2026-12-18T23:59:00.000+01:00",
+                "precision": "DAY",
+                "from": "text",
+                "raw": "bis 18.12.2026"
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            }
+          ],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_38@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_38@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U1",
+                  "type": null
+                }
+              ],
+              "title": "Keplerplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        },
+        {
+          "station": "Kliebergasse",
+          "operator": "WL",
+          "lifts": [
+            {
+              "rowId": "wl:lift:ftazS_1017625@20261212T212030Z",
+              "incidentIds": [
+                "wl:lift:ftazS_1017625@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "LIFT",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "1",
+                  "type": null
+                },
+                {
+                  "id": null,
+                  "name": "62",
+                  "type": null
+                },
+                {
+                  "id": null,
+                  "name": "WLB",
+                  "type": null
+                }
+              ],
+              "title": "Kliebergasse",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "AT",
+                "at": "2026-12-31T23:59:00.000+01:00",
+                "precision": "DAY",
+                "from": "text",
+                "raw": "bis 31.12.2026"
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            },
+            {
+              "rowId": "wl:lift:ftazS_1017626@20261212T212030Z",
+              "incidentIds": [
+                "wl:lift:ftazS_1017626@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "LIFT",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "18",
+                  "type": null
+                }
+              ],
+              "title": "Kliebergasse",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "AT",
+                "at": "2026-12-31T23:59:00.000+01:00",
+                "precision": "DAY",
+                "from": "text",
+                "raw": "bis 31.12.2026"
+              },
+              "displayUntil": null,
+              "stopCount": 1,
+              "firstSeenKind": "BASELINE"
+            }
+          ],
+          "escalators": []
+        },
+        {
+          "station": "Landstraße",
+          "operator": "WL",
+          "lifts": [],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_274@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_274@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U3",
+                  "type": null
+                }
+              ],
+              "title": "Landstraße",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        },
+        {
+          "station": "Neubaugasse",
+          "operator": "WL",
+          "lifts": [],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_359@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_359@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U3",
+                  "type": null
+                }
+              ],
+              "title": "Neubaugasse",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        },
+        {
+          "station": "Pilgramgasse",
+          "operator": "WL",
+          "lifts": [
+            {
+              "rowId": "wl:lift:ftazS_566@20261212T212030Z",
+              "incidentIds": [
+                "wl:lift:ftazS_566@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "LIFT",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U4",
+                  "type": null
+                }
+              ],
+              "title": "Pilgramgasse",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "AT",
+                "at": "2030-12-31T23:59:00.000+01:00",
+                "precision": "YEAR",
+                "from": "text",
+                "raw": "bis 2030"
+              },
+              "displayUntil": null,
+              "stopCount": 1,
+              "firstSeenKind": "BASELINE"
+            }
+          ],
+          "escalators": []
+        },
+        {
+          "station": "Praterstern",
+          "operator": "WL",
+          "lifts": [],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_229@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_229@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U1",
+                  "type": null
+                }
+              ],
+              "title": "Praterstern",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "AT",
+                "at": "2027-01-29T23:59:00.000+01:00",
+                "precision": "DAY",
+                "from": "text",
+                "raw": "bis 29.01.2027"
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        },
+        {
+          "station": "Rathaus",
+          "operator": "WL",
+          "lifts": [
+            {
+              "rowId": "wl:lift:ftazS_627@20261212T212030Z",
+              "incidentIds": [
+                "wl:lift:ftazS_627@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "LIFT",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U2",
+                  "type": null
+                }
+              ],
+              "title": "Rathaus",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "AT",
+                "at": "2030-12-31T23:59:00.000+01:00",
+                "precision": "YEAR",
+                "from": "text",
+                "raw": "bis 2030"
+              },
+              "displayUntil": null,
+              "stopCount": 1,
+              "firstSeenKind": "BASELINE"
+            }
+          ],
+          "escalators": []
+        },
+        {
+          "station": "Rochusgasse",
+          "operator": "WL",
+          "lifts": [],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_148@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_148@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U3",
+                  "type": null
+                }
+              ],
+              "title": "Rochusgasse",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        },
+        {
+          "station": "Schlachthausgasse",
+          "operator": "WL",
+          "lifts": [],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_168@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_168@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U3",
+                  "type": null
+                }
+              ],
+              "title": "Schlachthausgasse",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "AT",
+                "at": "2026-12-21T23:59:00.000+01:00",
+                "precision": "DAY",
+                "from": "text",
+                "raw": "bis 21.12.2026"
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        },
+        {
+          "station": "Schwedenplatz",
+          "operator": "WL",
+          "lifts": [],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_126@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_126@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U1",
+                  "type": null
+                }
+              ],
+              "title": "Schwedenplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        },
+        {
+          "station": "Schönbrunn",
+          "operator": "WL",
+          "lifts": [
+            {
+              "rowId": "wl:lift:ftazS_575@20261212T212030Z",
+              "incidentIds": [
+                "wl:lift:ftazS_575@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "LIFT",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U4",
+                  "type": null
+                }
+              ],
+              "title": "Schönbrunn",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 1,
+              "firstSeenKind": "BASELINE"
+            }
+          ],
+          "escalators": []
+        },
+        {
+          "station": "Simmering",
+          "operator": "WL",
+          "lifts": [],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_753@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_753@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U3",
+                  "type": null
+                }
+              ],
+              "title": "Simmering",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        },
+        {
+          "station": "Stephansplatz",
+          "operator": "WL",
+          "lifts": [],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_54@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_54@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U1",
+                  "type": null
+                }
+              ],
+              "title": "Stephansplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "AT",
+                "at": "2026-12-21T23:59:00.000+01:00",
+                "precision": "DAY",
+                "from": "text",
+                "raw": "bis 21.12.2026"
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            },
+            {
+              "rowId": "wl:esc:ftazS_56@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_56@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U1",
+                  "type": null
+                }
+              ],
+              "title": "Stephansplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            },
+            {
+              "rowId": "wl:esc:ftazS_62@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_62@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U1",
+                  "type": null
+                }
+              ],
+              "title": "Stephansplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            },
+            {
+              "rowId": "wl:esc:ftazS_63@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_63@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U1",
+                  "type": null
+                }
+              ],
+              "title": "Stephansplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        },
+        {
+          "station": "Stubentor",
+          "operator": "WL",
+          "lifts": [],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_161@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_161@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U3",
+                  "type": null
+                }
+              ],
+              "title": "Stubentor",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "AT",
+                "at": "2026-12-14T23:59:00.000+01:00",
+                "precision": "DAY",
+                "from": "text",
+                "raw": "bis 14.12.2026"
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            },
+            {
+              "rowId": "wl:esc:ftazS_162@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_162@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U3",
+                  "type": null
+                }
+              ],
+              "title": "Stubentor",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        },
+        {
+          "station": "Tscherttegasse",
+          "operator": "WL",
+          "lifts": [
+            {
+              "rowId": "wl:lift:ftazS_475@20261212T212030Z",
+              "incidentIds": [
+                "wl:lift:ftazS_475@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "LIFT",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U6",
+                  "type": null
+                }
+              ],
+              "title": "Tscherttegasse",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 1,
+              "firstSeenKind": "BASELINE"
+            }
+          ],
+          "escalators": []
+        },
+        {
+          "station": "Volkstheater",
+          "operator": "WL",
+          "lifts": [],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_90@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_90@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U3",
+                  "type": null
+                }
+              ],
+              "title": "Volkstheater",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        },
+        {
+          "station": "Westbahnhof",
+          "operator": "WL",
+          "lifts": [],
+          "escalators": [
+            {
+              "rowId": "wl:esc:ftazS_399@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_399@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U3",
+                  "type": null
+                }
+              ],
+              "title": "Westbahnhof",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            },
+            {
+              "rowId": "wl:esc:ftazS_402@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_402@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U3",
+                  "type": null
+                }
+              ],
+              "title": "Westbahnhof",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            },
+            {
+              "rowId": "wl:esc:ftazS_407@20261212T212030Z",
+              "incidentIds": [
+                "wl:esc:ftazS_407@20261212T212030Z"
+              ],
+              "operator": "WL",
+              "kind": "ESCALATOR",
+              "lines": [
+                {
+                  "id": null,
+                  "name": "U3",
+                  "type": null
+                }
+              ],
+              "title": "Westbahnhof",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 2,
+              "firstSeenKind": "BASELINE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LONG_RUNNING",
+      "incidentCount": 3,
+      "rows": [
+        {
+          "rowId": "wl:kurz:S:a95db6fbcaec@20261212T212030Z",
+          "incidentIds": [
+            "wl:kurz:S:a95db6fbcaec@20261212T212030Z"
+          ],
+          "operator": "WL",
+          "kind": "STOP",
+          "lines": [],
+          "title": "Sperre Bahnsteig Richtung Floridsdorf",
+          "severity": "WARNING",
+          "effect": "MODIFIED_SERVICE",
+          "effectRule": "kein_halt",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-09-14T04:00:00.000+02:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": "2026-12-31T23:59:00.000+01:00",
+          "stopCount": 1,
+          "firstSeenKind": "BASELINE"
+        },
+        {
+          "rowId": "wl:kurz:S:993d6deeea29@20261212T212030Z",
+          "incidentIds": [
+            "wl:kurz:S:993d6deeea29@20261212T212030Z"
+          ],
+          "operator": "WL",
+          "kind": "STOP",
+          "lines": [],
+          "title": "Haltestelle Stadionbrücke im Rahmen des Straßenbahn-Neubaus der Linie 18 aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
+          "severity": "WARNING",
+          "effect": "MODIFIED_SERVICE",
+          "effectRule": "kein_halt",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-07-13T14:07:00.000+02:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": "2026-12-31T14:07:00.000+01:00",
+          "stopCount": 2,
+          "firstSeenKind": "BASELINE"
+        },
+        {
+          "rowId": "wl:kurz:S:c833aa84a1fa@20261212T212030Z",
+          "incidentIds": [
+            "wl:kurz:S:c833aa84a1fa@20261212T212030Z"
+          ],
+          "operator": "WL",
+          "kind": "STOP",
+          "lines": [],
+          "title": "Haltestelle Parlament zur Beschleunigung der Straßenbahnlinien dauerhaft aufgelassen. Bitte auf nahegelegene Haltestellen ausweichen.",
+          "severity": "WARNING",
+          "effect": "MODIFIED_SERVICE",
+          "effectRule": "kein_halt",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-07-13T13:56:00.000+02:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": "2026-12-31T13:59:00.000+01:00",
+          "stopCount": 2,
+          "firstSeenKind": "BASELINE"
+        }
+      ],
+      "stations": []
+    }
+  ],
+  "lineStatus": [
+    {
+      "line": {
+        "id": 466,
+        "name": "66A",
+        "type": null
+      },
+      "worst": "INFO",
+      "incidentIds": [
+        "wl:kurz:466:0b152c801306@20261212T212030Z"
+      ]
+    },
+    {
+      "line": {
+        "id": 171,
+        "name": "71",
+        "type": null
+      },
+      "worst": "WARNING",
+      "incidentIds": [
+        "wl:kurz:171:329ad9d9756e@20261212T212030Z"
+      ]
+    },
+    {
+      "line": {
+        "id": 474,
+        "name": "74A",
+        "type": null
+      },
+      "worst": "INFO",
+      "incidentIds": [
+        "wl:kurz:474:6bb57dfd66a2@20261212T212030Z"
+      ]
+    },
+    {
+      "line": {
+        "id": 480,
+        "name": "80A",
+        "type": null
+      },
+      "worst": "WARNING",
+      "incidentIds": [
+        "wl:kurz:480:a3d082a2ebc7@20261212T212030Z"
+      ]
+    },
+    {
+      "line": {
+        "id": 495,
+        "name": "95A",
+        "type": "ptBusCity"
+      },
+      "worst": "INFO",
+      "incidentIds": [
+        "wl:lang:I20261212-0043@20261212T212030Z"
+      ]
+    },
+    {
+      "line": {
+        "id": 302,
+        "name": "U2",
+        "type": "ptMetro"
+      },
+      "worst": "SEVERE",
+      "incidentIds": [
+        "wl:lang:I20261212-0099@20261212T212100Z"
+      ]
+    }
+  ],
+  "hiddenCount": 0
+}

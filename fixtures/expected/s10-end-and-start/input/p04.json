@@ -1,0 +1,174 @@
+{
+  "message": {
+    "value": "OK",
+    "messageCode": 1,
+    "serverTime": "2026-12-13T10:01:30.000+0100"
+  },
+  "data": {
+    "trafficInfoCategories": [
+      {
+        "id": 1,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "aufzugsinfo",
+        "title": "Aufzugsstörungen"
+      },
+      {
+        "id": 2,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "stoerunglang",
+        "title": "Störung Lang"
+      },
+      {
+        "id": 3,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "stoerungkurz",
+        "title": "Störung Kurz"
+      },
+      {
+        "id": 4,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "fahrtreppeninfo",
+        "title": "Fahrtreppenstörungen"
+      }
+    ],
+    "trafficInfos": [
+      {
+        "refTrafficInfoCategoryId": 1,
+        "name": "ftazS_9901",
+        "parentName": "ftazS_9901",
+        "title": "Musterplatz",
+        "description": "Bahnsteig - Ausgang Beispielgasse",
+        "elevatorId": "MP 01",
+        "attributes": {
+          "reason": "Defekt",
+          "station": "Musterplatz",
+          "location": "Bahnsteig - Ausgang Beispielgasse",
+          "status": "außer Betrieb"
+        },
+        "relatedLines": [
+          "U9"
+        ],
+        "relatedStops": [
+          9900
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 2,
+        "alertCauseId": 7,
+        "alertCause": "emergency medical services",
+        "reasonId": 9,
+        "reasonName": "Rettungseinsatz",
+        "name": "I20261213-1003",
+        "parentName": "I20261213-1003",
+        "priority": "1",
+        "owner": "WL",
+        "title": "63: Rettungseinsatz",
+        "description": "Linie 63: Wegen eines Rettungseinsatzes kommt es zu Verspätungen.",
+        "time": {
+          "start": "2026-12-13T09:59:00.000+0100",
+          "end": "2026-12-13T10:01:20.000+0100",
+          "created": "2026-12-13T09:59:00.000+0100"
+        },
+        "status": "resolved",
+        "relatedLines": [
+          "63"
+        ],
+        "relatedLinesDetails": [
+          {
+            "lineId": 163,
+            "lineName": "63",
+            "vehicleType": "ptBusCity"
+          }
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "alertCauseId": 255,
+        "alertCause": "undefined alert cause",
+        "reasonId": 0,
+        "reasonName": "undefined",
+        "name": "R9402-164",
+        "parentName": "R9402-164",
+        "title": "Falschparker\nBetrieb ab Musterplatz",
+        "description": "Falschparker\nBetrieb ab Musterplatz",
+        "time": {
+          "start": "2026-12-13T09:40:00.000+0100"
+        },
+        "relatedLines": [
+          "64"
+        ],
+        "relatedStops": [
+          9402
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "alertCauseId": 255,
+        "alertCause": "undefined alert cause",
+        "reasonId": 0,
+        "reasonName": "undefined",
+        "name": "R9501-165",
+        "parentName": "R9501-165",
+        "title": "Fahrtbehinderung\nVerkehrsunfall",
+        "description": "Fahrtbehinderung\nVerkehrsunfall",
+        "time": {
+          "start": "2026-12-13T09:58:00.000+0100"
+        },
+        "relatedLines": [
+          "65"
+        ],
+        "relatedStops": [
+          9501
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "alertCauseId": 255,
+        "alertCause": "undefined alert cause",
+        "reasonId": 0,
+        "reasonName": "undefined",
+        "name": "R9601-166",
+        "parentName": "R9601-166",
+        "title": "Fahrtbehinderung\nWeichenstörung",
+        "description": "Fahrtbehinderung\nWeichenstörung",
+        "time": {
+          "start": "2026-12-13T10:00:00.000+0100"
+        },
+        "relatedLines": [
+          "66"
+        ],
+        "relatedStops": [
+          9601
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 2,
+        "alertCauseId": 7,
+        "alertCause": "technical problem",
+        "reasonId": 9,
+        "reasonName": "Weichenstörung",
+        "name": "I20261213-1008",
+        "parentName": "I20261213-1008",
+        "priority": "1",
+        "owner": "WL",
+        "title": "66: Weichenstörung",
+        "description": "Linie 66: Wegen einer Weichenstörung kommt es zu Unregelmäßigkeiten.",
+        "time": {
+          "start": "2026-12-13T10:00:50.000+0100",
+          "created": "2026-12-13T10:00:50.000+0100"
+        },
+        "status": "active",
+        "relatedLines": [
+          "66"
+        ],
+        "relatedLinesDetails": [
+          {
+            "lineId": 166,
+            "lineName": "66",
+            "vehicleType": "ptBusCity"
+          }
+        ]
+      }
+    ]
+  }
+}

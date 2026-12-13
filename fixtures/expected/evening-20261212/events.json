@@ -1,0 +1,320 @@
+[
+  {
+    "id": 1,
+    "at": "2026-12-12T21:13:51.497+01:00",
+    "pollId": 5,
+    "type": "SOURCE_DOWN",
+    "source": "wl",
+    "incidentId": null,
+    "kind": null,
+    "category": null,
+    "severity": null,
+    "audience": "SYSTEM",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": null,
+    "lines": [],
+    "detail": {
+      "why": "UnknownHostException",
+      "fails": 3
+    }
+  },
+  {
+    "id": 2,
+    "at": "2026-12-12T21:23:18.482+01:00",
+    "pollId": 23,
+    "type": "SOURCE_BACK",
+    "source": "wl",
+    "incidentId": null,
+    "kind": null,
+    "category": null,
+    "severity": null,
+    "audience": "SYSTEM",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": null,
+    "lines": [],
+    "detail": {}
+  },
+  {
+    "id": 3,
+    "at": "2026-12-12T21:23:18.482+01:00",
+    "pollId": 23,
+    "type": "BASELINE",
+    "source": "wl",
+    "incidentId": null,
+    "kind": null,
+    "category": null,
+    "severity": null,
+    "audience": "SYSTEM",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": null,
+    "lines": [],
+    "detail": {
+      "incidents": 54,
+      "rawItems": 64
+    }
+  },
+  {
+    "id": 4,
+    "at": "2026-12-12T21:24:59.272+01:00",
+    "pollId": 27,
+    "type": "ENDED",
+    "source": "wl",
+    "incidentId": "wl:lift:ftazS_1016592@20261212T202318Z",
+    "kind": "LIFT",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Volkstheater",
+    "lines": [
+      "U2",
+      "U3"
+    ],
+    "detail": {
+      "evidence": "ABSENT_2",
+      "endedBetween": [
+        "2026-12-12T21:23:59.259+01:00",
+        "2026-12-12T21:24:29.369+01:00"
+      ],
+      "statedEnd": null
+    }
+  },
+  {
+    "id": 5,
+    "at": "2026-12-12T21:35:00.575+01:00",
+    "pollId": 41,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:esc:ftazS_610@20261212T203500Z",
+    "kind": "ESCALATOR",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Hütteldorfer Straße",
+    "lines": [
+      "U3"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 30160
+    }
+  },
+  {
+    "id": 6,
+    "at": "2026-12-12T21:35:30.576+01:00",
+    "pollId": 42,
+    "type": "ENDED",
+    "source": "wl",
+    "incidentId": "wl:lift:ftazS_1354573@20261212T202318Z",
+    "kind": "LIFT",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Tscherttegasse",
+    "lines": [
+      "U6"
+    ],
+    "detail": {
+      "evidence": "ABSENT_2",
+      "endedBetween": [
+        "2026-12-12T21:34:30.415+01:00",
+        "2026-12-12T21:35:00.575+01:00"
+      ],
+      "statedEnd": null
+    }
+  },
+  {
+    "id": 7,
+    "at": "2026-12-12T21:40:01.604+01:00",
+    "pollId": 51,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:esc:ftazS_126@20261212T204001Z",
+    "kind": "ESCALATOR",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Schwedenplatz",
+    "lines": [
+      "U1"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 29442
+    }
+  },
+  {
+    "id": 8,
+    "at": "2026-12-12T21:53:32.260+01:00",
+    "pollId": 78,
+    "type": "UPDATED",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261212-0042@20261212T202318Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "INFO",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "60: Rettungseinsatz",
+    "lines": [
+      "60"
+    ],
+    "detail": {
+      "facets": [
+        "EXPECTED_END"
+      ],
+      "from": {
+        "EXPECTED_END": "UNKNOWN"
+      },
+      "to": {
+        "EXPECTED_END": "AT:29951831"
+      }
+    }
+  },
+  {
+    "id": 9,
+    "at": "2026-12-12T21:55:01.501+01:00",
+    "pollId": 81,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261212-0043@20261212T205501Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "INFO",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "95A: Verspätungen",
+    "lines": [
+      "95A"
+    ],
+    "detail": {
+      "lagMs": 61501,
+      "pollGapMs": 30113
+    }
+  },
+  {
+    "id": 10,
+    "at": "2026-12-12T22:05:31.482+01:00",
+    "pollId": 102,
+    "type": "ENDED",
+    "source": "wl",
+    "incidentId": "wl:esc:ftazS_610@20261212T203500Z",
+    "kind": "ESCALATOR",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Hütteldorfer Straße",
+    "lines": [
+      "U3"
+    ],
+    "detail": {
+      "evidence": "ABSENT_2",
+      "endedBetween": [
+        "2026-12-12T22:04:31.353+01:00",
+        "2026-12-12T22:05:01.365+01:00"
+      ],
+      "statedEnd": null
+    }
+  },
+  {
+    "id": 11,
+    "at": "2026-12-12T22:09:49.998+01:00",
+    "pollId": 111,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:esc:ftazS_245@20261212T210949Z",
+    "kind": "ESCALATOR",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Karlsplatz",
+    "lines": [
+      "U1"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 29439
+    }
+  },
+  {
+    "id": 12,
+    "at": "2026-12-12T22:11:50.444+01:00",
+    "pollId": 115,
+    "type": "ENDED",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261212-0042@20261212T202318Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "INFO",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "60: Rettungseinsatz",
+    "lines": [
+      "60"
+    ],
+    "detail": {
+      "evidence": "SOURCE_STATUS",
+      "endedBetween": [
+        "2026-12-12T22:11:50.444+01:00",
+        "2026-12-12T22:11:50.444+01:00"
+      ],
+      "statedEnd": "2026-12-12T22:11:00.000+01:00"
+    }
+  },
+  {
+    "id": 13,
+    "at": "2026-12-12T22:15:19.737+01:00",
+    "pollId": 122,
+    "type": "ENDED",
+    "source": "wl",
+    "incidentId": "wl:esc:ftazS_259@20261212T202318Z",
+    "kind": "ESCALATOR",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Karlsplatz",
+    "lines": [
+      "U2"
+    ],
+    "detail": {
+      "evidence": "ABSENT_2",
+      "endedBetween": [
+        "2026-12-12T22:14:19.735+01:00",
+        "2026-12-12T22:14:49.636+01:00"
+      ],
+      "statedEnd": null
+    }
+  }
+]

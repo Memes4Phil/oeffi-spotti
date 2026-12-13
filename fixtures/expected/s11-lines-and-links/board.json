@@ -1,0 +1,230 @@
+{
+  "asOf": "2026-12-13T10:01:30.000+01:00",
+  "sections": [
+    {
+      "id": "NOW",
+      "incidentCount": 3,
+      "rows": [
+        {
+          "rowId": "wl:lang:I20261213-1111@20261213T090030Z",
+          "incidentIds": [
+            "wl:lang:I20261213-1111@20261213T090030Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 302,
+              "name": "U2",
+              "type": "ptMetro"
+            }
+          ],
+          "title": "U2: Schadhaftes Fahrzeug",
+          "severity": "SEVERE",
+          "effect": "NO_SERVICE",
+          "effectRule": "kein_betrieb",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-13T10:00:00.000+01:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": null,
+          "stopCount": 2,
+          "firstSeenKind": "LIVE"
+        },
+        {
+          "rowId": "wl:kurz:777:a6cfad5728e1@20261213T090030Z",
+          "incidentIds": [
+            "wl:kurz:777:a6cfad5728e1@20261213T090030Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 777,
+              "name": "77A",
+              "type": null
+            }
+          ],
+          "title": "77A: Falschparker",
+          "severity": "WARNING",
+          "effect": "SIGNIFICANT_DELAYS",
+          "effectRule": "fahrtbehinderung",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-13T10:00:00.000+01:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": null,
+          "stopCount": 1,
+          "firstSeenKind": "LIVE"
+        },
+        {
+          "rowId": "wl:lang:I20261213-1112@20261213T090100Z",
+          "incidentIds": [
+            "wl:lang:I20261213-1112@20261213T090100Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 777,
+              "name": "77A",
+              "type": "ptBusCity"
+            }
+          ],
+          "title": "77A: Schadhaftes Fahrzeug",
+          "severity": "INFO",
+          "effect": "SIGNIFICANT_DELAYS",
+          "effectRule": "unregelmaessig",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-13T10:00:40.000+01:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": null,
+          "stopCount": 0,
+          "firstSeenKind": "LIVE"
+        }
+      ],
+      "stations": []
+    },
+    {
+      "id": "PLANNED",
+      "incidentCount": 1,
+      "rows": [
+        {
+          "rowId": "wl:kurz:170:703882085c88@20261213T090030Z",
+          "incidentIds": [
+            "wl:kurz:170:703882085c88@20261213T090030Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 170,
+              "name": "70",
+              "type": null
+            }
+          ],
+          "title": "70: Baustelle",
+          "severity": "WARNING",
+          "effect": "REDUCED_SERVICE",
+          "effectRule": "kurzfuehrung",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-13T10:00:00.000+01:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": null,
+          "stopCount": 1,
+          "firstSeenKind": "LIVE"
+        }
+      ],
+      "stations": []
+    },
+    {
+      "id": "FACILITIES",
+      "incidentCount": 1,
+      "rows": [],
+      "stations": [
+        {
+          "station": "Musterplatz",
+          "operator": "WL",
+          "lifts": [
+            {
+              "rowId": "wl:lift:ftazS_9901@20261213T090000Z",
+              "incidentIds": [
+                "wl:lift:ftazS_9901@20261213T090000Z"
+              ],
+              "operator": "WL",
+              "kind": "LIFT",
+              "lines": [],
+              "title": "Musterplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 1,
+              "firstSeenKind": "BASELINE"
+            }
+          ],
+          "escalators": []
+        }
+      ]
+    },
+    {
+      "id": "LONG_RUNNING",
+      "incidentCount": 0,
+      "rows": [],
+      "stations": []
+    }
+  ],
+  "lineStatus": [
+    {
+      "line": {
+        "id": 170,
+        "name": "70",
+        "type": null
+      },
+      "worst": "WARNING",
+      "incidentIds": [
+        "wl:kurz:170:703882085c88@20261213T090030Z"
+      ]
+    },
+    {
+      "line": {
+        "id": 777,
+        "name": "77A",
+        "type": null
+      },
+      "worst": "WARNING",
+      "incidentIds": [
+        "wl:kurz:777:a6cfad5728e1@20261213T090030Z",
+        "wl:lang:I20261213-1112@20261213T090100Z"
+      ]
+    },
+    {
+      "line": {
+        "id": 302,
+        "name": "U2",
+        "type": "ptMetro"
+      },
+      "worst": "SEVERE",
+      "incidentIds": [
+        "wl:lang:I20261213-1111@20261213T090030Z"
+      ]
+    }
+  ],
+  "hiddenCount": 0
+}

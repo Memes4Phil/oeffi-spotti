@@ -1,0 +1,854 @@
+[
+  {
+    "id": "wl:lang:I20261213-1601@20261213T183700Z",
+    "key": "wl:lang:I20261213-1601",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "OTHER_CAUSE",
+    "causeRaw": {
+      "alertCauseId": 71,
+      "alertCause": "vehicle on the line",
+      "reasonId": 25,
+      "reasonName": "Falschparker"
+    },
+    "effect": "SIGNIFICANT_DELAYS",
+    "effectRule": "fahrtbehinderung",
+    "severity": "WARNING",
+    "title": "12: Falschparker",
+    "lines": [
+      {
+        "id": 112,
+        "name": "12",
+        "type": "ptTram"
+      },
+      {
+        "id": 102,
+        "name": "2",
+        "type": "ptTram"
+      },
+      {
+        "id": 105,
+        "name": "5",
+        "type": "ptTram"
+      }
+    ],
+    "stops": [
+      9611,
+      9612,
+      9621,
+      9631
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T19:35:00.000+01:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 3,
+    "text": {
+      "lang": "de",
+      "title": "12: Falschparker",
+      "body": "Linie 12: Nach einer Fahrtbehinderung durch einen Falschparker kommt es zu unterschiedlichen Intervallen.",
+      "headRawId": "I20261213-1601-F03"
+    },
+    "parts": [
+      {
+        "id": "wl:kurz:102:a6cfad5728e1@20261213T185600Z",
+        "key": "wl:kurz:102:a6cfad5728e1",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "L1",
+          "pollAt": "2026-12-13T19:56:00.000+01:00",
+          "evidence": {
+            "line": "2",
+            "by": "reason"
+          }
+        },
+        "open": true,
+        "line": "2",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Fahrtbehinderung\nFalschparker",
+          "headRawId": "R9611-102"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "fahrtbehinderung",
+        "severity": "WARNING",
+        "stops": [
+          9611,
+          9612
+        ],
+        "copies": 2,
+        "statedStart": "2026-12-13T19:55:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T19:56:00.000+01:00",
+        "lastSeen": "2026-12-13T19:57:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      },
+      {
+        "id": "wl:kurz:105:a6cfad5728e1@20261213T185600Z",
+        "key": "wl:kurz:105:a6cfad5728e1",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "L1",
+          "pollAt": "2026-12-13T19:56:00.000+01:00",
+          "evidence": {
+            "line": "5",
+            "by": "reason"
+          }
+        },
+        "open": true,
+        "line": "5",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Fahrtbehinderung\nFalschparker",
+          "headRawId": "R9621-105"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "fahrtbehinderung",
+        "severity": "WARNING",
+        "stops": [
+          9621
+        ],
+        "copies": 1,
+        "statedStart": "2026-12-13T19:55:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T19:56:00.000+01:00",
+        "lastSeen": "2026-12-13T19:57:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      },
+      {
+        "id": "wl:kurz:112:a6cfad5728e1@20261213T185600Z",
+        "key": "wl:kurz:112:a6cfad5728e1",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "L1",
+          "pollAt": "2026-12-13T19:56:00.000+01:00",
+          "evidence": {
+            "line": "12",
+            "by": "reason"
+          }
+        },
+        "open": true,
+        "line": "12",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Fahrtbehinderung\nFalschparker",
+          "headRawId": "R9631-112"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "fahrtbehinderung",
+        "severity": "WARNING",
+        "stops": [
+          9631
+        ],
+        "copies": 1,
+        "statedStart": "2026-12-13T19:55:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T19:56:00.000+01:00",
+        "lastSeen": "2026-12-13T19:57:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      },
+      {
+        "id": "wl:lang:I20261213-1601@20261213T183700Z",
+        "key": "wl:lang:I20261213-1601",
+        "type": "MESSAGE",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T19:37:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "12: Falschparker",
+          "body": "Linie 12: Nach einer Fahrtbehinderung durch einen Falschparker kommt es zu unterschiedlichen Intervallen.",
+          "headRawId": "I20261213-1601-F03"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "nachwirkung",
+        "severity": "INFO",
+        "stops": [],
+        "copies": 4,
+        "statedStart": "2026-12-13T19:35:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T19:37:00.000+01:00",
+        "lastSeen": "2026-12-13T19:57:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerunglang",
+        "rawId": "I20261213-1601",
+        "part": "wl:lang:I20261213-1601",
+        "role": "ROOT",
+        "n": 0,
+        "firstSeen": "2026-12-13T19:37:00.000+01:00",
+        "lastSeen": "2026-12-13T19:57:30.000+01:00",
+        "present": true
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerunglang",
+        "rawId": "I20261213-1601-F01",
+        "part": "wl:lang:I20261213-1601",
+        "role": "FOLLOW_UP",
+        "n": 1,
+        "firstSeen": "2026-12-13T19:50:00.000+01:00",
+        "lastSeen": "2026-12-13T19:57:30.000+01:00",
+        "present": true
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerunglang",
+        "rawId": "I20261213-1601-F02",
+        "part": "wl:lang:I20261213-1601",
+        "role": "FOLLOW_UP",
+        "n": 2,
+        "firstSeen": "2026-12-13T19:50:00.000+01:00",
+        "lastSeen": "2026-12-13T19:57:30.000+01:00",
+        "present": true
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerunglang",
+        "rawId": "I20261213-1601-F03",
+        "part": "wl:lang:I20261213-1601",
+        "role": "FOLLOW_UP",
+        "n": 3,
+        "firstSeen": "2026-12-13T19:50:00.000+01:00",
+        "lastSeen": "2026-12-13T19:57:30.000+01:00",
+        "present": true
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9611-102",
+        "part": "wl:kurz:102:a6cfad5728e1",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T19:56:00.000+01:00",
+        "lastSeen": "2026-12-13T19:57:30.000+01:00",
+        "present": true
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9612-102",
+        "part": "wl:kurz:102:a6cfad5728e1",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T19:56:00.000+01:00",
+        "lastSeen": "2026-12-13T19:57:30.000+01:00",
+        "present": true
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9621-105",
+        "part": "wl:kurz:105:a6cfad5728e1",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T19:56:00.000+01:00",
+        "lastSeen": "2026-12-13T19:57:30.000+01:00",
+        "present": true
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9631-112",
+        "part": "wl:kurz:112:a6cfad5728e1",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T19:56:00.000+01:00",
+        "lastSeen": "2026-12-13T19:57:30.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T19:35:00.000+01:00",
+      "sourceCreated": "2026-12-13T19:36:00.000+01:00",
+      "firstSeen": "2026-12-13T19:37:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-13T19:30:00.000+01:00",
+      "pollGapMs": 420000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T19:37:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T19:37:00.000+01:00",
+        "type": "ROOT",
+        "rawId": "I20261213-1601",
+        "part": null,
+        "n": 0,
+        "sourceAt": "2026-12-13T19:36:00.000+01:00",
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": "2, 5, 12: Falschparker",
+          "body": "Linien 2, 5 und 12: Wegen eines Falschparkers kommt es zu Verspätungen.",
+          "headRawId": "I20261213-1601"
+        }
+      },
+      {
+        "at": "2026-12-13T19:37:00.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T19:50:00.000+01:00",
+        "type": "FOLLOW_UP",
+        "rawId": "I20261213-1601-F01",
+        "part": null,
+        "n": 1,
+        "sourceAt": "2026-12-13T19:49:00.000+01:00",
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": "2: Falschparker",
+          "body": "Linie 2: Nach einer Fahrtbehinderung durch einen Falschparker kommt es zu unterschiedlichen Intervallen.",
+          "headRawId": "I20261213-1601-F01"
+        }
+      },
+      {
+        "at": "2026-12-13T19:50:00.000+01:00",
+        "type": "FOLLOW_UP",
+        "rawId": "I20261213-1601-F02",
+        "part": null,
+        "n": 2,
+        "sourceAt": "2026-12-13T19:49:00.000+01:00",
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": "5: Falschparker",
+          "body": "Linie 5: Nach einer Fahrtbehinderung durch einen Falschparker kommt es zu unterschiedlichen Intervallen.",
+          "headRawId": "I20261213-1601-F02"
+        }
+      },
+      {
+        "at": "2026-12-13T19:50:00.000+01:00",
+        "type": "FOLLOW_UP",
+        "rawId": "I20261213-1601-F03",
+        "part": null,
+        "n": 3,
+        "sourceAt": "2026-12-13T19:49:00.000+01:00",
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": "12: Falschparker",
+          "body": "Linie 12: Nach einer Fahrtbehinderung durch einen Falschparker kommt es zu unterschiedlichen Intervallen.",
+          "headRawId": "I20261213-1601-F03"
+        }
+      },
+      {
+        "at": "2026-12-13T19:50:00.000+01:00",
+        "type": "EVENT:UPDATED",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": [
+          "TEXT",
+          "FOLLOW_UP"
+        ],
+        "text": null
+      },
+      {
+        "at": "2026-12-13T19:56:00.000+01:00",
+        "type": "PART_JOINED",
+        "rawId": null,
+        "part": "wl:kurz:102:a6cfad5728e1",
+        "n": null,
+        "sourceAt": null,
+        "rule": "L1",
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Fahrtbehinderung\nFalschparker",
+          "headRawId": "R9611-102"
+        }
+      },
+      {
+        "at": "2026-12-13T19:56:00.000+01:00",
+        "type": "PART_JOINED",
+        "rawId": null,
+        "part": "wl:kurz:105:a6cfad5728e1",
+        "n": null,
+        "sourceAt": null,
+        "rule": "L1",
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Fahrtbehinderung\nFalschparker",
+          "headRawId": "R9621-105"
+        }
+      },
+      {
+        "at": "2026-12-13T19:56:00.000+01:00",
+        "type": "PART_JOINED",
+        "rawId": null,
+        "part": "wl:kurz:112:a6cfad5728e1",
+        "n": null,
+        "sourceAt": null,
+        "rule": "L1",
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Fahrtbehinderung\nFalschparker",
+          "headRawId": "R9631-112"
+        }
+      },
+      {
+        "at": "2026-12-13T19:56:00.000+01:00",
+        "type": "EVENT:UPDATED",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": [
+          "SEVERITY"
+        ],
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:lang:I20261213-1602@20261213T183700Z",
+    "key": "wl:lang:I20261213-1602",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "MEDICAL_EMERGENCY",
+    "causeRaw": {
+      "alertCauseId": 10,
+      "alertCause": "emergency medical services",
+      "reasonId": 31,
+      "reasonName": "Rettungseinsatz"
+    },
+    "effect": "SIGNIFICANT_DELAYS",
+    "effectRule": "unregelmaessig",
+    "severity": "INFO",
+    "title": "44: Rettungseinsatz",
+    "lines": [
+      {
+        "id": 144,
+        "name": "44",
+        "type": "ptTram"
+      }
+    ],
+    "stops": [],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T19:34:00.000+01:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 2,
+    "text": {
+      "lang": "de",
+      "title": "44: Rettungseinsatz",
+      "body": "Linie 44: Nach einem Rettungseinsatz kommt es zu unterschiedlichen Intervallen.",
+      "headRawId": "I20261213-1602-F02"
+    },
+    "parts": [
+      {
+        "id": "wl:lang:I20261213-1602@20261213T183700Z",
+        "key": "wl:lang:I20261213-1602",
+        "type": "MESSAGE",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T19:37:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "44: Rettungseinsatz",
+          "body": "Linie 44: Nach einem Rettungseinsatz kommt es zu unterschiedlichen Intervallen.",
+          "headRawId": "I20261213-1602-F02"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "unregelmaessig",
+        "severity": "INFO",
+        "stops": [],
+        "copies": 2,
+        "statedStart": "2026-12-13T19:34:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T19:37:00.000+01:00",
+        "lastSeen": "2026-12-13T19:57:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerunglang",
+        "rawId": "I20261213-1602",
+        "part": "wl:lang:I20261213-1602",
+        "role": "ROOT",
+        "n": 0,
+        "firstSeen": "2026-12-13T19:37:00.000+01:00",
+        "lastSeen": "2026-12-13T19:57:30.000+01:00",
+        "present": true
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerunglang",
+        "rawId": "I20261213-1602-F01",
+        "part": "wl:lang:I20261213-1602",
+        "role": "FOLLOW_UP",
+        "n": 1,
+        "firstSeen": "2026-12-13T19:50:00.000+01:00",
+        "lastSeen": "2026-12-13T19:56:30.000+01:00",
+        "present": false
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerunglang",
+        "rawId": "I20261213-1602-F02",
+        "part": "wl:lang:I20261213-1602",
+        "role": "FOLLOW_UP",
+        "n": 2,
+        "firstSeen": "2026-12-13T19:50:00.000+01:00",
+        "lastSeen": "2026-12-13T19:57:30.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T19:34:00.000+01:00",
+      "sourceCreated": "2026-12-13T19:36:00.000+01:00",
+      "firstSeen": "2026-12-13T19:37:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-13T19:30:00.000+01:00",
+      "pollGapMs": 420000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T19:37:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T19:37:00.000+01:00",
+        "type": "ROOT",
+        "rawId": "I20261213-1602",
+        "part": null,
+        "n": 0,
+        "sourceAt": "2026-12-13T19:36:00.000+01:00",
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": "43, 44: Rettungseinsatz",
+          "body": "Linien 43 und 44: Wegen eines Rettungseinsatzes kommt es zu Verspätungen.",
+          "headRawId": "I20261213-1602"
+        }
+      },
+      {
+        "at": "2026-12-13T19:37:00.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T19:50:00.000+01:00",
+        "type": "FOLLOW_UP",
+        "rawId": "I20261213-1602-F01",
+        "part": null,
+        "n": 1,
+        "sourceAt": "2026-12-13T19:49:00.000+01:00",
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": "43: Rettungseinsatz",
+          "body": "Linie 43: Nach einem Rettungseinsatz kommt es zu unterschiedlichen Intervallen.",
+          "headRawId": "I20261213-1602-F01"
+        }
+      },
+      {
+        "at": "2026-12-13T19:50:00.000+01:00",
+        "type": "FOLLOW_UP",
+        "rawId": "I20261213-1602-F02",
+        "part": null,
+        "n": 2,
+        "sourceAt": "2026-12-13T19:49:00.000+01:00",
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": "44: Rettungseinsatz",
+          "body": "Linie 44: Nach einem Rettungseinsatz kommt es zu unterschiedlichen Intervallen.",
+          "headRawId": "I20261213-1602-F02"
+        }
+      },
+      {
+        "at": "2026-12-13T19:50:00.000+01:00",
+        "type": "EVENT:UPDATED",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": [
+          "TEXT",
+          "FOLLOW_UP"
+        ],
+        "text": null
+      },
+      {
+        "at": "2026-12-13T19:56:00.000+01:00",
+        "type": "SILENT_CHANGE",
+        "rawId": "I20261213-1602",
+        "part": "wl:lang:I20261213-1602",
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": [
+          "status",
+          "time.end"
+        ],
+        "text": null
+      },
+      {
+        "at": "2026-12-13T19:57:30.000+01:00",
+        "type": "EVENT:UPDATED",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": [
+          "LINES"
+        ],
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:lift:ftazS_9901@20261213T183000Z",
+    "key": "wl:lift:ftazS_9901",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LIFT",
+    "category": "FACILITY",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "TECHNICAL_PROBLEM",
+    "causeRaw": {
+      "reason": "Defekt"
+    },
+    "effect": "ACCESSIBILITY_ISSUE",
+    "effectRule": "facility",
+    "severity": "INFO",
+    "title": "Musterplatz",
+    "lines": [],
+    "stops": [
+      9900
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": null,
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": "Musterplatz",
+      "body": "Bahnsteig - Ausgang Beispielgasse",
+      "headRawId": "ftazS_9901"
+    },
+    "parts": [
+      {
+        "id": "wl:lift:ftazS_9901@20261213T183000Z",
+        "key": "wl:lift:ftazS_9901",
+        "type": "DEVICE",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T19:30:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "Musterplatz",
+          "body": "Bahnsteig - Ausgang Beispielgasse",
+          "headRawId": "ftazS_9901"
+        },
+        "category": "FACILITY",
+        "effect": "ACCESSIBILITY_ISSUE",
+        "effectRule": "facility",
+        "severity": "INFO",
+        "stops": [
+          9900
+        ],
+        "copies": 1,
+        "statedStart": null,
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T19:30:00.000+01:00",
+        "lastSeen": "2026-12-13T19:57:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "aufzugsinfo",
+        "rawId": "ftazS_9901",
+        "part": "wl:lift:ftazS_9901",
+        "role": "DEVICE",
+        "n": 0,
+        "firstSeen": "2026-12-13T19:30:00.000+01:00",
+        "lastSeen": "2026-12-13T19:57:30.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": null,
+      "sourceCreated": null,
+      "firstSeen": "2026-12-13T19:30:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "BASELINE",
+      "previousOkPoll": null,
+      "pollGapMs": null
+    },
+    "end": null,
+    "extra": {
+      "window": null,
+      "deviceId": "MP 01",
+      "station": "Musterplatz"
+    },
+    "timeline": [
+      {
+        "at": "2026-12-13T19:30:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  }
+]

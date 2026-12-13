@@ -1,0 +1,149 @@
+[
+  {
+    "id": 1,
+    "at": "2026-12-12T22:00:00.000+01:00",
+    "pollId": 1,
+    "type": "BASELINE",
+    "source": "oebb",
+    "incidentId": null,
+    "kind": null,
+    "category": null,
+    "severity": null,
+    "audience": "SYSTEM",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": null,
+    "lines": [],
+    "detail": {
+      "incidents": 0,
+      "rawItems": 0
+    }
+  },
+  {
+    "id": 2,
+    "at": "2026-12-12T22:01:00.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "oebb",
+    "incidentId": "oebb:him:9000001@20261212T210100Z",
+    "kind": "RAIL",
+    "category": "WORKS",
+    "severity": "WARNING",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Bauarbeiten zwischen Wien Beispielbahnhof und Wien Musterstraße",
+    "lines": [],
+    "detail": {
+      "lagMs": 655260000,
+      "pollGapMs": 60000
+    }
+  },
+  {
+    "id": 3,
+    "at": "2026-12-12T22:01:00.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "oebb",
+    "incidentId": "oebb:him:9000002@20261212T210100Z",
+    "kind": "RAIL",
+    "category": "WORKS",
+    "severity": "WARNING",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Gleiserneuerung zwischen Wien Erfundenplatz und Obersdorf Test",
+    "lines": [],
+    "detail": {
+      "lagMs": 1951260000,
+      "pollGapMs": 60000
+    }
+  },
+  {
+    "id": 4,
+    "at": "2026-12-12T22:01:00.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "oebb",
+    "incidentId": "oebb:him:9000003@20261212T210100Z",
+    "kind": "RAIL",
+    "category": "WORKS",
+    "severity": "SEVERE",
+    "audience": "HIDDEN",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Bauarbeiten zwischen Neustadt Probe und Obersdorf Test",
+    "lines": [],
+    "detail": {
+      "lagMs": 3592860000,
+      "pollGapMs": 60000
+    }
+  },
+  {
+    "id": 5,
+    "at": "2026-12-12T22:01:00.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "oebb",
+    "incidentId": "oebb:him:9000006@20261212T210100Z",
+    "kind": "RAIL",
+    "category": "WORKS",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Geänderte Fahrzeiten im Nachtverkehr",
+    "lines": [],
+    "detail": {
+      "lagMs": 396060000,
+      "pollGapMs": 60000
+    }
+  },
+  {
+    "id": 6,
+    "at": "2026-12-12T22:01:00.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "oebb",
+    "incidentId": "oebb:him:9000004@20261212T210100Z",
+    "kind": "LIFT",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Aufzug außer Betrieb",
+    "lines": [],
+    "detail": {
+      "lagMs": 50460000,
+      "pollGapMs": 60000
+    }
+  },
+  {
+    "id": 7,
+    "at": "2026-12-12T22:01:00.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "oebb",
+    "incidentId": "oebb:him:9000005@20261212T210100Z",
+    "kind": "ESCALATOR",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Rolltreppe außer Betrieb",
+    "lines": [],
+    "detail": {
+      "lagMs": 136860000,
+      "pollGapMs": 60000
+    }
+  }
+]

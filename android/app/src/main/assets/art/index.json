@@ -1,0 +1,86 @@
+[
+  {
+    "style": "blocks",
+    "piece": "logo",
+    "file": "blocks-logo.json",
+    "cols": 55,
+    "rows": 8
+  },
+  {
+    "style": "blocks",
+    "piece": "bim",
+    "file": "blocks-bim.json",
+    "cols": 56,
+    "rows": 12
+  },
+  {
+    "style": "blocks",
+    "piece": "ubahn",
+    "file": "blocks-ubahn.json",
+    "cols": 56,
+    "rows": 12
+  },
+  {
+    "style": "blocks",
+    "piece": "sbahn",
+    "file": "blocks-sbahn.json",
+    "cols": 56,
+    "rows": 12
+  },
+  {
+    "style": "blocks",
+    "piece": "badner",
+    "file": "blocks-badner.json",
+    "cols": 56,
+    "rows": 12
+  },
+  {
+    "style": "blocks",
+    "piece": "allclear",
+    "file": "blocks-allclear.json",
+    "cols": 56,
+    "rows": 18
+  },
+  {
+    "style": "lines",
+    "piece": "logo",
+    "file": "lines-logo.json",
+    "cols": 55,
+    "rows": 8
+  },
+  {
+    "style": "lines",
+    "piece": "bim",
+    "file": "lines-bim.json",
+    "cols": 56,
+    "rows": 12
+  },
+  {
+    "style": "lines",
+    "piece": "ubahn",
+    "file": "lines-ubahn.json",
+    "cols": 56,
+    "rows": 12
+  },
+  {
+    "style": "lines",
+    "piece": "sbahn",
+    "file": "lines-sbahn.json",
+    "cols": 56,
+    "rows": 12
+  },
+  {
+    "style": "lines",
+    "piece": "badner",
+    "file": "lines-badner.json",
+    "cols": 56,
+    "rows": 12
+  },
+  {
+    "style": "lines",
+    "piece": "allclear",
+    "file": "lines-allclear.json",
+    "cols": 56,
+    "rows": 18
+  }
+]

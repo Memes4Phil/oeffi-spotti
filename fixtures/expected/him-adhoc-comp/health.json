@@ -1,0 +1,77 @@
+{
+  "polls": [
+    {
+      "pollId": 1,
+      "at": "2026-12-12T22:00:00.000+01:00",
+      "source": "oebb",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 6,
+      "changed": true
+    },
+    {
+      "pollId": 2,
+      "at": "2026-12-12T22:01:00.000+01:00",
+      "source": "oebb",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 7,
+      "changed": true
+    },
+    {
+      "pollId": 3,
+      "at": "2026-12-12T22:02:00.000+01:00",
+      "source": "oebb",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 7,
+      "changed": true
+    },
+    {
+      "pollId": 4,
+      "at": "2026-12-12T22:03:00.000+01:00",
+      "source": "oebb",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 7,
+      "changed": true
+    },
+    {
+      "pollId": 5,
+      "at": "2026-12-12T22:04:00.000+01:00",
+      "source": "oebb",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 6,
+      "changed": true
+    },
+    {
+      "pollId": 6,
+      "at": "2026-12-12T22:05:00.000+01:00",
+      "source": "oebb",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 6,
+      "changed": false
+    }
+  ],
+  "sources": [
+    {
+      "source": "oebb",
+      "seeded": true,
+      "lastAttemptAt": "2026-12-12T22:05:00.000+01:00",
+      "lastOkAt": "2026-12-12T22:05:00.000+01:00",
+      "outcome": "OK",
+      "why": "",
+      "consecutiveFails": 0,
+      "down": false,
+      "lastItemCount": 6,
+      "prevCounts": {
+        "him": 6
+      },
+      "holds": {
+        "him": 0
+      }
+    }
+  ]
+}

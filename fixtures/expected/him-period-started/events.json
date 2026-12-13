@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "at": "2026-12-12T22:00:00.000+01:00",
+    "pollId": 1,
+    "type": "BASELINE",
+    "source": "oebb",
+    "incidentId": null,
+    "kind": null,
+    "category": null,
+    "severity": null,
+    "audience": "SYSTEM",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": null,
+    "lines": [],
+    "detail": {
+      "incidents": 7,
+      "rawItems": 7
+    }
+  },
+  {
+    "id": 2,
+    "at": "2026-12-12T22:01:00.000+01:00",
+    "pollId": 2,
+    "type": "UPDATED",
+    "source": "oebb",
+    "incidentId": "oebb:him:9000002@20261212T210000Z",
+    "kind": "RAIL",
+    "category": "WORKS",
+    "severity": "WARNING",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Gleiserneuerung zwischen Wien Erfundenplatz und Obersdorf Test",
+    "lines": [],
+    "detail": {
+      "facets": [
+        "EXPECTED_END",
+        "PERIOD"
+      ],
+      "from": {
+        "EXPECTED_END": "AT:30239879",
+        "PERIOD": "20261201 000000 20270630 235900 000000 235900"
+      },
+      "to": {
+        "EXPECTED_END": "AT:30284519",
+        "PERIOD": "20261201 000000 20270731 235900 000000 235900"
+      }
+    }
+  },
+  {
+    "id": 3,
+    "at": "2026-12-12T23:11:00.000+01:00",
+    "pollId": 3,
+    "type": "STARTED",
+    "source": "oebb",
+    "incidentId": "oebb:him:9000008@20261212T210000Z",
+    "kind": "RAIL",
+    "category": "WORKS",
+    "severity": "WARNING",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Haltausfall in Wien Erfundenplatz",
+    "lines": [],
+    "detail": {}
+  }
+]

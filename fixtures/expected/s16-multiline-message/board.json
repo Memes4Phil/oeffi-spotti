@@ -1,0 +1,185 @@
+{
+  "asOf": "2026-12-13T19:57:30.000+01:00",
+  "sections": [
+    {
+      "id": "NOW",
+      "incidentCount": 2,
+      "rows": [
+        {
+          "rowId": "wl:lang:I20261213-1601@20261213T183700Z",
+          "incidentIds": [
+            "wl:lang:I20261213-1601@20261213T183700Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 112,
+              "name": "12",
+              "type": "ptTram"
+            },
+            {
+              "id": 102,
+              "name": "2",
+              "type": "ptTram"
+            },
+            {
+              "id": 105,
+              "name": "5",
+              "type": "ptTram"
+            }
+          ],
+          "title": "12: Falschparker",
+          "severity": "WARNING",
+          "effect": "SIGNIFICANT_DELAYS",
+          "effectRule": "fahrtbehinderung",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-13T19:35:00.000+01:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": null,
+          "stopCount": 4,
+          "firstSeenKind": "LIVE"
+        },
+        {
+          "rowId": "wl:lang:I20261213-1602@20261213T183700Z",
+          "incidentIds": [
+            "wl:lang:I20261213-1602@20261213T183700Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 144,
+              "name": "44",
+              "type": "ptTram"
+            }
+          ],
+          "title": "44: Rettungseinsatz",
+          "severity": "INFO",
+          "effect": "SIGNIFICANT_DELAYS",
+          "effectRule": "unregelmaessig",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-13T19:34:00.000+01:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": null,
+          "stopCount": 0,
+          "firstSeenKind": "LIVE"
+        }
+      ],
+      "stations": []
+    },
+    {
+      "id": "PLANNED",
+      "incidentCount": 0,
+      "rows": [],
+      "stations": []
+    },
+    {
+      "id": "FACILITIES",
+      "incidentCount": 1,
+      "rows": [],
+      "stations": [
+        {
+          "station": "Musterplatz",
+          "operator": "WL",
+          "lifts": [
+            {
+              "rowId": "wl:lift:ftazS_9901@20261213T183000Z",
+              "incidentIds": [
+                "wl:lift:ftazS_9901@20261213T183000Z"
+              ],
+              "operator": "WL",
+              "kind": "LIFT",
+              "lines": [],
+              "title": "Musterplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 1,
+              "firstSeenKind": "BASELINE"
+            }
+          ],
+          "escalators": []
+        }
+      ]
+    },
+    {
+      "id": "LONG_RUNNING",
+      "incidentCount": 0,
+      "rows": [],
+      "stations": []
+    }
+  ],
+  "lineStatus": [
+    {
+      "line": {
+        "id": 112,
+        "name": "12",
+        "type": "ptTram"
+      },
+      "worst": "WARNING",
+      "incidentIds": [
+        "wl:lang:I20261213-1601@20261213T183700Z"
+      ]
+    },
+    {
+      "line": {
+        "id": 102,
+        "name": "2",
+        "type": "ptTram"
+      },
+      "worst": "WARNING",
+      "incidentIds": [
+        "wl:lang:I20261213-1601@20261213T183700Z"
+      ]
+    },
+    {
+      "line": {
+        "id": 144,
+        "name": "44",
+        "type": "ptTram"
+      },
+      "worst": "INFO",
+      "incidentIds": [
+        "wl:lang:I20261213-1602@20261213T183700Z"
+      ]
+    },
+    {
+      "line": {
+        "id": 105,
+        "name": "5",
+        "type": "ptTram"
+      },
+      "worst": "WARNING",
+      "incidentIds": [
+        "wl:lang:I20261213-1601@20261213T183700Z"
+      ]
+    }
+  ],
+  "hiddenCount": 0
+}

@@ -1,0 +1,18 @@
+{
+  "name": "him-capped-empty",
+  "rulesVersion": 1,
+  "zone": "Europe/Vienna",
+  "sources": {
+    "oebb": {
+      "maxNum": 100
+    }
+  },
+  "polls": [
+    {"at":"2026-12-12T22:00:00.000+01:00","source":"oebb","status":200,"body":"../../synthetic/him/base.json"},
+    {"at":"2026-12-12T22:01:00.000+01:00","source":"oebb","status":200,"body":"../../synthetic/him/base.json","maxNum":3,"patch":[{"op":"removeItems","names":["HIM_FREETEXT_9000004","HIM_FREETEXT_9000005","HIM_FREETEXT_9000006"]}],"synthetic":"first three messages only, as an answer capped at maxNum 3"},
+    {"at":"2026-12-12T22:02:00.000+01:00","source":"oebb","status":200,"body":"@same","maxNum":3,"synthetic":"capped again"},
+    {"at":"2026-12-12T22:03:00.000+01:00","source":"oebb","status":200,"body":"../../synthetic/him/empty.json"},
+    {"at":"2026-12-12T22:04:00.000+01:00","source":"oebb","status":200,"body":"../../synthetic/him/empty.json"},
+    {"at":"2026-12-12T22:05:00.000+01:00","source":"oebb","status":200,"body":"../../synthetic/him/base.json"}
+  ]
+}

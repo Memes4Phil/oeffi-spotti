@@ -1,0 +1,769 @@
+[
+  {
+    "id": "wl:kurz:170:703882085c88@20261213T090030Z",
+    "key": "wl:kurz:170:703882085c88",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "WORKS",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "UNKNOWN_CAUSE",
+    "causeRaw": null,
+    "effect": "REDUCED_SERVICE",
+    "effectRule": "kurzfuehrung",
+    "severity": "WARNING",
+    "title": "70: Baustelle",
+    "lines": [
+      {
+        "id": 170,
+        "name": "70",
+        "type": null
+      }
+    ],
+    "stops": [
+      9801
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T10:00:00.000+01:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": null,
+      "body": "Baustelle\nBetrieb ab Musterplatz",
+      "headRawId": "R9801-170"
+    },
+    "parts": [
+      {
+        "id": "wl:kurz:170:703882085c88@20261213T090030Z",
+        "key": "wl:kurz:170:703882085c88",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:00:30.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": "70",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Baustelle\nBetrieb ab Musterplatz",
+          "headRawId": "R9801-170"
+        },
+        "category": "WORKS",
+        "effect": "REDUCED_SERVICE",
+        "effectRule": "kurzfuehrung",
+        "severity": "WARNING",
+        "stops": [
+          9801
+        ],
+        "copies": 1,
+        "statedStart": "2026-12-13T10:00:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:01:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9801-170",
+        "part": "wl:kurz:170:703882085c88",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:01:30.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T10:00:00.000+01:00",
+      "sourceCreated": null,
+      "firstSeen": "2026-12-13T10:00:30.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-13T10:00:00.000+01:00",
+      "pollGapMs": 30000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:kurz:777:a6cfad5728e1@20261213T090030Z",
+    "key": "wl:kurz:777:a6cfad5728e1",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "UNKNOWN_CAUSE",
+    "causeRaw": null,
+    "effect": "SIGNIFICANT_DELAYS",
+    "effectRule": "fahrtbehinderung",
+    "severity": "WARNING",
+    "title": "77A: Falschparker",
+    "lines": [
+      {
+        "id": 777,
+        "name": "77A",
+        "type": null
+      }
+    ],
+    "stops": [
+      9901
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T10:00:00.000+01:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": null,
+      "body": "Fahrtbehinderung\nFalschparker",
+      "headRawId": "R9901-777"
+    },
+    "parts": [
+      {
+        "id": "wl:kurz:777:a6cfad5728e1@20261213T090030Z",
+        "key": "wl:kurz:777:a6cfad5728e1",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:00:30.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": "77A",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Fahrtbehinderung\nFalschparker",
+          "headRawId": "R9901-777"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "fahrtbehinderung",
+        "severity": "WARNING",
+        "stops": [
+          9901
+        ],
+        "copies": 1,
+        "statedStart": "2026-12-13T10:00:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:01:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9901-777",
+        "part": "wl:kurz:777:a6cfad5728e1",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:01:30.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T10:00:00.000+01:00",
+      "sourceCreated": null,
+      "firstSeen": "2026-12-13T10:00:30.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-13T10:00:00.000+01:00",
+      "pollGapMs": 30000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:lang:I20261213-1111@20261213T090030Z",
+    "key": "wl:lang:I20261213-1111",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "TECHNICAL_PROBLEM",
+    "causeRaw": {
+      "alertCauseId": 7,
+      "alertCause": "defective vehicle",
+      "reasonId": 9,
+      "reasonName": "Schadhaftes Fahrzeug"
+    },
+    "effect": "NO_SERVICE",
+    "effectRule": "kein_betrieb",
+    "severity": "SEVERE",
+    "title": "U2: Schadhaftes Fahrzeug",
+    "lines": [
+      {
+        "id": 302,
+        "name": "U2",
+        "type": "ptMetro"
+      }
+    ],
+    "stops": [
+      9701,
+      9702
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T10:00:00.000+01:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": "U2: Schadhaftes Fahrzeug",
+      "body": "Die Linie U2 fährt derzeit unregelmäßig. Grund: Schadhaftes Fahrzeug.",
+      "headRawId": "I20261213-1111"
+    },
+    "parts": [
+      {
+        "id": "wl:kurz:0:e5f85899e28f@20261213T090030Z",
+        "key": "wl:kurz:0:e5f85899e28f",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "L1G",
+          "pollAt": "2026-12-13T10:00:30.000+01:00",
+          "evidence": {
+            "line": "U2",
+            "by": "only_message_on_line"
+          }
+        },
+        "open": true,
+        "line": "U2",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "U2 Störung\nKein Betrieb zwischen Musterplatz und Beispielgasse",
+          "headRawId": "R9701-0"
+        },
+        "category": "DISRUPTION",
+        "effect": "NO_SERVICE",
+        "effectRule": "kein_betrieb",
+        "severity": "SEVERE",
+        "stops": [
+          9701,
+          9702
+        ],
+        "copies": 2,
+        "statedStart": "2026-12-13T10:00:20.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:01:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      },
+      {
+        "id": "wl:lang:I20261213-1111@20261213T090030Z",
+        "key": "wl:lang:I20261213-1111",
+        "type": "MESSAGE",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:00:30.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "U2: Schadhaftes Fahrzeug",
+          "body": "Die Linie U2 fährt derzeit unregelmäßig. Grund: Schadhaftes Fahrzeug.",
+          "headRawId": "I20261213-1111"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "unregelmaessig",
+        "severity": "INFO",
+        "stops": [],
+        "copies": 1,
+        "statedStart": "2026-12-13T10:00:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:01:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerunglang",
+        "rawId": "I20261213-1111",
+        "part": "wl:lang:I20261213-1111",
+        "role": "ROOT",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:01:30.000+01:00",
+        "present": true
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9701-0",
+        "part": "wl:kurz:0:e5f85899e28f",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:01:30.000+01:00",
+        "present": true
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9702-0",
+        "part": "wl:kurz:0:e5f85899e28f",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:01:30.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T10:00:00.000+01:00",
+      "sourceCreated": "2026-12-13T10:00:00.000+01:00",
+      "firstSeen": "2026-12-13T10:00:30.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-13T10:00:00.000+01:00",
+      "pollGapMs": 30000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "ROOT",
+        "rawId": "I20261213-1111",
+        "part": null,
+        "n": 0,
+        "sourceAt": "2026-12-13T10:00:00.000+01:00",
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": "U2: Schadhaftes Fahrzeug",
+          "body": "Die Linie U2 fährt derzeit unregelmäßig. Grund: Schadhaftes Fahrzeug.",
+          "headRawId": "I20261213-1111"
+        }
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "PART_JOINED",
+        "rawId": null,
+        "part": "wl:kurz:0:e5f85899e28f",
+        "n": null,
+        "sourceAt": null,
+        "rule": "L1G",
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "U2 Störung\nKein Betrieb zwischen Musterplatz und Beispielgasse",
+          "headRawId": "R9701-0"
+        }
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:lang:I20261213-1112@20261213T090100Z",
+    "key": "wl:lang:I20261213-1112",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "TECHNICAL_PROBLEM",
+    "causeRaw": {
+      "alertCauseId": 7,
+      "alertCause": "defective vehicle",
+      "reasonId": 9,
+      "reasonName": "Schadhaftes Fahrzeug"
+    },
+    "effect": "SIGNIFICANT_DELAYS",
+    "effectRule": "unregelmaessig",
+    "severity": "INFO",
+    "title": "77A: Schadhaftes Fahrzeug",
+    "lines": [
+      {
+        "id": 777,
+        "name": "77A",
+        "type": "ptBusCity"
+      }
+    ],
+    "stops": [],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T10:00:40.000+01:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": "77A: Schadhaftes Fahrzeug",
+      "body": "Linie 77A: Wegen eines schadhaften Fahrzeugs kommt es zu Verspätungen.",
+      "headRawId": "I20261213-1112"
+    },
+    "parts": [
+      {
+        "id": "wl:lang:I20261213-1112@20261213T090100Z",
+        "key": "wl:lang:I20261213-1112",
+        "type": "MESSAGE",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:01:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "77A: Schadhaftes Fahrzeug",
+          "body": "Linie 77A: Wegen eines schadhaften Fahrzeugs kommt es zu Verspätungen.",
+          "headRawId": "I20261213-1112"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "unregelmaessig",
+        "severity": "INFO",
+        "stops": [],
+        "copies": 1,
+        "statedStart": "2026-12-13T10:00:40.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:01:00.000+01:00",
+        "lastSeen": "2026-12-13T10:01:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerunglang",
+        "rawId": "I20261213-1112",
+        "part": "wl:lang:I20261213-1112",
+        "role": "ROOT",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:01:00.000+01:00",
+        "lastSeen": "2026-12-13T10:01:30.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T10:00:40.000+01:00",
+      "sourceCreated": "2026-12-13T10:00:40.000+01:00",
+      "firstSeen": "2026-12-13T10:01:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-13T10:00:30.000+01:00",
+      "pollGapMs": 30000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T10:01:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:01:00.000+01:00",
+        "type": "ROOT",
+        "rawId": "I20261213-1112",
+        "part": null,
+        "n": 0,
+        "sourceAt": "2026-12-13T10:00:40.000+01:00",
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": "77A: Schadhaftes Fahrzeug",
+          "body": "Linie 77A: Wegen eines schadhaften Fahrzeugs kommt es zu Verspätungen.",
+          "headRawId": "I20261213-1112"
+        }
+      },
+      {
+        "at": "2026-12-13T10:01:00.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:lift:ftazS_9901@20261213T090000Z",
+    "key": "wl:lift:ftazS_9901",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LIFT",
+    "category": "FACILITY",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "TECHNICAL_PROBLEM",
+    "causeRaw": {
+      "reason": "Defekt"
+    },
+    "effect": "ACCESSIBILITY_ISSUE",
+    "effectRule": "facility",
+    "severity": "INFO",
+    "title": "Musterplatz",
+    "lines": [],
+    "stops": [
+      9900
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": null,
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": "Musterplatz",
+      "body": "Bahnsteig - Ausgang Beispielgasse",
+      "headRawId": "ftazS_9901"
+    },
+    "parts": [
+      {
+        "id": "wl:lift:ftazS_9901@20261213T090000Z",
+        "key": "wl:lift:ftazS_9901",
+        "type": "DEVICE",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:00:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "Musterplatz",
+          "body": "Bahnsteig - Ausgang Beispielgasse",
+          "headRawId": "ftazS_9901"
+        },
+        "category": "FACILITY",
+        "effect": "ACCESSIBILITY_ISSUE",
+        "effectRule": "facility",
+        "severity": "INFO",
+        "stops": [
+          9900
+        ],
+        "copies": 1,
+        "statedStart": null,
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:00:00.000+01:00",
+        "lastSeen": "2026-12-13T10:01:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "aufzugsinfo",
+        "rawId": "ftazS_9901",
+        "part": "wl:lift:ftazS_9901",
+        "role": "DEVICE",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:00.000+01:00",
+        "lastSeen": "2026-12-13T10:01:30.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": null,
+      "sourceCreated": null,
+      "firstSeen": "2026-12-13T10:00:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "BASELINE",
+      "previousOkPoll": null,
+      "pollGapMs": null
+    },
+    "end": null,
+    "extra": {
+      "window": null,
+      "deviceId": "MP 01",
+      "station": "Musterplatz"
+    },
+    "timeline": [
+      {
+        "at": "2026-12-13T10:00:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  }
+]

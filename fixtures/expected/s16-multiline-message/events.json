@@ -1,0 +1,203 @@
+[
+  {
+    "id": 1,
+    "at": "2026-12-13T19:30:00.000+01:00",
+    "pollId": 1,
+    "type": "BASELINE",
+    "source": "wl",
+    "incidentId": null,
+    "kind": null,
+    "category": null,
+    "severity": null,
+    "audience": "SYSTEM",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": null,
+    "lines": [],
+    "detail": {
+      "incidents": 1,
+      "rawItems": 1
+    }
+  },
+  {
+    "id": 2,
+    "at": "2026-12-13T19:37:00.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261213-1601@20261213T183700Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "INFO",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "2, 5, 12: Falschparker",
+    "lines": [
+      "12",
+      "2",
+      "5"
+    ],
+    "detail": {
+      "lagMs": 60000,
+      "pollGapMs": 420000
+    }
+  },
+  {
+    "id": 3,
+    "at": "2026-12-13T19:37:00.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261213-1602@20261213T183700Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "INFO",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "43, 44: Rettungseinsatz",
+    "lines": [
+      "43",
+      "44"
+    ],
+    "detail": {
+      "lagMs": 60000,
+      "pollGapMs": 420000
+    }
+  },
+  {
+    "id": 4,
+    "at": "2026-12-13T19:50:00.000+01:00",
+    "pollId": 3,
+    "type": "UPDATED",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261213-1601@20261213T183700Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "INFO",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "12: Falschparker",
+    "lines": [
+      "12",
+      "2",
+      "5"
+    ],
+    "detail": {
+      "facets": [
+        "TEXT",
+        "FOLLOW_UP"
+      ],
+      "from": {
+        "TEXT": "1997014f9e238bd4",
+        "FOLLOW_UP": 0
+      },
+      "to": {
+        "TEXT": "54532e8f3ee9d8c9",
+        "FOLLOW_UP": 3
+      }
+    }
+  },
+  {
+    "id": 5,
+    "at": "2026-12-13T19:50:00.000+01:00",
+    "pollId": 3,
+    "type": "UPDATED",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261213-1602@20261213T183700Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "INFO",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "44: Rettungseinsatz",
+    "lines": [
+      "43",
+      "44"
+    ],
+    "detail": {
+      "facets": [
+        "TEXT",
+        "FOLLOW_UP"
+      ],
+      "from": {
+        "TEXT": "796effe79ec03e86",
+        "FOLLOW_UP": 0
+      },
+      "to": {
+        "TEXT": "4eebe040165c09ea",
+        "FOLLOW_UP": 2
+      }
+    }
+  },
+  {
+    "id": 6,
+    "at": "2026-12-13T19:56:00.000+01:00",
+    "pollId": 4,
+    "type": "UPDATED",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261213-1601@20261213T183700Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "WARNING",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "12: Falschparker",
+    "lines": [
+      "12",
+      "2",
+      "5"
+    ],
+    "detail": {
+      "facets": [
+        "SEVERITY"
+      ],
+      "from": {
+        "SEVERITY": "INFO"
+      },
+      "to": {
+        "SEVERITY": "WARNING"
+      }
+    }
+  },
+  {
+    "id": 7,
+    "at": "2026-12-13T19:57:30.000+01:00",
+    "pollId": 7,
+    "type": "UPDATED",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261213-1602@20261213T183700Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "INFO",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "44: Rettungseinsatz",
+    "lines": [
+      "44"
+    ],
+    "detail": {
+      "facets": [
+        "LINES"
+      ],
+      "from": {
+        "LINES": "43,44"
+      },
+      "to": {
+        "LINES": "44"
+      }
+    }
+  }
+]

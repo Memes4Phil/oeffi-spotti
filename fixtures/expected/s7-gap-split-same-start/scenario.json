@@ -1,0 +1,12 @@
+{
+  "name": "s7-gap-split-same-start",
+  "rulesVersion": 1,
+  "zone": "Europe/Vienna",
+  "sources": {
+    "wl": {}
+  },
+  "polls": [
+    {"at":"2026-12-12T16:57:38.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T1657/wl/03-trafficInfoList-all4.json"},
+    {"at":"2026-12-12T21:53:18.484+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T212318-484-seed.json","patch":[{"op":"removeItems","names":["I20261212-0042"]},{"op":"addItemsFrom","body":"../../raw/20261212T1657/wl/03-trafficInfoList-all4.json","names":["R1623-160","R1606-160"]}],"synthetic":"line-60 display texts of 16:57 put unchanged into file 1; the evening message I20261212-0042 removed"}
+  ]
+}

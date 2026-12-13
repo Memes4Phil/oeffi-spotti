@@ -1,0 +1,74 @@
+{
+  "polls": [
+    {
+      "pollId": 1,
+      "at": "2026-12-12T22:20:30.000+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 61,
+      "changed": true
+    },
+    {
+      "pollId": 2,
+      "at": "2026-12-12T22:21:00.000+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": true
+    },
+    {
+      "pollId": 3,
+      "at": "2026-12-12T22:21:30.000+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    },
+    {
+      "pollId": 4,
+      "at": "2026-12-12T22:22:00.000+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 61,
+      "changed": true
+    },
+    {
+      "pollId": 5,
+      "at": "2026-12-12T22:22:30.000+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 61,
+      "changed": false
+    }
+  ],
+  "sources": [
+    {
+      "source": "wl",
+      "seeded": true,
+      "lastAttemptAt": "2026-12-12T22:22:30.000+01:00",
+      "lastOkAt": "2026-12-12T22:22:30.000+01:00",
+      "outcome": "OK",
+      "why": "",
+      "consecutiveFails": 0,
+      "down": false,
+      "lastItemCount": 61,
+      "prevCounts": {
+        "aufzugsinfo": 10,
+        "fahrtreppeninfo": 33,
+        "stoerungkurz": 17,
+        "stoerunglang": 1
+      },
+      "holds": {
+        "aufzugsinfo": 0,
+        "fahrtreppeninfo": 0,
+        "stoerungkurz": 0,
+        "stoerunglang": 0
+      }
+    }
+  ]
+}

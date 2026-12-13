@@ -1,0 +1,48 @@
+{
+  "background": "#0b0f14",
+  "slot": { "row": 4, "col": 48, "width": 2, "drawn": "U1", "textKey": "u", "blank": " ", "blankKey": " " },
+  "keys": {
+    "t": {
+      "name": "tunnel",
+      "from": "#5b6b7c",
+      "to": "#8a9bb0",
+      "dir": "h"
+    },
+    "l": {
+      "name": "lamps and lights",
+      "from": "#fff3b0",
+      "to": "#ffd166",
+      "dir": "h"
+    },
+    "b": {
+      "name": "silver body",
+      "from": "#aab8c6",
+      "to": "#ffffff",
+      "dir": "d"
+    },
+    "r": {
+      "name": "red stripe",
+      "from": "#e3000f",
+      "to": "#ff6a3d",
+      "dir": "h"
+    },
+    "g": {
+      "name": "windows",
+      "from": "#7fdcff",
+      "to": "#e6f9ff",
+      "dir": "h"
+    },
+    "u": {
+      "name": "line label",
+      "from": "#ff3b3b",
+      "to": "#e3000f",
+      "dir": "v"
+    },
+    "k": {
+      "name": "running gear and track",
+      "from": "#7d8fa3",
+      "to": "#c3d0dc",
+      "dir": "h"
+    }
+  }
+}

@@ -1,5 +1,8 @@
 package io.github.memes4phil.oeffispotti.poll
 
+import io.github.memes4phil.oeffispotti.core.source.SourceAnswer
+import io.github.memes4phil.oeffispotti.core.source.WlAdapter
+
 /**
  * Wiener Linien trafficInfoList with all four categories in one GET.
  * Healthy: HTTP 200, a JSON object, message.messageCode == 1 and a data object.
@@ -26,19 +29,13 @@ class WlTrafficInfoSource(private val http: GatedHttp, private val url: String =
             is HttpRes.Answer -> readAnswer(res)
         }
 
-        private fun readAnswer(res: HttpRes.Answer): Outcome<Fetched> {
-            fun refused(why: String) = Outcome.Refused(why, res.code, res.bytes, res.body)
-            if (res.code != 200) return refused("http_${res.code}")
-            val root = parseObject(res.body) ?: return refused("non_json")
-            val code = root["message"].obj()?.get("messageCode").text()
-            if (code?.toIntOrNull() != 1) return refused("mc_${token(code)}")
-            val data = root["data"].obj() ?: return refused("no_data")
-            val items = data["trafficInfos"].list().mapNotNull { element ->
-                val info = element.obj() ?: return@mapNotNull null
-                val name = info["name"].text()?.takeIf { it.isNotEmpty() } ?: return@mapNotNull null
-                Item(name, info["title"].text() ?: name)
+        /** The answer is classified by [WlAdapter]; this source only adds the transport facts. */
+        private fun readAnswer(res: HttpRes.Answer): Outcome<Fetched> = when (val answer = WlAdapter.read(res.code, res.body)) {
+            is SourceAnswer.Refused -> Outcome.Refused(answer.why, res.code, res.bytes, res.body)
+            is SourceAnswer.Ok -> {
+                val items = answer.items.map { Item(it.rawId, it.json["title"].text() ?: it.rawId) }
+                Outcome.Ok(Fetched(items, res.body, res.code, res.bytes, answer))
             }
-            return Outcome.Ok(Fetched(items.distinctBy { it.id }, res.body, res.code, res.bytes))
         }
     }
 }

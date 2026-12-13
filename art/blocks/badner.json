@@ -1,0 +1,47 @@
+{
+  "background": "#0b0f14",
+  "keys": {
+    "g": {
+      "name": "wire, pantograph, roof and rail",
+      "from": "#8494a6",
+      "to": "#d4dce6",
+      "dir": "h"
+    },
+    "c": {
+      "name": "cream",
+      "from": "#f2e6c9",
+      "to": "#fff8e6",
+      "dir": "h"
+    },
+    "b": {
+      "name": "blue",
+      "from": "#1d4f9c",
+      "to": "#2f8fe0",
+      "dir": "h"
+    },
+    "i": {
+      "name": "windows",
+      "from": "#bfe6ff",
+      "to": "#7cc4f0",
+      "dir": "v"
+    },
+    "f": {
+      "name": "windscreen",
+      "from": "#d6f4ff",
+      "to": "#5fc8f2",
+      "dir": "d"
+    },
+    "n": {
+      "name": "destination display and lights",
+      "from": "#ffd23f",
+      "to": "#ffef9e",
+      "dir": "h"
+    },
+    "k": {
+      "name": "wheels",
+      "from": "#5b6b7e",
+      "to": "#8796a8",
+      "dir": "h"
+    }
+  }
+}

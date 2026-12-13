@@ -1,0 +1,65 @@
+{
+  "asOf": "2026-12-13T10:03:00.000+01:00",
+  "sections": [
+    {
+      "id": "NOW",
+      "incidentCount": 0,
+      "rows": [],
+      "stations": []
+    },
+    {
+      "id": "PLANNED",
+      "incidentCount": 0,
+      "rows": [],
+      "stations": []
+    },
+    {
+      "id": "FACILITIES",
+      "incidentCount": 1,
+      "rows": [],
+      "stations": [
+        {
+          "station": "Musterplatz",
+          "operator": "WL",
+          "lifts": [
+            {
+              "rowId": "wl:lift:ftazS_9901@20261213T090000Z",
+              "incidentIds": [
+                "wl:lift:ftazS_9901@20261213T090000Z"
+              ],
+              "operator": "WL",
+              "kind": "LIFT",
+              "lines": [],
+              "title": "Musterplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 1,
+              "firstSeenKind": "BASELINE"
+            }
+          ],
+          "escalators": []
+        }
+      ]
+    },
+    {
+      "id": "LONG_RUNNING",
+      "incidentCount": 0,
+      "rows": [],
+      "stations": []
+    }
+  ],
+  "lineStatus": [],
+  "hiddenCount": 0
+}

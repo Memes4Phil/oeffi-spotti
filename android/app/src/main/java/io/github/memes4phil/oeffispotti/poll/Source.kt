@@ -1,5 +1,6 @@
 package io.github.memes4phil.oeffispotti.poll
 
+import io.github.memes4phil.oeffispotti.core.source.SourceAnswer
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonElement
@@ -9,8 +10,11 @@ import kotlinx.serialization.json.JsonPrimitive
 /** One message of a source. [id] is its identity for change detection; [title] is source text. */
 data class Item(val id: String, val title: String)
 
-/** A healthy response. [body] is kept so that a changed response can be recorded. */
-class Fetched(val items: List<Item>, val body: String, val code: Int, val bytes: Int)
+/**
+ * A healthy response. [body] is kept so that a changed response can be recorded.
+ * [answer] is the same response as raw items for the incident engine; [items] stays for the alert text.
+ */
+class Fetched(val items: List<Item>, val body: String, val code: Int, val bytes: Int, val answer: SourceAnswer.Ok)
 
 interface Source {
     /** "wl" or "oebb": evidence, seen set and raw folder use it. */

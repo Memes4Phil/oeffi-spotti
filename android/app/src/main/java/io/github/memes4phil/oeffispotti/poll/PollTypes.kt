@@ -32,7 +32,7 @@ data class SourceStatus(
 
 data class PollStatus(val wl: SourceStatus, val oebb: SourceStatus)
 
-/** Result of one [Poller.pollOnce]. [newIds] counts ids that raised an alert in this poll. */
+/** Result of one [Poller.pollOnce]. [newIds] counts the new incidents of this poll (NEW events, both sources). */
 data class TickResult(
     val at: Long,
     /** False when the poll was skipped because no validated network was available. */
@@ -55,6 +55,7 @@ data class HttpLine(
     val code: Int,
     val bytes: Int,
     val items: Int,
+    /** New incidents written by this poll. */
     val newIds: Int,
     val fails: Int,
     val nextWall: Long,
@@ -96,17 +97,20 @@ data class HttpLine(
     }
 }
 
-/** What the poller reports. The app writes evidence, raw files and notifications; tests record the calls. */
+/**
+ * What the poller reports besides the polls themselves (those go to the PollSink). The app writes
+ * evidence and raw files; tests record the calls.
+ */
 interface PollEvents {
     fun http(line: HttpLine) {}
 
-    /** Posts the alerts for [fresh]. Returns the wall time of posting, or 0 when nothing was posted. */
-    fun alert(src: Source, fresh: List<Item>): Long = 0
+    /**
+     * A healthy answer. [contentKey] is equal for answers with equal content in any order, so that a
+     * recorder can keep the body only when the content changed.
+     */
+    fun answer(src: String, contentKey: String, body: String) {}
 
-    /** New ids (or the seed) of a healthy answer. [ids] never holds text. */
-    fun change(src: String, ids: List<String>, count: Int, gone: Int, seed: Boolean, notifiedAt: Long) {}
-
-    /** A response body worth keeping: [tag] is seed, change, gone or refused_<why>. */
+    /** A response body worth keeping: [tag] is refused_<why>. */
     fun raw(src: String, tag: String, body: String) {}
 
     fun error(where: String, e: Throwable) {}

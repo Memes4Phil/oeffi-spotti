@@ -1,0 +1,137 @@
+{
+  "message": {
+    "value": "OK",
+    "messageCode": 1,
+    "serverTime": "2026-12-13T10:01:30.000+0100"
+  },
+  "data": {
+    "trafficInfoCategories": [
+      {
+        "id": 1,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "aufzugsinfo",
+        "title": "Aufzugsstörungen"
+      },
+      {
+        "id": 2,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "stoerunglang",
+        "title": "Störung Lang"
+      },
+      {
+        "id": 3,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "stoerungkurz",
+        "title": "Störung Kurz"
+      },
+      {
+        "id": 4,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "fahrtreppeninfo",
+        "title": "Fahrtreppenstörungen"
+      }
+    ],
+    "trafficInfos": [
+      {
+        "refTrafficInfoCategoryId": 1,
+        "name": "ftazS_9901",
+        "parentName": "ftazS_9901",
+        "title": "Musterplatz",
+        "description": "Bahnsteig - Ausgang Beispielgasse",
+        "elevatorId": "MP 01",
+        "attributes": {
+          "reason": "Defekt",
+          "station": "Musterplatz",
+          "location": "Bahnsteig - Ausgang Beispielgasse",
+          "status": "außer Betrieb"
+        },
+        "relatedLines": [
+          "U9"
+        ],
+        "relatedStops": [
+          9900
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "alertCauseId": 255,
+        "alertCause": "undefined alert cause",
+        "reasonId": 0,
+        "reasonName": "undefined",
+        "name": "R9401-170",
+        "parentName": "R9401-170",
+        "title": "Fahrtbehinderung\nRettungseinsatz\nBetrieb ab Musterplatz",
+        "description": "Fahrtbehinderung\nRettungseinsatz\nBetrieb ab Musterplatz",
+        "time": {
+          "start": "2026-12-13T10:00:10.000+0100"
+        },
+        "relatedLines": [
+          "70"
+        ],
+        "relatedStops": [
+          9401
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "alertCauseId": 255,
+        "alertCause": "undefined alert cause",
+        "reasonId": 0,
+        "reasonName": "undefined",
+        "name": "R9402-170",
+        "parentName": "R9402-170",
+        "title": "Fahrtbehinderung\nRettungseinsatz\nBetrieb ab Musterplatz",
+        "description": "Fahrtbehinderung\nRettungseinsatz\nBetrieb ab Musterplatz",
+        "time": {
+          "start": "2026-12-13T10:00:10.000+0100"
+        },
+        "relatedLines": [
+          "70"
+        ],
+        "relatedStops": [
+          9402
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "alertCauseId": 255,
+        "alertCause": "undefined alert cause",
+        "reasonId": 0,
+        "reasonName": "undefined",
+        "name": "R9421-172",
+        "parentName": "R9421-172",
+        "title": "Fahrtbehinderung\nFalschparker\nUnregelmäßige Intervalle",
+        "description": "Fahrtbehinderung\nFalschparker\nUnregelmäßige Intervalle",
+        "time": {
+          "start": "2026-12-13T10:00:10.000+0100"
+        },
+        "relatedLines": [
+          "72"
+        ],
+        "relatedStops": [
+          9421
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "alertCauseId": 255,
+        "alertCause": "undefined alert cause",
+        "reasonId": 0,
+        "reasonName": "undefined",
+        "name": "R9431-173",
+        "parentName": "R9431-173",
+        "title": "Fahrtbehinderung\nVerkehrsunfall",
+        "description": "Fahrtbehinderung\nVerkehrsunfall",
+        "time": {
+          "start": "2026-12-13T10:00:10.000+0100"
+        },
+        "relatedLines": [
+          "73"
+        ],
+        "relatedStops": [
+          9431
+        ]
+      }
+    ]
+  }
+}

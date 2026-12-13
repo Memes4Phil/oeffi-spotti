@@ -1,0 +1,105 @@
+[
+  {
+    "id": 1,
+    "at": "2026-12-12T22:00:00.000+01:00",
+    "pollId": 1,
+    "type": "BASELINE",
+    "source": "oebb",
+    "incidentId": null,
+    "kind": null,
+    "category": null,
+    "severity": null,
+    "audience": "SYSTEM",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": null,
+    "lines": [],
+    "detail": {
+      "incidents": 6,
+      "rawItems": 6
+    }
+  },
+  {
+    "id": 2,
+    "at": "2026-12-12T22:03:00.000+01:00",
+    "pollId": 4,
+    "type": "ENDED",
+    "source": "oebb",
+    "incidentId": "oebb:him:9000001@20261212T210000Z",
+    "kind": "RAIL",
+    "category": "WORKS",
+    "severity": "WARNING",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Bauarbeiten zwischen Wien Beispielbahnhof und Wien Musterstraße",
+    "lines": [],
+    "detail": {
+      "evidence": "ABSENT_2",
+      "endedBetween": [
+        "2026-12-12T22:00:00.000+01:00",
+        "2026-12-12T22:01:00.000+01:00"
+      ],
+      "statedEnd": "2026-12-14T05:00:00.000+01:00"
+    }
+  },
+  {
+    "id": 3,
+    "at": "2026-12-12T22:04:00.000+01:00",
+    "pollId": 5,
+    "type": "REOPENED",
+    "source": "oebb",
+    "incidentId": "oebb:him:9000001@20261212T210000Z",
+    "kind": "RAIL",
+    "category": "WORKS",
+    "severity": "WARNING",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Bauarbeiten zwischen Wien Beispielbahnhof und Wien Musterstraße",
+    "lines": [],
+    "detail": {}
+  },
+  {
+    "id": 4,
+    "at": "2026-12-12T22:07:00.000+01:00",
+    "pollId": 8,
+    "type": "SOURCE_DOWN",
+    "source": "oebb",
+    "incidentId": null,
+    "kind": null,
+    "category": null,
+    "severity": null,
+    "audience": "SYSTEM",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": null,
+    "lines": [],
+    "detail": {
+      "why": "UnknownHostException",
+      "fails": 3
+    }
+  },
+  {
+    "id": 5,
+    "at": "2026-12-12T22:08:00.000+01:00",
+    "pollId": 9,
+    "type": "SOURCE_BACK",
+    "source": "oebb",
+    "incidentId": null,
+    "kind": null,
+    "category": null,
+    "severity": null,
+    "audience": "SYSTEM",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": null,
+    "lines": [],
+    "detail": {}
+  }
+]

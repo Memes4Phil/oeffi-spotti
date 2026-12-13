@@ -1,0 +1,41 @@
+{
+  "background": "#0b0f14",
+  "keys": {
+    "w": {
+      "name": "wire, pantograph and running gear",
+      "from": "#8a9bb0",
+      "to": "#d3dde8",
+      "dir": "h"
+    },
+    "c": {
+      "name": "cream upper body",
+      "from": "#f2e6c9",
+      "to": "#fffaf0",
+      "dir": "h"
+    },
+    "b": {
+      "name": "blue lower body",
+      "from": "#2f6fd0",
+      "to": "#3ec3ff",
+      "dir": "h"
+    },
+    "g": {
+      "name": "windows",
+      "from": "#ffb85c",
+      "to": "#ffe9b0",
+      "dir": "h"
+    },
+    "l": {
+      "name": "destination display and lights",
+      "from": "#ffd84d",
+      "to": "#fff3b0",
+      "dir": "v"
+    },
+    "r": {
+      "name": "rails",
+      "from": "#6f8296",
+      "to": "#b8c7d6",
+      "dir": "h"
+    }
+  }
+}

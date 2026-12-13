@@ -1,0 +1,74 @@
+[
+  {
+    "poll": 1,
+    "source": "oebb",
+    "rawId": "HIM_FREETEXT_9000001",
+    "change": "APPEARED"
+  },
+  {
+    "poll": 1,
+    "source": "oebb",
+    "rawId": "HIM_FREETEXT_9000002",
+    "change": "APPEARED"
+  },
+  {
+    "poll": 1,
+    "source": "oebb",
+    "rawId": "HIM_FREETEXT_9000003",
+    "change": "APPEARED"
+  },
+  {
+    "poll": 1,
+    "source": "oebb",
+    "rawId": "HIM_FREETEXT_9000004",
+    "change": "APPEARED"
+  },
+  {
+    "poll": 1,
+    "source": "oebb",
+    "rawId": "HIM_FREETEXT_9000005",
+    "change": "APPEARED"
+  },
+  {
+    "poll": 1,
+    "source": "oebb",
+    "rawId": "HIM_FREETEXT_9000006",
+    "change": "APPEARED"
+  },
+  {
+    "poll": 2,
+    "source": "oebb",
+    "rawId": "HIM_FREETEXT_9000001",
+    "change": "SEEN"
+  },
+  {
+    "poll": 2,
+    "source": "oebb",
+    "rawId": "HIM_FREETEXT_9000002",
+    "change": "SEEN"
+  },
+  {
+    "poll": 2,
+    "source": "oebb",
+    "rawId": "HIM_FREETEXT_9000003",
+    "change": "SEEN"
+  },
+  {
+    "poll": 3,
+    "source": "oebb",
+    "rawId": "HIM_FREETEXT_9000001",
+    "change": "SEEN"
+  },
+  {
+    "poll": 3,
+    "source": "oebb",
+    "rawId": "HIM_FREETEXT_9000002",
+    "change": "SEEN"
+  },
+  {
+    "poll": 3,
+    "source": "oebb",
+    "rawId": "HIM_FREETEXT_9000003",
+    "change": "SEEN"
+  }
+]

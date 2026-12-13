@@ -1,0 +1,48 @@
+{
+  "background": "#0b0f14",
+  "slot": { "row": 13, "col": 42, "width": 2, "drawn": "71", "textKey": "g", "blank": " ", "blankKey": " " },
+  "keys": {
+    "s": {
+      "name": "stars and moon",
+      "from": "#fff6c2",
+      "to": "#ffd166",
+      "dir": "d"
+    },
+    "k": {
+      "name": "skyline",
+      "from": "#8f7cff",
+      "to": "#5fd4ff",
+      "dir": "h"
+    },
+    "d": {
+      "name": "Stephansdom",
+      "from": "#c9b8ff",
+      "to": "#8fa8ff",
+      "dir": "v"
+    },
+    "r": {
+      "name": "tiled roof",
+      "from": "#ffb347",
+      "to": "#ff6a8a",
+      "dir": "h"
+    },
+    "h": {
+      "name": "horizon, wire and motion",
+      "from": "#5f7389",
+      "to": "#a9bccf",
+      "dir": "h"
+    },
+    "t": {
+      "name": "tram body",
+      "from": "#e3000f",
+      "to": "#ff6a3d",
+      "dir": "h"
+    },
+    "g": {
+      "name": "warm lights",
+      "from": "#ffb347",
+      "to": "#ffe08a",
+      "dir": "h"
+    }
+  }
+}

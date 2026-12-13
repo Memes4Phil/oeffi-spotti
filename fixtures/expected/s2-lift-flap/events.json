@@ -1,0 +1,124 @@
+[
+  {
+    "id": 1,
+    "at": "2026-12-12T22:20:30.000+01:00",
+    "pollId": 1,
+    "type": "BASELINE",
+    "source": "wl",
+    "incidentId": null,
+    "kind": null,
+    "category": null,
+    "severity": null,
+    "audience": "SYSTEM",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": null,
+    "lines": [],
+    "detail": {
+      "incidents": 54,
+      "rawItems": 63
+    }
+  },
+  {
+    "id": 2,
+    "at": "2026-12-12T22:21:30.000+01:00",
+    "pollId": 3,
+    "type": "ENDED",
+    "source": "wl",
+    "incidentId": "wl:lift:ftazS_1016592@20261212T212030Z",
+    "kind": "LIFT",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Volkstheater",
+    "lines": [
+      "U2",
+      "U3"
+    ],
+    "detail": {
+      "evidence": "ABSENT_2",
+      "endedBetween": [
+        "2026-12-12T22:20:30.000+01:00",
+        "2026-12-12T22:21:00.000+01:00"
+      ],
+      "statedEnd": null
+    }
+  },
+  {
+    "id": 3,
+    "at": "2026-12-12T22:22:30.000+01:00",
+    "pollId": 4,
+    "type": "REOPENED",
+    "source": "wl",
+    "incidentId": "wl:lift:ftazS_1016592@20261212T212030Z",
+    "kind": "LIFT",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Volkstheater",
+    "lines": [
+      "U2",
+      "U3"
+    ],
+    "detail": {}
+  },
+  {
+    "id": 4,
+    "at": "2026-12-12T22:23:30.000+01:00",
+    "pollId": 6,
+    "type": "ENDED",
+    "source": "wl",
+    "incidentId": "wl:lift:ftazS_1016592@20261212T212030Z",
+    "kind": "LIFT",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Volkstheater",
+    "lines": [
+      "U2",
+      "U3"
+    ],
+    "detail": {
+      "evidence": "ABSENT_2",
+      "endedBetween": [
+        "2026-12-12T22:22:30.000+01:00",
+        "2026-12-12T22:23:00.000+01:00"
+      ],
+      "statedEnd": null
+    }
+  },
+  {
+    "id": 5,
+    "at": "2026-12-12T23:03:30.000+01:00",
+    "pollId": 7,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:lift:ftazS_1016592@20261212T220330Z",
+    "kind": "LIFT",
+    "category": "FACILITY",
+    "severity": "INFO",
+    "audience": "QUIET",
+    "catchUp": true,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Volkstheater",
+    "lines": [
+      "U2",
+      "U3"
+    ],
+    "detail": {
+      "lagMs": null,
+      "pollGapMs": 2400000
+    }
+  }
+]

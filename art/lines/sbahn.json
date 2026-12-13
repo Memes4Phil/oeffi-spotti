@@ -1,0 +1,47 @@
+{
+  "background": "#0b0f14",
+  "keys": {
+    "w": {
+      "name": "wire and pantograph",
+      "from": "#8a9bb0",
+      "to": "#d3dde8",
+      "dir": "h"
+    },
+    "b": {
+      "name": "light grey body",
+      "from": "#c3ccd6",
+      "to": "#ffffff",
+      "dir": "d"
+    },
+    "r": {
+      "name": "OBB red",
+      "from": "#e2002a",
+      "to": "#ff5a4a",
+      "dir": "h"
+    },
+    "g": {
+      "name": "windows",
+      "from": "#ffc46b",
+      "to": "#fff0c8",
+      "dir": "h"
+    },
+    "s": {
+      "name": "S sign",
+      "from": "#0089c4",
+      "to": "#38c6ff",
+      "dir": "v"
+    },
+    "l": {
+      "name": "headlight",
+      "from": "#fff6c2",
+      "to": "#ffd84d",
+      "dir": "h"
+    },
+    "k": {
+      "name": "running gear and rails",
+      "from": "#6f8296",
+      "to": "#b8c7d6",
+      "dir": "h"
+    }
+  }
+}

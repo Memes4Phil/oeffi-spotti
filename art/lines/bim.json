@@ -1,0 +1,48 @@
+{
+  "background": "#0b0f14",
+  "slot": { "row": 6, "col": 46, "width": 2, "drawn": "71", "textKey": "l", "blank": " ", "blankKey": " " },
+  "keys": {
+    "w": {
+      "name": "wire",
+      "from": "#7f93a8",
+      "to": "#c9d6e3",
+      "dir": "h"
+    },
+    "p": {
+      "name": "roof gear and running gear",
+      "from": "#8c99a8",
+      "to": "#d3dbe4",
+      "dir": "h"
+    },
+    "b": {
+      "name": "body",
+      "from": "#e3000f",
+      "to": "#ff6a3d",
+      "dir": "h"
+    },
+    "g": {
+      "name": "windows",
+      "from": "#ffb347",
+      "to": "#ffe08a",
+      "dir": "h"
+    },
+    "s": {
+      "name": "white stripe",
+      "from": "#ffffff",
+      "to": "#c8d3de",
+      "dir": "h"
+    },
+    "l": {
+      "name": "line sign and lights",
+      "from": "#ffd84d",
+      "to": "#fff6c2",
+      "dir": "v"
+    },
+    "r": {
+      "name": "rails",
+      "from": "#6f8296",
+      "to": "#b8c7d6",
+      "dir": "h"
+    }
+  }
+}

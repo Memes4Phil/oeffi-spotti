@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "at": "2026-12-12T22:20:30.000+01:00",
+    "pollId": 1,
+    "type": "BASELINE",
+    "source": "wl",
+    "incidentId": null,
+    "kind": null,
+    "category": null,
+    "severity": null,
+    "audience": "SYSTEM",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": null,
+    "lines": [],
+    "detail": {
+      "incidents": 52,
+      "rawItems": 61
+    }
+  },
+  {
+    "id": 2,
+    "at": "2026-12-12T22:21:00.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261212-0099@20261212T212100Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "INFO",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "U2: Schadhaftes Fahrzeug",
+    "lines": [
+      "U2"
+    ],
+    "detail": {
+      "lagMs": 60000,
+      "pollGapMs": 30000
+    }
+  },
+  {
+    "id": 3,
+    "at": "2026-12-12T22:21:30.000+01:00",
+    "pollId": 3,
+    "type": "UPDATED",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261212-0099@20261212T212100Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "SEVERE",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "U2: Schadhaftes Fahrzeug",
+    "lines": [
+      "U2"
+    ],
+    "detail": {
+      "facets": [
+        "SEVERITY",
+        "EFFECT"
+      ],
+      "from": {
+        "SEVERITY": "INFO",
+        "EFFECT": "SIGNIFICANT_DELAYS"
+      },
+      "to": {
+        "SEVERITY": "SEVERE",
+        "EFFECT": "NO_SERVICE"
+      }
+    }
+  }
+]

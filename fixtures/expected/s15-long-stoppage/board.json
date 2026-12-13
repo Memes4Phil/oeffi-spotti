@@ -1,0 +1,197 @@
+{
+  "asOf": "2026-12-13T23:00:00.000+01:00",
+  "sections": [
+    {
+      "id": "NOW",
+      "incidentCount": 2,
+      "rows": [
+        {
+          "rowId": "wl:kurz:175:bf94f28b16b6@20261213T090000Z",
+          "incidentIds": [
+            "wl:kurz:175:bf94f28b16b6@20261213T090000Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 175,
+              "name": "75",
+              "type": null
+            }
+          ],
+          "title": "75: Störung",
+          "severity": "SEVERE",
+          "effect": "NO_SERVICE",
+          "effectRule": "kein_betrieb",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-13T10:00:05.000+01:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": null,
+          "stopCount": 2,
+          "firstSeenKind": "LIVE"
+        },
+        {
+          "rowId": "wl:kurz:176:f0f176679c99@20261213T090000Z",
+          "incidentIds": [
+            "wl:kurz:176:f0f176679c99@20261213T090000Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 176,
+              "name": "76",
+              "type": null
+            }
+          ],
+          "title": "76: Demonstration",
+          "severity": "WARNING",
+          "effect": "DETOUR",
+          "effectRule": "umleitung",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-13T10:00:00.000+01:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": "2026-12-13T23:30:00.000+01:00",
+          "stopCount": 1,
+          "firstSeenKind": "LIVE"
+        }
+      ],
+      "stations": []
+    },
+    {
+      "id": "PLANNED",
+      "incidentCount": 1,
+      "rows": [
+        {
+          "rowId": "wl:kurz:177:0c6ed0199185@20261213T090000Z",
+          "incidentIds": [
+            "wl:kurz:177:0c6ed0199185@20261213T090000Z"
+          ],
+          "operator": "WL",
+          "kind": "LINE",
+          "lines": [
+            {
+              "id": 177,
+              "name": "77",
+              "type": null
+            }
+          ],
+          "title": "77: Haltestelle Testgasse",
+          "severity": "WARNING",
+          "effect": "MODIFIED_SERVICE",
+          "effectRule": "kein_halt",
+          "status": "ACTIVE",
+          "scope": "LOCAL",
+          "since": "2026-12-13T10:00:00.000+01:00",
+          "expectedEnd": {
+            "kind": "UNKNOWN",
+            "at": null,
+            "precision": null,
+            "from": null,
+            "raw": null
+          },
+          "displayUntil": "2026-12-13T23:59:00.000+01:00",
+          "stopCount": 1,
+          "firstSeenKind": "LIVE"
+        }
+      ],
+      "stations": []
+    },
+    {
+      "id": "FACILITIES",
+      "incidentCount": 1,
+      "rows": [],
+      "stations": [
+        {
+          "station": "Musterplatz",
+          "operator": "WL",
+          "lifts": [
+            {
+              "rowId": "wl:lift:ftazS_9901@20261213T084000Z",
+              "incidentIds": [
+                "wl:lift:ftazS_9901@20261213T084000Z"
+              ],
+              "operator": "WL",
+              "kind": "LIFT",
+              "lines": [],
+              "title": "Musterplatz",
+              "severity": "INFO",
+              "effect": "ACCESSIBILITY_ISSUE",
+              "effectRule": "facility",
+              "status": "ACTIVE",
+              "scope": "LOCAL",
+              "since": null,
+              "expectedEnd": {
+                "kind": "UNKNOWN",
+                "at": null,
+                "precision": null,
+                "from": null,
+                "raw": null
+              },
+              "displayUntil": null,
+              "stopCount": 1,
+              "firstSeenKind": "BASELINE"
+            }
+          ],
+          "escalators": []
+        }
+      ]
+    },
+    {
+      "id": "LONG_RUNNING",
+      "incidentCount": 0,
+      "rows": [],
+      "stations": []
+    }
+  ],
+  "lineStatus": [
+    {
+      "line": {
+        "id": 175,
+        "name": "75",
+        "type": null
+      },
+      "worst": "SEVERE",
+      "incidentIds": [
+        "wl:kurz:175:bf94f28b16b6@20261213T090000Z"
+      ]
+    },
+    {
+      "line": {
+        "id": 176,
+        "name": "76",
+        "type": null
+      },
+      "worst": "WARNING",
+      "incidentIds": [
+        "wl:kurz:176:f0f176679c99@20261213T090000Z"
+      ]
+    },
+    {
+      "line": {
+        "id": 177,
+        "name": "77",
+        "type": null
+      },
+      "worst": "WARNING",
+      "incidentIds": [
+        "wl:kurz:177:0c6ed0199185@20261213T090000Z"
+      ]
+    }
+  ],
+  "hiddenCount": 0
+}

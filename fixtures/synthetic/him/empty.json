@@ -1,0 +1,36 @@
+{
+  "ver": "1.88",
+  "lang": "deu",
+  "id": "synthetic",
+  "err": "OK",
+  "graph": {
+    "id": "standard",
+    "index": 0
+  },
+  "subGraph": {
+    "id": "global",
+    "index": 0
+  },
+  "view": {
+    "id": "standard",
+    "index": 0,
+    "type": "WGS84"
+  },
+  "svcResL": [
+    {
+      "id": "synthetic",
+      "meth": "HimSearch",
+      "err": "OK",
+      "res": {
+        "common": {
+          "locL": [],
+          "icoL": [],
+          "himMsgEdgeL": [],
+          "himMsgEventL": [],
+          "himMsgCatL": []
+        },
+        "msgL": []
+      }
+    }
+  ]
+}

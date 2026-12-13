@@ -1,0 +1,421 @@
+{
+  "ver": "1.88",
+  "lang": "deu",
+  "id": "synthetic",
+  "err": "OK",
+  "graph": {
+    "id": "standard",
+    "index": 0
+  },
+  "subGraph": {
+    "id": "global",
+    "index": 0
+  },
+  "view": {
+    "id": "standard",
+    "index": 0,
+    "type": "WGS84"
+  },
+  "svcResL": [
+    {
+      "id": "synthetic",
+      "meth": "HimSearch",
+      "err": "OK",
+      "res": {
+        "common": {
+          "locL": [
+            {
+              "lid": "A=1@O=Wien Beispielbahnhof@X=16372000@Y=48208000@L=9900001@",
+              "type": "S",
+              "name": "Wien Beispielbahnhof",
+              "icoX": 0,
+              "extId": "9900001",
+              "state": "F",
+              "crd": {
+                "x": 16372000,
+                "y": 48208000,
+                "floor": 0
+              },
+              "pCls": 4,
+              "chgTime": "000300"
+            },
+            {
+              "lid": "A=1@O=Wien Musterstraße@X=16400000@Y=48180000@L=9900002@",
+              "type": "S",
+              "name": "Wien Musterstraße",
+              "icoX": 0,
+              "extId": "9900002",
+              "state": "F",
+              "crd": {
+                "x": 16400000,
+                "y": 48180000,
+                "floor": 0
+              },
+              "pCls": 4,
+              "chgTime": "000300"
+            },
+            {
+              "lid": "A=1@O=Neustadt Probe@X=16200000@Y=47900000@L=9900003@",
+              "type": "S",
+              "name": "Neustadt Probe",
+              "icoX": 0,
+              "extId": "9900003",
+              "state": "F",
+              "crd": {
+                "x": 16200000,
+                "y": 47900000,
+                "floor": 0
+              },
+              "pCls": 4,
+              "chgTime": "000300"
+            },
+            {
+              "lid": "A=1@O=Obersdorf Test@X=15600000@Y=48200000@L=9900004@",
+              "type": "S",
+              "name": "Obersdorf Test",
+              "icoX": 0,
+              "extId": "9900004",
+              "state": "F",
+              "crd": {
+                "x": 15600000,
+                "y": 48200000,
+                "floor": 0
+              },
+              "pCls": 4,
+              "chgTime": "000300"
+            },
+            {
+              "lid": "A=1@O=Wien Erfundenplatz@X=16330000@Y=48230000@L=9900005@",
+              "type": "S",
+              "name": "Wien Erfundenplatz",
+              "icoX": 0,
+              "extId": "9900005",
+              "state": "F",
+              "crd": {
+                "x": 16330000,
+                "y": 48230000,
+                "floor": 0
+              },
+              "pCls": 4,
+              "chgTime": "000300"
+            }
+          ],
+          "icoL": [
+            {
+              "res": "HIM0",
+              "fg": {
+                "r": 255,
+                "g": 255,
+                "b": 255
+              },
+              "bg": {
+                "r": 200,
+                "g": 0,
+                "b": 0
+              }
+            }
+          ],
+          "himMsgEdgeL": [
+            {
+              "icoCrd": {
+                "x": 16386000,
+                "y": 48194000
+              }
+            },
+            {
+              "fLocX": 4,
+              "tLocX": 3,
+              "icoCrd": {
+                "x": 15965000,
+                "y": 48215000
+              }
+            }
+          ],
+          "himMsgEventL": [
+            {
+              "fLocX": 0,
+              "tLocX": 1,
+              "fDate": "20261212",
+              "fTime": "210000",
+              "tDate": "20261214",
+              "tTime": "050000",
+              "sDaily": "000000",
+              "eDaily": "235900",
+              "dir": 3
+            },
+            {
+              "fLocX": 2,
+              "tLocX": 3,
+              "fDate": "20261115",
+              "fTime": "000000",
+              "tDate": "20270115",
+              "tTime": "235900",
+              "sDaily": "000000",
+              "eDaily": "235900",
+              "dir": 3
+            }
+          ],
+          "himMsgCatL": [
+            {
+              "id": 1
+            },
+            {
+              "id": 4
+            }
+          ]
+        },
+        "msgL": [
+          {
+            "hid": "HIM_FREETEXT_9000001",
+            "act": true,
+            "head": "Bauarbeiten zwischen Wien Beispielbahnhof und Wien Musterstraße",
+            "text": "Wegen Bauarbeiten verkehrt zwischen Wien Beispielbahnhof und Wien Musterstraße ein Schienenersatzverkehr mit Bussen.",
+            "icoX": 0,
+            "prio": 100,
+            "prod": 0,
+            "src": 99,
+            "lModDate": "20261205",
+            "lModTime": "090000",
+            "sDate": "20261212",
+            "sTime": "210000",
+            "eDate": "20261214",
+            "eTime": "050000",
+            "sDaily": "000000",
+            "eDaily": "235900",
+            "comp": "KI HIM BAU",
+            "catRefL": [
+              0
+            ],
+            "pubChL": [
+              {
+                "name": "Beispielkanal",
+                "fDate": "20261205",
+                "fTime": "080000",
+                "tDate": "20261214",
+                "tTime": "050000"
+              }
+            ],
+            "edgeRefL": [
+              0
+            ],
+            "eventRefL": [
+              0
+            ],
+            "fLocX": 0,
+            "tLocX": 1
+          },
+          {
+            "hid": "HIM_FREETEXT_9000002",
+            "act": true,
+            "head": "Gleiserneuerung zwischen Wien Erfundenplatz und Obersdorf Test",
+            "text": "<p>Die Züge werden über die Ausweichstrecke <b>umgeleitet</b>.<br>Bitte rechnen Sie mit längeren Fahrzeiten.</p>",
+            "icoX": 0,
+            "prio": 100,
+            "prod": 0,
+            "src": 99,
+            "lModDate": "20261120",
+            "lModTime": "090000",
+            "sDate": "20261201",
+            "sTime": "000000",
+            "eDate": "20270630",
+            "eTime": "235900",
+            "sDaily": "000000",
+            "eDaily": "235900",
+            "comp": "KI HIM BAU",
+            "catRefL": [
+              0
+            ],
+            "pubChL": [
+              {
+                "name": "Beispielkanal",
+                "fDate": "20261120",
+                "fTime": "080000",
+                "tDate": "20270630",
+                "tTime": "235900"
+              }
+            ],
+            "edgeRefL": [
+              1
+            ],
+            "eventRefL": [],
+            "fLocX": 4,
+            "tLocX": 3
+          },
+          {
+            "hid": "HIM_FREETEXT_9000003",
+            "act": true,
+            "head": "Bauarbeiten zwischen Neustadt Probe und Obersdorf Test",
+            "text": "Zwischen Neustadt Probe und Obersdorf Test fahren keine Züge. Ersatzbusse sind eingerichtet.",
+            "icoX": 0,
+            "prio": 100,
+            "prod": 0,
+            "src": 99,
+            "lModDate": "20261101",
+            "lModTime": "090000",
+            "sDate": "20261115",
+            "sTime": "000000",
+            "eDate": "20270115",
+            "eTime": "235900",
+            "sDaily": "000000",
+            "eDaily": "235900",
+            "comp": "KI HIM BAU",
+            "catRefL": [
+              0
+            ],
+            "pubChL": [
+              {
+                "name": "Beispielkanal",
+                "fDate": "20261101",
+                "fTime": "080000",
+                "tDate": "20270115",
+                "tTime": "235900"
+              }
+            ],
+            "edgeRefL": [],
+            "eventRefL": [
+              1
+            ],
+            "fLocX": 2,
+            "tLocX": 3
+          },
+          {
+            "hid": "HIM_FREETEXT_9000004",
+            "act": true,
+            "head": "Aufzug außer Betrieb",
+            "text": "In Wien Beispielbahnhof ist der Aufzug zu Bahnsteig 2 außer Betrieb.",
+            "icoX": 0,
+            "prio": 50,
+            "prod": 0,
+            "src": 99,
+            "lModDate": "20261212",
+            "lModTime": "090000",
+            "sDate": "20261212",
+            "sTime": "060000",
+            "eDate": "20261219",
+            "eTime": "235900",
+            "sDaily": "000000",
+            "eDaily": "235900",
+            "comp": "VL KI HIM ADHOC",
+            "catRefL": [
+              1
+            ],
+            "pubChL": [
+              {
+                "name": "Beispielkanal",
+                "fDate": "20261212",
+                "fTime": "080000",
+                "tDate": "20261219",
+                "tTime": "235900"
+              }
+            ],
+            "edgeRefL": [],
+            "eventRefL": [],
+            "fLocX": 0
+          },
+          {
+            "hid": "HIM_FREETEXT_9000005",
+            "act": true,
+            "head": "Rolltreppe außer Betrieb",
+            "text": "In Wien Erfundenplatz ist die Rolltreppe zum Ausgang Nord außer Betrieb.",
+            "icoX": 0,
+            "prio": 50,
+            "prod": 0,
+            "src": 99,
+            "lModDate": "20261211",
+            "lModTime": "090000",
+            "sDate": "20261211",
+            "sTime": "120000",
+            "eDate": "20261222",
+            "eTime": "235900",
+            "sDaily": "000000",
+            "eDaily": "235900",
+            "comp": "VL KI HIM ADHOC",
+            "catRefL": [
+              1
+            ],
+            "pubChL": [
+              {
+                "name": "Beispielkanal",
+                "fDate": "20261211",
+                "fTime": "080000",
+                "tDate": "20261222",
+                "tTime": "235900"
+              }
+            ],
+            "edgeRefL": [],
+            "eventRefL": [],
+            "fLocX": 4
+          },
+          {
+            "hid": "HIM_FREETEXT_9000006",
+            "act": true,
+            "head": "Geänderte Fahrzeiten im Nachtverkehr",
+            "text": "Einzelne Nachtzüge fahren mit geänderten Fahrzeiten.",
+            "icoX": 0,
+            "prio": 100,
+            "prod": 0,
+            "src": 99,
+            "lModDate": "20261208",
+            "lModTime": "090000",
+            "sDate": "20261212",
+            "sTime": "000000",
+            "eDate": "20261213",
+            "eTime": "235900",
+            "sDaily": "000000",
+            "eDaily": "235900",
+            "comp": "KI HIM BAU",
+            "catRefL": [
+              0
+            ],
+            "pubChL": [
+              {
+                "name": "Beispielkanal",
+                "fDate": "20261208",
+                "fTime": "080000",
+                "tDate": "20261213",
+                "tTime": "235900"
+              }
+            ],
+            "edgeRefL": [],
+            "eventRefL": []
+          },
+          {
+            "hid": "HIM_FREETEXT_9000007",
+            "act": true,
+            "head": "Störung zwischen Wien Musterstraße und Wien Erfundenplatz",
+            "text": "Wegen einer Weichenstörung: Die S-Bahn fährt derzeit nicht zwischen Wien Musterstraße und Wien Erfundenplatz. Die Dauer ist nicht absehbar.",
+            "icoX": 0,
+            "prio": 10,
+            "prod": 0,
+            "src": 99,
+            "lModDate": "20261212",
+            "lModTime": "090000",
+            "sDate": "20261212",
+            "sTime": "214500",
+            "eDate": "20261213",
+            "eTime": "020000",
+            "sDaily": "000000",
+            "eDaily": "235900",
+            "comp": "VL KI HIM ADHOC",
+            "catRefL": [
+              1
+            ],
+            "pubChL": [
+              {
+                "name": "Beispielkanal",
+                "fDate": "20261212",
+                "fTime": "080000",
+                "tDate": "20261213",
+                "tTime": "020000"
+              }
+            ],
+            "edgeRefL": [],
+            "eventRefL": [],
+            "fLocX": 1,
+            "tLocX": 4
+          }
+        ]
+      }
+    }
+  ]
+}

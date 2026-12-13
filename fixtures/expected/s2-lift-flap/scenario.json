@@ -1,0 +1,17 @@
+{
+  "name": "s2-lift-flap",
+  "rulesVersion": 1,
+  "zone": "Europe/Vienna",
+  "sources": {
+    "wl": {}
+  },
+  "polls": [
+    {"at":"2026-12-12T22:20:30.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"addItemsFrom","body":"../../raw/20261212T2123-phone/wl/20261212T212318-484-seed.json","names":["ftazS_1016592"]}],"synthetic":"recorded lift ftazS_1016592 (file 1) added to the last recorded answer; invented order"},
+    {"at":"2026-12-12T22:21:00.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json"},
+    {"at":"2026-12-12T22:21:30.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json"},
+    {"at":"2026-12-12T22:22:30.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"addItemsFrom","body":"../../raw/20261212T2123-phone/wl/20261212T212318-484-seed.json","names":["ftazS_1016592"]}],"synthetic":"recorded lift ftazS_1016592 (file 1) added to the last recorded answer; invented order"},
+    {"at":"2026-12-12T22:23:00.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json"},
+    {"at":"2026-12-12T22:23:30.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json"},
+    {"at":"2026-12-12T23:03:30.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"addItemsFrom","body":"../../raw/20261212T2123-phone/wl/20261212T212318-484-seed.json","names":["ftazS_1016592"]}],"synthetic":"recorded lift ftazS_1016592 (file 1) added to the last recorded answer; invented order"}
+  ]
+}

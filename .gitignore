@@ -14,6 +14,11 @@ oebb/
 *.jsonl
 /raw/
 *-refused_*
+# the recorder's marker files (a key computed from the last kept body, also of ÖBB answers)
+*.last
+
+# The local site's data, written by tools/snapshot/dev-window.mjs
+web/public/dev-data/
 
 # Build output and caches
 node_modules/

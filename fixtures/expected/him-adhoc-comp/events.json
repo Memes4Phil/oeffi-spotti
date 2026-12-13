@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1,
+    "at": "2026-12-12T22:00:00.000+01:00",
+    "pollId": 1,
+    "type": "BASELINE",
+    "source": "oebb",
+    "incidentId": null,
+    "kind": null,
+    "category": null,
+    "severity": null,
+    "audience": "SYSTEM",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": null,
+    "lines": [],
+    "detail": {
+      "incidents": 6,
+      "rawItems": 6
+    }
+  },
+  {
+    "id": 2,
+    "at": "2026-12-12T22:01:00.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "oebb",
+    "incidentId": "oebb:him:9000007@20261212T210100Z",
+    "kind": "RAIL",
+    "category": "DISRUPTION",
+    "severity": "SEVERE",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "Störung zwischen Wien Musterstraße und Wien Erfundenplatz",
+    "lines": [],
+    "detail": {
+      "lagMs": 50460000,
+      "pollGapMs": 60000
+    }
+  },
+  {
+    "id": 3,
+    "at": "2026-12-12T22:03:00.000+01:00",
+    "pollId": 4,
+    "type": "UPDATED",
+    "source": "oebb",
+    "incidentId": "oebb:him:9000007@20261212T210100Z",
+    "kind": "RAIL",
+    "category": "WORKS",
+    "severity": "SEVERE",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": "Störung zwischen Wien Musterstraße und Wien Erfundenplatz",
+    "lines": [],
+    "detail": {
+      "facets": [
+        "CATEGORY"
+      ],
+      "from": {
+        "CATEGORY": "DISRUPTION"
+      },
+      "to": {
+        "CATEGORY": "WORKS"
+      }
+    }
+  },
+  {
+    "id": 4,
+    "at": "2026-12-12T22:05:00.000+01:00",
+    "pollId": 6,
+    "type": "ENDED",
+    "source": "oebb",
+    "incidentId": "oebb:him:9000007@20261212T210100Z",
+    "kind": "RAIL",
+    "category": "WORKS",
+    "severity": "SEVERE",
+    "audience": "QUIET",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "Störung zwischen Wien Musterstraße und Wien Erfundenplatz",
+    "lines": [],
+    "detail": {
+      "evidence": "ABSENT_2",
+      "endedBetween": [
+        "2026-12-12T22:03:00.000+01:00",
+        "2026-12-12T22:04:00.000+01:00"
+      ],
+      "statedEnd": "2026-12-13T02:00:00.000+01:00"
+    }
+  }
+]

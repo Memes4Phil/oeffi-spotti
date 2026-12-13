@@ -1,5 +1,7 @@
 package io.github.memes4phil.oeffispotti.poll
 
+import io.github.memes4phil.oeffispotti.core.source.HimAdapter
+import io.github.memes4phil.oeffispotti.core.source.SourceAnswer
 import java.time.Instant
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
@@ -23,6 +25,9 @@ class OebbHimSource(
     override val name: String = "oebb"
     override val gateKey: String = Gates.OEBB_HIM
 
+    /** The maxNum of the request, for [HimAdapter.read]. */
+    val maxNum: Int = MAX_NUM
+
     override fun alertText(item: Item): String = "ÖBB: ${item.title}"
 
     override fun nextAllowedWall(): Long = http.gate(gateKey).nextAllowedWall()
@@ -32,6 +37,9 @@ class OebbHimSource(
 
     companion object {
         const val URL = "https://fahrplan.oebb.at/gate"
+
+        /** Messages asked for. An answer with this many messages may be cut off. */
+        const val MAX_NUM = 100
         private val VIENNA: ZoneId = ZoneId.of("Europe/Vienna")
         private val DATE = DateTimeFormatter.ofPattern("uuuuMMdd")
         private val TIME = DateTimeFormatter.ofPattern("HHmmss")
@@ -68,7 +76,7 @@ class OebbHimSource(
                                     put("value", "MAP_CUSTOMER")
                                 }
                             }
-                            put("maxNum", 100)
+                            put("maxNum", MAX_NUM)
                             put("dateB", date)
                             put("timeB", TIME.format(now))
                             put("dateE", date)
@@ -88,21 +96,13 @@ class OebbHimSource(
             is HttpRes.Answer -> readAnswer(res)
         }
 
-        private fun readAnswer(res: HttpRes.Answer): Outcome<Fetched> {
-            fun refused(why: String) = Outcome.Refused(why, res.code, res.bytes, res.body)
-            if (res.code != 200) return refused("http_${res.code}")
-            val root = parseObject(res.body) ?: return refused("non_json")
-            val err = root["err"].text()
-            if (err != "OK") return refused("err_${token(err)}")
-            val service = root["svcResL"].list().firstOrNull().obj() ?: return refused("no_svc")
-            val serviceErr = service["err"].text()
-            if (serviceErr != "OK") return refused("svc_${token(serviceErr)}")
-            val items = service["res"].obj()?.get("msgL").list().mapNotNull { element ->
-                val message = element.obj() ?: return@mapNotNull null
-                val hid = message["hid"].text()?.takeIf { it.isNotEmpty() } ?: return@mapNotNull null
-                Item(hid, message["head"].text().orEmpty())
+        /** The answer is classified by [HimAdapter]; this source only adds the transport facts. */
+        private fun readAnswer(res: HttpRes.Answer): Outcome<Fetched> = when (val answer = HimAdapter.read(res.code, res.body, MAX_NUM)) {
+            is SourceAnswer.Refused -> Outcome.Refused(answer.why, res.code, res.bytes, res.body)
+            is SourceAnswer.Ok -> {
+                val items = answer.items.map { Item(it.rawId, it.json["head"].text().orEmpty()) }
+                Outcome.Ok(Fetched(items, res.body, res.code, res.bytes, answer))
             }
-            return Outcome.Ok(Fetched(items.distinctBy { it.id }, res.body, res.code, res.bytes))
         }
     }
 }

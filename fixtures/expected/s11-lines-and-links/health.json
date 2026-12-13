@@ -1,0 +1,63 @@
+{
+  "polls": [
+    {
+      "pollId": 1,
+      "at": "2026-12-13T10:00:00.000+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 1,
+      "changed": true
+    },
+    {
+      "pollId": 2,
+      "at": "2026-12-13T10:00:30.000+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 6,
+      "changed": true
+    },
+    {
+      "pollId": 3,
+      "at": "2026-12-13T10:01:00.000+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 7,
+      "changed": true
+    },
+    {
+      "pollId": 4,
+      "at": "2026-12-13T10:01:30.000+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 7,
+      "changed": false
+    }
+  ],
+  "sources": [
+    {
+      "source": "wl",
+      "seeded": true,
+      "lastAttemptAt": "2026-12-13T10:01:30.000+01:00",
+      "lastOkAt": "2026-12-13T10:01:30.000+01:00",
+      "outcome": "OK",
+      "why": "",
+      "consecutiveFails": 0,
+      "down": false,
+      "lastItemCount": 7,
+      "prevCounts": {
+        "aufzugsinfo": 1,
+        "stoerungkurz": 4,
+        "stoerunglang": 2
+      },
+      "holds": {
+        "aufzugsinfo": 0,
+        "stoerungkurz": 0,
+        "stoerunglang": 0
+      }
+    }
+  ]
+}

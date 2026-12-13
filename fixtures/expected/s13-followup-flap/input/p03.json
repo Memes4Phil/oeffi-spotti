@@ -1,0 +1,173 @@
+{
+  "message": {
+    "value": "OK",
+    "messageCode": 1,
+    "serverTime": "2026-12-13T10:01:00.000+0100"
+  },
+  "data": {
+    "trafficInfoCategories": [
+      {
+        "id": 1,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "aufzugsinfo",
+        "title": "Aufzugsstörungen"
+      },
+      {
+        "id": 2,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "stoerunglang",
+        "title": "Störung Lang"
+      },
+      {
+        "id": 3,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "stoerungkurz",
+        "title": "Störung Kurz"
+      },
+      {
+        "id": 4,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "fahrtreppeninfo",
+        "title": "Fahrtreppenstörungen"
+      }
+    ],
+    "trafficInfos": [
+      {
+        "refTrafficInfoCategoryId": 1,
+        "name": "ftazS_9901",
+        "parentName": "ftazS_9901",
+        "title": "Musterplatz",
+        "description": "Bahnsteig - Ausgang Beispielgasse",
+        "elevatorId": "MP 01",
+        "attributes": {
+          "reason": "Defekt",
+          "station": "Musterplatz",
+          "location": "Bahnsteig - Ausgang Beispielgasse",
+          "status": "außer Betrieb"
+        },
+        "relatedLines": [
+          "U9"
+        ],
+        "relatedStops": [
+          9900
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 2,
+        "alertCauseId": 7,
+        "alertCause": "defective vehicle",
+        "reasonId": 9,
+        "reasonName": "Schadhaftes Fahrzeug",
+        "name": "I20261213-1301",
+        "parentName": "I20261213-1301",
+        "priority": "1",
+        "owner": "WL",
+        "title": "67: Schadhaftes Fahrzeug",
+        "description": "Linie 67: Wegen eines schadhaften Fahrzeugs kommt es zu Verspätungen.",
+        "time": {
+          "start": "2026-12-13T09:15:00.000+0100",
+          "end": "2026-12-13T09:21:00.000+0100",
+          "created": "2026-12-13T09:16:00.000+0100"
+        },
+        "status": "resolved",
+        "relatedLines": [
+          "67"
+        ],
+        "relatedLinesDetails": [
+          {
+            "lineId": 167,
+            "lineName": "67",
+            "vehicleType": "ptBusCity"
+          }
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 2,
+        "alertCauseId": 7,
+        "alertCause": "defective vehicle",
+        "reasonId": 9,
+        "reasonName": "Schadhaftes Fahrzeug",
+        "name": "I20261213-1302",
+        "parentName": "I20261213-1302",
+        "priority": "1",
+        "owner": "WL",
+        "title": "68: Schadhaftes Fahrzeug",
+        "description": "Linie 68: Wegen eines schadhaften Fahrzeugs kommt es zu Verspätungen.",
+        "time": {
+          "start": "2026-12-13T09:15:00.000+0100",
+          "end": "2026-12-13T09:21:00.000+0100",
+          "created": "2026-12-13T09:16:00.000+0100"
+        },
+        "status": "resolved",
+        "relatedLines": [
+          "68"
+        ],
+        "relatedLinesDetails": [
+          {
+            "lineId": 168,
+            "lineName": "68",
+            "vehicleType": "ptBusCity"
+          }
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 2,
+        "alertCauseId": 7,
+        "alertCause": "defective vehicle",
+        "reasonId": 9,
+        "reasonName": "Schadhaftes Fahrzeug",
+        "name": "I20261213-1303",
+        "parentName": "I20261213-1303",
+        "priority": "1",
+        "owner": "WL",
+        "title": "69: Schadhaftes Fahrzeug",
+        "description": "Linie 69: Wegen eines schadhaften Fahrzeugs kommt es zu Verspätungen.",
+        "time": {
+          "start": "2026-12-13T09:15:00.000+0100",
+          "end": "2026-12-13T09:21:00.000+0100",
+          "created": "2026-12-13T09:16:00.000+0100"
+        },
+        "status": "resolved",
+        "relatedLines": [
+          "69"
+        ],
+        "relatedLinesDetails": [
+          {
+            "lineId": 169,
+            "lineName": "69",
+            "vehicleType": "ptBusCity"
+          }
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 2,
+        "alertCauseId": 7,
+        "alertCause": "defective vehicle",
+        "reasonId": 9,
+        "reasonName": "Schadhaftes Fahrzeug",
+        "name": "I20261213-1303-F01",
+        "parentName": "I20261213-1303",
+        "priority": "1",
+        "owner": "WL",
+        "title": "69: Schadhaftes Fahrzeug",
+        "description": "Linie 69: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+        "time": {
+          "start": "2026-12-13T09:15:00.000+0100",
+          "end": "2026-12-13T10:00:50.000+0100",
+          "created": "2026-12-13T09:21:00.000+0100"
+        },
+        "status": "resolved",
+        "relatedLines": [
+          "69"
+        ],
+        "relatedLinesDetails": [
+          {
+            "lineId": 169,
+            "lineName": "69",
+            "vehicleType": "ptBusCity"
+          }
+        ]
+      }
+    ]
+  }
+}

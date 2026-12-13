@@ -1,0 +1,119 @@
+{
+  "polls": [
+    {
+      "pollId": 1,
+      "at": "2026-12-12T22:20:30.000+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": true
+    },
+    {
+      "pollId": 2,
+      "at": "2026-12-12T22:21:00.000+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 66,
+      "changed": true
+    },
+    {
+      "pollId": 3,
+      "at": "2026-12-12T22:21:30.000+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 69,
+      "changed": true
+    },
+    {
+      "pollId": 4,
+      "at": "2026-12-12T22:22:00.000+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 70,
+      "changed": true
+    },
+    {
+      "pollId": 5,
+      "at": "2026-12-12T22:22:30.000+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 70,
+      "changed": false
+    },
+    {
+      "pollId": 6,
+      "at": "2026-12-12T22:23:00.000+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 69,
+      "changed": true
+    },
+    {
+      "pollId": 7,
+      "at": "2026-12-12T22:23:30.000+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 69,
+      "changed": false
+    },
+    {
+      "pollId": 8,
+      "at": "2026-12-12T22:24:00.000+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": true
+    },
+    {
+      "pollId": 9,
+      "at": "2026-12-12T22:24:30.000+01:00",
+      "source": "wl",
+      "outcome": "REFUSED",
+      "why": "mc_316",
+      "itemCount": null,
+      "changed": false
+    },
+    {
+      "pollId": 10,
+      "at": "2026-12-12T22:25:00.000+01:00",
+      "source": "wl",
+      "outcome": "OK",
+      "why": "",
+      "itemCount": 62,
+      "changed": false
+    }
+  ],
+  "sources": [
+    {
+      "source": "wl",
+      "seeded": true,
+      "lastAttemptAt": "2026-12-12T22:25:00.000+01:00",
+      "lastOkAt": "2026-12-12T22:25:00.000+01:00",
+      "outcome": "OK",
+      "why": "",
+      "consecutiveFails": 0,
+      "down": false,
+      "lastItemCount": 62,
+      "prevCounts": {
+        "aufzugsinfo": 10,
+        "fahrtreppeninfo": 33,
+        "stoerungkurz": 17,
+        "stoerunglang": 2
+      },
+      "holds": {
+        "aufzugsinfo": 0,
+        "fahrtreppeninfo": 0,
+        "stoerungkurz": 0,
+        "stoerunglang": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "message": {
+    "value": "OK",
+    "messageCode": 1,
+    "serverTime": "2026-12-13T10:01:00.000+0100"
+  },
+  "data": {
+    "trafficInfoCategories": [
+      {
+        "id": 1,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "aufzugsinfo",
+        "title": "Aufzugsstörungen"
+      },
+      {
+        "id": 2,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "stoerunglang",
+        "title": "Störung Lang"
+      },
+      {
+        "id": 3,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "stoerungkurz",
+        "title": "Störung Kurz"
+      },
+      {
+        "id": 4,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "fahrtreppeninfo",
+        "title": "Fahrtreppenstörungen"
+      }
+    ],
+    "trafficInfos": [
+      {
+        "refTrafficInfoCategoryId": 1,
+        "name": "ftazS_9901",
+        "parentName": "ftazS_9901",
+        "title": "Musterplatz",
+        "description": "Bahnsteig - Ausgang Beispielgasse",
+        "elevatorId": "MP 01",
+        "attributes": {
+          "reason": "Defekt",
+          "station": "Musterplatz",
+          "location": "Bahnsteig - Ausgang Beispielgasse",
+          "status": "außer Betrieb"
+        },
+        "relatedLines": [
+          "U9"
+        ],
+        "relatedStops": [
+          9900
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 2,
+        "alertCauseId": 7,
+        "alertCause": "defective vehicle",
+        "reasonId": 9,
+        "reasonName": "Schadhaftes Fahrzeug",
+        "name": "I20261213-1111",
+        "parentName": "I20261213-1111",
+        "priority": "1",
+        "owner": "WL",
+        "title": "U2: Schadhaftes Fahrzeug",
+        "description": "Die Linie U2 fährt derzeit unregelmäßig. Grund: Schadhaftes Fahrzeug.",
+        "time": {
+          "start": "2026-12-13T10:00:00.000+0100",
+          "created": "2026-12-13T10:00:00.000+0100"
+        },
+        "status": "active",
+        "relatedLines": [
+          "U2"
+        ],
+        "relatedLinesDetails": [
+          {
+            "lineId": 302,
+            "lineName": "U2",
+            "vehicleType": "ptMetro"
+          }
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "alertCauseId": 255,
+        "alertCause": "undefined alert cause",
+        "reasonId": 0,
+        "reasonName": "undefined",
+        "name": "R9701-0",
+        "parentName": "R9701-0",
+        "title": "U2 Störung\nKein Betrieb zwischen Musterplatz und Beispielgasse",
+        "description": "U2 Störung\nKein Betrieb zwischen Musterplatz und Beispielgasse",
+        "time": {
+          "start": "2026-12-13T10:00:20.000+0100"
+        },
+        "relatedStops": [
+          9701
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "alertCauseId": 255,
+        "alertCause": "undefined alert cause",
+        "reasonId": 0,
+        "reasonName": "undefined",
+        "name": "R9702-0",
+        "parentName": "R9702-0",
+        "title": "U2 Störung\nKein Betrieb zwischen Musterplatz und Beispielgasse",
+        "description": "U2 Störung\nKein Betrieb zwischen Musterplatz und Beispielgasse",
+        "time": {
+          "start": "2026-12-13T10:00:20.000+0100"
+        },
+        "relatedStops": [
+          9702
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "alertCauseId": 255,
+        "alertCause": "undefined alert cause",
+        "reasonId": 0,
+        "reasonName": "undefined",
+        "name": "R9801-170",
+        "parentName": "R9801-170",
+        "title": "Baustelle\nBetrieb ab Musterplatz",
+        "description": "Baustelle\nBetrieb ab Musterplatz",
+        "time": {
+          "start": "2026-12-13T10:00:00.000+0100"
+        },
+        "relatedLines": [
+          "70"
+        ],
+        "relatedStops": [
+          9801
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "alertCauseId": 255,
+        "alertCause": "undefined alert cause",
+        "reasonId": 0,
+        "reasonName": "undefined",
+        "name": "R9901-777",
+        "parentName": "R9901-777",
+        "title": "Fahrtbehinderung\nFalschparker",
+        "description": "Fahrtbehinderung\nFalschparker",
+        "time": {
+          "start": "2026-12-13T10:00:00.000+0100"
+        },
+        "relatedStops": [
+          9901
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 2,
+        "alertCauseId": 7,
+        "alertCause": "defective vehicle",
+        "reasonId": 9,
+        "reasonName": "Schadhaftes Fahrzeug",
+        "name": "I20261213-1112",
+        "parentName": "I20261213-1112",
+        "priority": "1",
+        "owner": "WL",
+        "title": "77A: Schadhaftes Fahrzeug",
+        "description": "Linie 77A: Wegen eines schadhaften Fahrzeugs kommt es zu Verspätungen.",
+        "time": {
+          "start": "2026-12-13T10:00:40.000+0100",
+          "created": "2026-12-13T10:00:40.000+0100"
+        },
+        "status": "active",
+        "relatedLines": [
+          "77A"
+        ],
+        "relatedLinesDetails": [
+          {
+            "lineId": 777,
+            "lineName": "77A",
+            "vehicleType": "ptBusCity"
+          }
+        ]
+      }
+    ]
+  }
+}

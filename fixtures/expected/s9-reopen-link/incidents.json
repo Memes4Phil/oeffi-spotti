@@ -1,0 +1,898 @@
+[
+  {
+    "id": "wl:kurz:161:5c71092344b5@20261213T090030Z",
+    "key": "wl:kurz:161:5c71092344b5",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "MEDICAL_EMERGENCY",
+    "causeRaw": null,
+    "effect": "REDUCED_SERVICE",
+    "effectRule": "kurzfuehrung",
+    "severity": "WARNING",
+    "title": "61: Rettungseinsatz",
+    "lines": [
+      {
+        "id": 161,
+        "name": "61",
+        "type": null
+      }
+    ],
+    "stops": [
+      9101,
+      9102
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T10:00:10.000+01:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": null,
+      "body": "Fahrtbehinderung\nRettungseinsatz",
+      "headRawId": "R9101-161"
+    },
+    "parts": [
+      {
+        "id": "wl:kurz:161:5c71092344b5@20261213T090030Z",
+        "key": "wl:kurz:161:5c71092344b5",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:00:30.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": "61",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Fahrtbehinderung\nRettungseinsatz",
+          "headRawId": "R9101-161"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "fahrtbehinderung",
+        "severity": "WARNING",
+        "stops": [
+          9101
+        ],
+        "copies": 1,
+        "statedStart": "2026-12-13T10:00:10.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:05:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      },
+      {
+        "id": "wl:kurz:161:9b0157a59463@20261213T090500Z",
+        "key": "wl:kurz:161:9b0157a59463",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "L2",
+          "pollAt": "2026-12-13T10:05:00.000+01:00",
+          "evidence": {
+            "line": "61",
+            "cause": "rettungseinsatz"
+          }
+        },
+        "open": true,
+        "line": "61",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Rettungseinsatz\nBetrieb ab Musterplatz",
+          "headRawId": "R9102-161"
+        },
+        "category": "DISRUPTION",
+        "effect": "REDUCED_SERVICE",
+        "effectRule": "kurzfuehrung",
+        "severity": "WARNING",
+        "stops": [
+          9102
+        ],
+        "copies": 1,
+        "statedStart": "2026-12-13T10:04:50.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:05:00.000+01:00",
+        "lastSeen": "2026-12-13T10:05:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9101-161",
+        "part": "wl:kurz:161:5c71092344b5",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:05:30.000+01:00",
+        "present": true
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9102-161",
+        "part": "wl:kurz:161:9b0157a59463",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:05:00.000+01:00",
+        "lastSeen": "2026-12-13T10:05:30.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T10:00:10.000+01:00",
+      "sourceCreated": null,
+      "firstSeen": "2026-12-13T10:00:30.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-13T10:00:00.000+01:00",
+      "pollGapMs": 30000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:01:30.000+01:00",
+        "type": "PART_ENDED",
+        "rawId": null,
+        "part": "wl:kurz:161:5c71092344b5",
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": "ABSENT_2",
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:01:30.000+01:00",
+        "type": "EVENT:ENDED",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:05:00.000+01:00",
+        "type": "PART_BACK",
+        "rawId": null,
+        "part": "wl:kurz:161:5c71092344b5",
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:05:00.000+01:00",
+        "type": "PART_JOINED",
+        "rawId": null,
+        "part": "wl:kurz:161:9b0157a59463",
+        "n": null,
+        "sourceAt": null,
+        "rule": "L2",
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Rettungseinsatz\nBetrieb ab Musterplatz",
+          "headRawId": "R9102-161"
+        }
+      },
+      {
+        "at": "2026-12-13T10:05:00.000+01:00",
+        "type": "EVENT:REOPENED",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:kurz:162:a5e765062776@20261213T090030Z",
+    "key": "wl:kurz:162:a5e765062776",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "OTHER_CAUSE",
+    "causeRaw": {
+      "alertCauseId": 7,
+      "alertCause": "police",
+      "reasonId": 9,
+      "reasonName": "Polizeieinsatz"
+    },
+    "effect": "SIGNIFICANT_DELAYS",
+    "effectRule": "fahrtbehinderung",
+    "severity": "WARNING",
+    "title": "62: Polizeieinsatz",
+    "lines": [
+      {
+        "id": 162,
+        "name": "62",
+        "type": "ptBusCity"
+      }
+    ],
+    "stops": [
+      9201
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T10:04:00.000+01:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": "62: Polizeieinsatz",
+      "body": "Linie 62: Wegen eines Polizeieinsatzes kommt es zu Verspätungen.",
+      "headRawId": "I20261213-0902"
+    },
+    "parts": [
+      {
+        "id": "wl:kurz:162:a5e765062776@20261213T090030Z",
+        "key": "wl:kurz:162:a5e765062776",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:00:30.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": "62",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Fahrtbehinderung\nPolizeieinsatz",
+          "headRawId": "R9201-162"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "fahrtbehinderung",
+        "severity": "WARNING",
+        "stops": [
+          9201
+        ],
+        "copies": 1,
+        "statedStart": "2026-12-13T10:00:10.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:05:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      },
+      {
+        "id": "wl:lang:I20261213-0902@20261213T090500Z",
+        "key": "wl:lang:I20261213-0902",
+        "type": "MESSAGE",
+        "link": {
+          "rule": "L3",
+          "pollAt": "2026-12-13T10:05:00.000+01:00",
+          "evidence": {
+            "lines": [
+              "62"
+            ],
+            "reason": "Polizeieinsatz"
+          }
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "62: Polizeieinsatz",
+          "body": "Linie 62: Wegen eines Polizeieinsatzes kommt es zu Verspätungen.",
+          "headRawId": "I20261213-0902"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "unregelmaessig",
+        "severity": "INFO",
+        "stops": [],
+        "copies": 1,
+        "statedStart": "2026-12-13T10:04:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:05:00.000+01:00",
+        "lastSeen": "2026-12-13T10:05:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerunglang",
+        "rawId": "I20261213-0902",
+        "part": "wl:lang:I20261213-0902",
+        "role": "ROOT",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:05:00.000+01:00",
+        "lastSeen": "2026-12-13T10:05:30.000+01:00",
+        "present": true
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9201-162",
+        "part": "wl:kurz:162:a5e765062776",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:05:30.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T10:04:00.000+01:00",
+      "sourceCreated": "2026-12-13T10:04:00.000+01:00",
+      "firstSeen": "2026-12-13T10:00:30.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-13T10:00:00.000+01:00",
+      "pollGapMs": 30000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:01:30.000+01:00",
+        "type": "PART_ENDED",
+        "rawId": null,
+        "part": "wl:kurz:162:a5e765062776",
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": "ABSENT_2",
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:01:30.000+01:00",
+        "type": "EVENT:ENDED",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:05:00.000+01:00",
+        "type": "PART_BACK",
+        "rawId": null,
+        "part": "wl:kurz:162:a5e765062776",
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:05:00.000+01:00",
+        "type": "PART_JOINED",
+        "rawId": null,
+        "part": "wl:lang:I20261213-0902",
+        "n": null,
+        "sourceAt": null,
+        "rule": "L3",
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": "62: Polizeieinsatz",
+          "body": "Linie 62: Wegen eines Polizeieinsatzes kommt es zu Verspätungen.",
+          "headRawId": "I20261213-0902"
+        }
+      },
+      {
+        "at": "2026-12-13T10:05:00.000+01:00",
+        "type": "ROOT",
+        "rawId": "I20261213-0902",
+        "part": null,
+        "n": 0,
+        "sourceAt": "2026-12-13T10:04:00.000+01:00",
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": "62: Polizeieinsatz",
+          "body": "Linie 62: Wegen eines Polizeieinsatzes kommt es zu Verspätungen.",
+          "headRawId": "I20261213-0902"
+        }
+      },
+      {
+        "at": "2026-12-13T10:05:00.000+01:00",
+        "type": "EVENT:REOPENED",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:lang:I20261213-0901@20261213T090030Z",
+    "key": "wl:lang:I20261213-0901",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "MEDICAL_EMERGENCY",
+    "causeRaw": {
+      "alertCauseId": 7,
+      "alertCause": "emergency medical services",
+      "reasonId": 9,
+      "reasonName": "Rettungseinsatz"
+    },
+    "effect": "SIGNIFICANT_DELAYS",
+    "effectRule": "fahrtbehinderung",
+    "severity": "WARNING",
+    "title": "60: Rettungseinsatz",
+    "lines": [
+      {
+        "id": 160,
+        "name": "60",
+        "type": "ptBusCity"
+      }
+    ],
+    "stops": [
+      9001
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-13T09:59:00.000+01:00",
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": "60: Rettungseinsatz",
+      "body": "Linie 60: Wegen eines Rettungseinsatzes kommt es zu Verspätungen.",
+      "headRawId": "I20261213-0901"
+    },
+    "parts": [
+      {
+        "id": "wl:kurz:160:5c71092344b5@20261213T090500Z",
+        "key": "wl:kurz:160:5c71092344b5",
+        "type": "DISPLAY",
+        "link": {
+          "rule": "L1",
+          "pollAt": "2026-12-13T10:05:00.000+01:00",
+          "evidence": {
+            "line": "60",
+            "by": "reason"
+          }
+        },
+        "open": true,
+        "line": "60",
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Fahrtbehinderung\nRettungseinsatz",
+          "headRawId": "R9001-160"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "fahrtbehinderung",
+        "severity": "WARNING",
+        "stops": [
+          9001
+        ],
+        "copies": 1,
+        "statedStart": "2026-12-13T10:04:40.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:05:00.000+01:00",
+        "lastSeen": "2026-12-13T10:05:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      },
+      {
+        "id": "wl:lang:I20261213-0901@20261213T090030Z",
+        "key": "wl:lang:I20261213-0901",
+        "type": "MESSAGE",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:00:30.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "60: Rettungseinsatz",
+          "body": "Linie 60: Wegen eines Rettungseinsatzes kommt es zu Verspätungen.",
+          "headRawId": "I20261213-0901"
+        },
+        "category": "DISRUPTION",
+        "effect": "SIGNIFICANT_DELAYS",
+        "effectRule": "unregelmaessig",
+        "severity": "INFO",
+        "stops": [],
+        "copies": 1,
+        "statedStart": "2026-12-13T09:59:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:05:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerunglang",
+        "rawId": "I20261213-0901",
+        "part": "wl:lang:I20261213-0901",
+        "role": "ROOT",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:30.000+01:00",
+        "lastSeen": "2026-12-13T10:05:30.000+01:00",
+        "present": true
+      },
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "stoerungkurz",
+        "rawId": "R9001-160",
+        "part": "wl:kurz:160:5c71092344b5",
+        "role": "COPY",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:05:00.000+01:00",
+        "lastSeen": "2026-12-13T10:05:30.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-13T09:59:00.000+01:00",
+      "sourceCreated": "2026-12-13T09:59:00.000+01:00",
+      "firstSeen": "2026-12-13T10:00:30.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-13T10:00:00.000+01:00",
+      "pollGapMs": 30000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "ROOT",
+        "rawId": "I20261213-0901",
+        "part": null,
+        "n": 0,
+        "sourceAt": "2026-12-13T09:59:00.000+01:00",
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": "60: Rettungseinsatz",
+          "body": "Linie 60: Wegen eines Rettungseinsatzes kommt es zu Verspätungen.",
+          "headRawId": "I20261213-0901"
+        }
+      },
+      {
+        "at": "2026-12-13T10:00:30.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:01:30.000+01:00",
+        "type": "PART_ENDED",
+        "rawId": null,
+        "part": "wl:lang:I20261213-0901",
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": "ABSENT_2",
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:01:30.000+01:00",
+        "type": "EVENT:ENDED",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:05:00.000+01:00",
+        "type": "PART_BACK",
+        "rawId": null,
+        "part": "wl:lang:I20261213-0901",
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-13T10:05:00.000+01:00",
+        "type": "PART_JOINED",
+        "rawId": null,
+        "part": "wl:kurz:160:5c71092344b5",
+        "n": null,
+        "sourceAt": null,
+        "rule": "L1",
+        "evidence": null,
+        "facets": null,
+        "text": {
+          "lang": "de",
+          "title": null,
+          "body": "Fahrtbehinderung\nRettungseinsatz",
+          "headRawId": "R9001-160"
+        }
+      },
+      {
+        "at": "2026-12-13T10:05:00.000+01:00",
+        "type": "EVENT:REOPENED",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "wl:lift:ftazS_9901@20261213T090000Z",
+    "key": "wl:lift:ftazS_9901",
+    "rulesVersion": 1,
+    "operator": "WL",
+    "kind": "LIFT",
+    "category": "FACILITY",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "TECHNICAL_PROBLEM",
+    "causeRaw": {
+      "reason": "Defekt"
+    },
+    "effect": "ACCESSIBILITY_ISSUE",
+    "effectRule": "facility",
+    "severity": "INFO",
+    "title": "Musterplatz",
+    "lines": [],
+    "stops": [
+      9900
+    ],
+    "stations": [],
+    "activePeriod": {
+      "start": null,
+      "end": null
+    },
+    "expectedEnd": {
+      "kind": "UNKNOWN",
+      "at": null,
+      "precision": null,
+      "from": null,
+      "raw": null
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": "Musterplatz",
+      "body": "Bahnsteig - Ausgang Beispielgasse",
+      "headRawId": "ftazS_9901"
+    },
+    "parts": [
+      {
+        "id": "wl:lift:ftazS_9901@20261213T090000Z",
+        "key": "wl:lift:ftazS_9901",
+        "type": "DEVICE",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-13T10:00:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "Musterplatz",
+          "body": "Bahnsteig - Ausgang Beispielgasse",
+          "headRawId": "ftazS_9901"
+        },
+        "category": "FACILITY",
+        "effect": "ACCESSIBILITY_ISSUE",
+        "effectRule": "facility",
+        "severity": "INFO",
+        "stops": [
+          9900
+        ],
+        "copies": 1,
+        "statedStart": null,
+        "displayUntil": null,
+        "firstSeen": "2026-12-13T10:00:00.000+01:00",
+        "lastSeen": "2026-12-13T10:05:30.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "wl.trafficInfoList",
+        "category": "aufzugsinfo",
+        "rawId": "ftazS_9901",
+        "part": "wl:lift:ftazS_9901",
+        "role": "DEVICE",
+        "n": 0,
+        "firstSeen": "2026-12-13T10:00:00.000+01:00",
+        "lastSeen": "2026-12-13T10:05:30.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": null,
+      "sourceCreated": null,
+      "firstSeen": "2026-12-13T10:00:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "BASELINE",
+      "previousOkPoll": null,
+      "pollGapMs": null
+    },
+    "end": null,
+    "extra": {
+      "window": null,
+      "deviceId": "MP 01",
+      "station": "Musterplatz"
+    },
+    "timeline": [
+      {
+        "at": "2026-12-13T10:00:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "background": "#0b0f14",
+  "slot": { "row": 13, "col": 42, "width": 3, "drawn": "D", "textKey": "s", "blank": "█", "blankKey": "t" },
+  "keys": {
+    "s": { "name": "stars, moon and headlight", "from": "#cfe3ff", "to": "#ffd166", "dir": "h" },
+    "r": { "name": "Riesenrad", "from": "#ff8fa3", "to": "#ffc46b", "dir": "d" },
+    "c": { "name": "skyline: Stephansdom and Gasometer", "from": "#9a86f0", "to": "#4a7fb5", "dir": "v" },
+    "g": { "name": "wire, pantograph, lamps and rail", "from": "#8494a6", "to": "#d4dce6", "dir": "h" },
+    "t": { "name": "tram", "from": "#e3000f", "to": "#ff6a3d", "dir": "h" },
+    "w": { "name": "lit windows and lamps", "from": "#ffe08a", "to": "#ffa94d", "dir": "h" },
+    "d": { "name": "doors", "from": "#9ad4f0", "to": "#5fa8d3", "dir": "v" }
+  }
+}

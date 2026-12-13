@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Öffi-Spotti</string>
-
     <!-- Notification channels -->
     <string name="channel_watch_status">Watch-Modus Status</string>
     <string name="channel_alerts">Störungsmeldungen</string>
@@ -29,39 +27,306 @@
     <!-- Alerts -->
     <string name="alert_summary">%1$d neue Meldungen</string>
 
-    <!-- Health -->
+    <!-- Health notification -->
     <string name="health_refused_title">Watch-Modus nicht gestartet</string>
     <string name="health_refused_text">Tippen, um die App zu öffnen und ihn zu starten.</string>
 
-    <!-- Main screen -->
-    <string name="ui_status_title">Status</string>
-    <string name="ui_mode_idle">Nicht aktiv</string>
-    <string name="ui_mode_watching">Aktiv bis %1$s</string>
-    <string name="ui_mode_suppressed">Gestoppt: kein automatischer Start vor %1$s</string>
-    <string name="ui_mode_refused">Android hat den Start des Watch-Modus verweigert. Start tippen.</string>
-    <string name="ui_window_none">Kein automatischer Start</string>
-    <string name="ui_window_value">Automatischer Start täglich %1$s–%2$s</string>
-    <string name="ui_src_no_data_yet">Noch keine Daten</string>
-    <string name="ui_src_ok">OK um %1$s · Einträge: %2$d</string>
-    <string name="ui_src_stale">Keine aktuellen Daten · letzte Daten %1$s · Einträge: %2$d</string>
-    <string name="ui_src_refused">Abgelehnt (%1$s) um %2$s</string>
-    <string name="ui_src_no_answer">Keine Antwort (%1$s) um %2$s</string>
-    <string name="ui_src_last_ok">Letzte Daten %1$s · Einträge: %2$d</string>
-    <string name="ui_src_never_ok">Keine Daten</string>
-    <string name="ui_src_next">Nächste Anfrage ab %1$s</string>
-    <string name="ui_start">Watch-Modus starten (2 h)</string>
-    <string name="ui_stop">Stopp</string>
-    <string name="ui_window_clear">Entfernen</string>
-    <string name="ui_test_title">Testfenster</string>
-    <string name="ui_test_in">Beginn in (min)</string>
-    <string name="ui_test_for">Dauer (min)</string>
-    <string name="ui_test_hint">Startet den Watch-Modus täglich zu dieser Zeit, bis das Fenster entfernt wird.</string>
-    <string name="ui_test_invalid">Beginn in 0–1439 min, Dauer 1–1439 min.</string>
-    <string name="ui_test_set">Testfenster setzen</string>
-    <string name="ui_banner_notif">Benachrichtigungen sind aus: keine Meldungen und keine Statuszeile.</string>
-    <string name="ui_banner_notif_fix">Benachrichtigungen erlauben</string>
-    <string name="ui_banner_battery">Akku-Optimierung ist aktiv: Der Watch-Modus startet eventuell nicht oder endet im Standby.</string>
-    <string name="ui_banner_battery_fix">App ausnehmen</string>
+    <!-- Navigation -->
+    <string name="nav_now">Aktuell</string>
+    <string name="nav_feed">Feed</string>
+    <string name="nav_more">Mehr</string>
+    <string name="action_back">Zurück</string>
+    <string name="a11y_expanded">ausgeklappt</string>
+    <string name="a11y_collapsed">eingeklappt</string>
+    <string name="top_line">Störungsradar Wien</string>
+
+    <!-- Text art -->
+    <string name="art_logo">Zeichnung: Öffi-Spotti-Logo</string>
+    <string name="art_bim">Zeichnung: Straßenbahn</string>
+    <string name="art_ubahn">Zeichnung: U-Bahn</string>
+    <string name="art_sbahn">Zeichnung: S-Bahn</string>
+    <string name="art_badner">Zeichnung: Badner Bahn</string>
+    <string name="art_allclear">Zeichnung: Wien bei Nacht mit Straßenbahn, alles ruhig</string>
+    <string name="art_tap_hint">andere Zeichnung zeigen</string>
+
+    <!-- Source health -->
+    <string name="health_fresh">aktuell</string>
+    <string name="health_stale">keine aktuellen Daten</string>
+    <string name="health_partial">unvollständig (es fehlen %1$s)</string>
+    <string name="health_refused">abgelehnt (%1$s)</string>
+    <string name="health_no_answer">keine Antwort</string>
+    <string name="health_no_data_yet">noch keine Daten</string>
+    <string name="health_last_ok">zuletzt Daten %1$s</string>
+    <string name="health_never_ok">noch nie Daten</string>
+    <string name="health_down">Quelle ausgefallen</string>
+    <string name="health_tap_hint">Details der Quellen zeigen</string>
+    <string name="refresh_wait">%1$s: nächste Anfrage um %2$s</string>
+    <string name="refresh_running">Frage die Quellen ab, so schnell es die Anfragegrenzen erlauben …</string>
+
+    <!-- Start screen -->
+    <string name="board_as_of">Stand %1$s</string>
+    <string name="board_loading">Lade gespeicherte Meldungen …</string>
+    <string name="section_now">Störungen</string>
+    <string name="section_planned">Geplant</string>
+    <string name="section_facilities">Aufzüge und Rolltreppen</string>
+    <string name="section_long">Langfristig</string>
+    <string name="board_affected_lines">Betroffene Linien</string>
+    <string name="board_all_clear">Keine Störungen gemeldet</string>
+    <string name="board_all_clear_sub">Wiener Linien und ÖBB haben beide in den letzten 2½ Minuten geantwortet.</string>
+    <string name="board_no_current_data">Keine aktuellen Daten von %1$s</string>
+    <string name="board_no_current_data_sub">Ob gerade etwas gestört ist, ist nicht bekannt.</string>
+    <string name="board_stale_banner">Keine aktuellen Daten von %1$s: Diese Liste kann veraltet sein.</string>
+    <string name="board_section_empty">Keine Einträge</string>
+    <string name="board_tag_touches">berührt Wien</string>
+    <string name="board_fold_show">Gleiche Meldung auf %1$d Linien: einzeln zeigen</string>
+    <string name="board_fold_hide">Gleiche Meldung auf %1$d Linien: ausblenden</string>
+    <plurals name="board_hidden">
+        <item quantity="one">%d weitere ÖBB-Meldung außerhalb Wiens</item>
+        <item quantity="other">%d weitere ÖBB-Meldungen außerhalb Wiens</item>
+    </plurals>
+    <plurals name="board_stops">
+        <item quantity="one">%d Haltestelle</item>
+        <item quantity="other">%d Haltestellen</item>
+    </plurals>
+    <plurals name="board_lifts">
+        <item quantity="one">%d Aufzug</item>
+        <item quantity="other">%d Aufzüge</item>
+    </plurals>
+    <plurals name="board_escalators">
+        <item quantity="one">%d Rolltreppe</item>
+        <item quantity="other">%d Rolltreppen</item>
+    </plurals>
+
+    <!-- Times of an incident -->
+    <string name="label_since">seit %1$s</string>
+    <string name="label_from">ab %1$s</string>
+    <string name="label_until_about">bis ca. %1$s</string>
+    <string name="label_period_until">laut Zeitraum bis %1$s</string>
+    <string name="label_not_foreseeable">Ende nicht absehbar</string>
+    <string name="label_display_until">Anzeige bis %1$s</string>
+    <string name="label_end_unknown">Ende unbekannt</string>
+    <string name="label_ended_between">beendet zwischen %1$s und %2$s</string>
+    <string name="label_between">zwischen %1$s und %2$s</string>
+    <string name="label_catch_up_header">Während du weg warst, %1$s bis %2$s</string>
+    <string name="label_time_unknown">genaue Zeit unbekannt</string>
+    <string name="label_today">Heute</string>
+    <string name="label_yesterday">Gestern</string>
+    <string name="label_day_date">%1$s %2$s</string>
+    <string name="label_and">%1$s und %2$s</string>
+    <string name="day_1">Mo</string>
+    <string name="day_2">Di</string>
+    <string name="day_3">Mi</string>
+    <string name="day_4">Do</string>
+    <string name="day_5">Fr</string>
+    <string name="day_6">Sa</string>
+    <string name="day_7">So</string>
+
+    <!-- Severity, status, kind, category -->
+    <string name="severity_severe">Schwer</string>
+    <string name="severity_warning">Warnung</string>
+    <string name="severity_info">Hinweis</string>
+    <string name="state_active">Aktiv</string>
+    <string name="state_planned">Geplant</string>
+    <string name="state_resolved">Beendet</string>
+    <string name="state_suspected">Vermutet</string>
+    <string name="kind_line">Linie</string>
+    <string name="kind_stop">Haltestelle</string>
+    <string name="kind_rail">Bahn</string>
+    <string name="kind_lift">Aufzug</string>
+    <string name="kind_escalator">Rolltreppe</string>
+    <string name="category_disruption">Störung</string>
+    <string name="category_works">Geplante Arbeiten</string>
+    <string name="category_facility">Aufzug oder Rolltreppe</string>
+
+    <!-- Effects: by the rule of the effect table that decided -->
+    <string name="rule_nachwirkung">Nachwirkungen</string>
+    <string name="rule_kein_betrieb">Kein Betrieb</string>
+    <string name="rule_umleitung">Umleitung</string>
+    <string name="rule_kurzfuehrung">Betrieb nur auf Teilstrecke</string>
+    <string name="rule_kein_halt">Haltestelle entfällt</string>
+    <string name="rule_fahrtbehinderung">Fahrtbehinderung</string>
+    <string name="rule_unregelmaessig">Unregelmäßige Intervalle</string>
+    <string name="rule_halt_verlegt">Haltestelle verlegt</string>
+    <string name="rule_fahrplan">Geänderter Fahrplan</string>
+    <string name="rule_facility">Außer Betrieb</string>
+    <string name="effect_no_service">Kein Betrieb</string>
+    <string name="effect_reduced_service">Eingeschränkter Betrieb</string>
+    <string name="effect_significant_delays">Verzögerungen</string>
+    <string name="effect_detour">Umleitung</string>
+    <string name="effect_additional_service">Zusätzlicher Betrieb</string>
+    <string name="effect_modified_service">Geänderter Betrieb</string>
+    <string name="effect_other">Andere Auswirkung</string>
+    <string name="effect_unknown">Auswirkung unbekannt</string>
+    <string name="effect_stop_moved">Haltestelle verlegt</string>
+    <string name="effect_none">Keine Auswirkung</string>
+    <string name="effect_accessibility">Außer Betrieb</string>
+
+    <!-- Causes -->
+    <string name="cause_unknown">Unbekannt</string>
+    <string name="cause_other">Sonstiges</string>
+    <string name="cause_technical">Technisches Problem</string>
+    <string name="cause_strike">Streik</string>
+    <string name="cause_demonstration">Demonstration</string>
+    <string name="cause_accident">Unfall</string>
+    <string name="cause_holiday">Feiertag</string>
+    <string name="cause_weather">Wetter</string>
+    <string name="cause_maintenance">Wartung</string>
+    <string name="cause_construction">Bauarbeiten</string>
+    <string name="cause_police">Polizeieinsatz</string>
+    <string name="cause_medical">Rettungseinsatz</string>
+
+    <!-- How an end was seen -->
+    <string name="evidence_source_status">von der Quelle als erledigt gemeldet</string>
+    <string name="evidence_after_stated_end">nach dem angegebenen Ende nicht mehr gemeldet</string>
+    <string name="evidence_gap_superseded">nach einer Lücke durch eine neue Meldung ersetzt</string>
+    <string name="evidence_absent_2">in zwei Antworten hintereinander nicht mehr enthalten</string>
+
+    <!-- Feed -->
+    <string name="feed_new">NEU</string>
+    <string name="feed_updated">GEÄNDERT</string>
+    <string name="feed_ended">BEENDET</string>
+    <string name="feed_reopened">WIEDER DA</string>
+    <string name="feed_started">BEGONNEN</string>
+    <string name="feed_missed">VERPASST</string>
+    <string name="feed_baseline">ERSTER ABRUF</string>
+    <string name="feed_source_down">QUELLE AUS</string>
+    <string name="feed_source_back">QUELLE ZURÜCK</string>
+    <string name="feed_filter_all">Alle</string>
+    <string name="feed_filter_disruptions">Störungen</string>
+    <string name="feed_filter_planned">Geplant</string>
+    <string name="feed_filter_lifts">Aufzüge</string>
+    <string name="feed_changed">Geändert: %1$s</string>
+    <string name="feed_text_baseline">Erster Abruf von %1$s: Der aktuelle Stand wurde ohne Einzelmeldungen gespeichert.</string>
+    <string name="feed_text_source_down">%1$s antwortet nicht mehr.</string>
+    <string name="feed_text_source_back">%1$s antwortet wieder.</string>
+    <string name="feed_text_untitled">Eintrag ohne Titel</string>
+    <string name="feed_text_missed">Zwischen zwei Abrufen gemeldet und schon beendet</string>
+    <string name="feed_empty">Noch keine Einträge.</string>
+    <plurals name="feed_folded_lifts">
+        <item quantity="one">%d Aufzug</item>
+        <item quantity="other">%d Aufzüge</item>
+    </plurals>
+    <plurals name="feed_folded_escalators">
+        <item quantity="one">%d Rolltreppe</item>
+        <item quantity="other">%d Rolltreppen</item>
+    </plurals>
+    <plurals name="feed_folded_devices">
+        <item quantity="one">%d Aufzug oder Rolltreppe</item>
+        <item quantity="other">%d Aufzüge und Rolltreppen</item>
+    </plurals>
+
+    <!-- What changed -->
+    <string name="facet_text">Text</string>
+    <string name="facet_severity">Schwere</string>
+    <string name="facet_effect">Auswirkung</string>
+    <string name="facet_expected_end">erwartetes Ende</string>
+    <string name="facet_lines">Linien</string>
+    <string name="facet_follow_up">Folgemeldung</string>
+    <string name="facet_category">Kategorie</string>
+    <string name="facet_period">Zeitraum</string>
+    <string name="facet_scope">Gebiet</string>
+    <string name="facet_none">keine</string>
+
+    <!-- Raw categories and outcomes -->
+    <string name="rawcat_stoerunglang">Leitstellenmeldungen</string>
+    <string name="rawcat_stoerungkurz">Anzeigetexte</string>
+    <string name="rawcat_aufzugsinfo">Aufzüge</string>
+    <string name="rawcat_fahrtreppeninfo">Rolltreppen</string>
+    <string name="rawcat_him">ÖBB-Meldungen</string>
+    <string name="rawcat_cap">gekappte Antwort</string>
+    <string name="outcome_ok">OK</string>
+    <string name="outcome_partial">Unvollständig</string>
+    <string name="outcome_refused">Abgelehnt</string>
+    <string name="outcome_no_answer">Keine Antwort</string>
+    <string name="outcome_none">Noch keine</string>
+
+    <!-- Incident detail -->
+    <string name="detail_title">Meldung</string>
+    <string name="detail_not_found">Dieser Eintrag ist nicht mehr gespeichert.</string>
+    <string name="detail_text">Originaltext</string>
+    <string name="detail_text_note">So wie von der Quelle veröffentlicht.</string>
+    <string name="detail_expected_end">Erwartetes Ende</string>
+    <string name="detail_ended">Beendet</string>
+    <string name="detail_stated_end">Von der Quelle angegebenes Ende</string>
+    <string name="detail_cause">Ursache</string>
+    <string name="detail_affected">Betroffen</string>
+    <string name="detail_stations">ÖBB-Bahnhöfe</string>
+    <string name="detail_stations_note">* außerhalb Wiens</string>
+    <string name="detail_timeline">Verlauf</string>
+    <string name="detail_timing">Zeiten</string>
+    <string name="detail_sources">Quellen</string>
+    <string name="detail_operator">Betreiber</string>
+    <string name="detail_not_listed">nicht mehr gelistet</string>
+    <plurals name="detail_copies">
+        <item quantity="one">%d Kopie je Haltestelle zusammengefasst</item>
+        <item quantity="other">%d Kopien je Haltestelle zusammengefasst</item>
+    </plurals>
+    <string name="tl_first_seen">Hier zuerst gesehen</string>
+    <string name="tl_root">Meldung der Leitstelle</string>
+    <string name="tl_follow_up">Folgemeldung %1$d</string>
+    <string name="tl_part_joined">Weiterer Teil dazugekommen</string>
+    <string name="tl_part_ended">Ein Teil ist beendet</string>
+    <string name="tl_part_back">Ein Teil ist wieder da</string>
+    <string name="tl_text_changed">Text geändert</string>
+    <string name="tl_silent_change">Geändert ohne Eintrag</string>
+    <string name="tl_field_reason">Grund</string>
+    <string name="tl_new">Neu</string>
+    <string name="tl_updated">Geändert</string>
+    <string name="tl_ended">Beendet</string>
+    <string name="tl_reopened">Wieder da</string>
+    <string name="tl_started">Begonnen</string>
+    <string name="tl_missed">Verpasst</string>
+    <string name="tl_other">Sonstiger Eintrag</string>
+    <string name="tl_source_at">erstellt %1$s</string>
+    <string name="tl_change">%1$s: %2$s → %3$s</string>
+    <string name="timing_stated_start">Angegebener Beginn</string>
+    <string name="timing_source_created">Von der Quelle erstellt</string>
+    <string name="timing_first_seen">Hier zuerst gesehen</string>
+    <string name="timing_notified">Benachrichtigt</string>
+    <string name="timing_alerts_off">Benachrichtigungen sind aus</string>
+    <string name="timing_lag_start_source">Beginn → Quelle</string>
+    <string name="timing_lag_source_seen">Quelle → hier gesehen</string>
+    <string name="timing_lag_seen_notified">Gesehen → benachrichtigt</string>
+    <string name="timing_baseline_note">Beim ersten Abruf gesehen: Diese Verzögerungen sagen nichts darüber, wie schnell die App ist.</string>
+    <string name="timing_catchup_note">Nach einer Lücke gesehen: erschienen zwischen %1$s und %2$s.</string>
+    <string name="timing_live_note">Erschienen zwischen %1$s und %2$s.</string>
+
+    <!-- More -->
+    <string name="more_health">Quellen</string>
+    <string name="more_last_answer">Letzte Antwort</string>
+    <string name="more_last_ok">Letzte gute Antwort</string>
+    <string name="more_items">Einträge</string>
+    <string name="more_next">Nächste Anfrage erlaubt</string>
+    <string name="more_next_now">jetzt</string>
+    <string name="more_fails">Fehlversuche in Folge</string>
+    <string name="more_reason">Grund (wie protokolliert)</string>
+    <string name="more_partial">Fehlt</string>
+    <string name="more_last_hours">Letzte 24 Stunden</string>
+    <string name="more_hours_summary">%1$d gut, %2$d unvollständig, %3$d fehlgeschlagen, %4$d übersprungen</string>
+    <string name="more_never">nie</string>
+    <string name="more_storage">Gespeicherter Verlauf auf diesem Telefon</string>
+    <string name="unit_kb">%1$s kB</string>
+    <string name="unit_mb">%1$s MB</string>
+    <string name="more_settings">Einstellungen</string>
+    <string name="more_about">Über</string>
+    <string name="set_alerts">Störungsmeldungen</string>
+    <string name="set_alerts_off_sub">Aus: Nichts klingelt.</string>
+    <string name="set_alerts_on_sub">An. Diese Version speichert die Wahl, verschickt aber noch keine Meldungen.</string>
+    <string name="set_alerts_blocked">Android blockiert Benachrichtigungen dieser App.</string>
+    <string name="set_alerts_open">Benachrichtigungen öffnen</string>
+    <string name="set_language">Sprache</string>
+    <string name="set_language_sub">Folgt dem System</string>
+    <string name="set_language_change">Ändern</string>
+    <string name="set_art">Zeichenstil</string>
+    <string name="set_art_random">Zufall</string>
+    <string name="set_art_blocks">Blöcke</string>
+    <string name="set_art_lines">Linien</string>
+    <string name="set_theme">Erscheinungsbild</string>
+    <string name="set_theme_dark">Dunkel</string>
+    <string name="set_theme_system">System</string>
+    <string name="set_theme_light">Hell</string>
+    <string name="about_tagline">Störungsradar für die Öffis in Wien</string>
+    <string name="about_version">Version</string>
+    <string name="about_repo">Quellcode</string>
     <string name="ui_attribution_oebb">ÖBB-Meldungen: Quelle ÖBB</string>
-    <string name="ui_version">Version %1$s</string>
 </resources>

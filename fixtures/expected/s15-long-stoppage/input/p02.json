@@ -1,0 +1,141 @@
+{
+  "message": {
+    "value": "OK",
+    "messageCode": 1,
+    "serverTime": "2026-12-13T10:00:00.000+0100"
+  },
+  "data": {
+    "trafficInfoCategories": [
+      {
+        "id": 1,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "aufzugsinfo",
+        "title": "Aufzugsstörungen"
+      },
+      {
+        "id": 2,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "stoerunglang",
+        "title": "Störung Lang"
+      },
+      {
+        "id": 3,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "stoerungkurz",
+        "title": "Störung Kurz"
+      },
+      {
+        "id": 4,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "fahrtreppeninfo",
+        "title": "Fahrtreppenstörungen"
+      }
+    ],
+    "trafficInfos": [
+      {
+        "refTrafficInfoCategoryId": 1,
+        "name": "ftazS_9901",
+        "parentName": "ftazS_9901",
+        "title": "Musterplatz",
+        "description": "Bahnsteig - Ausgang Beispielgasse",
+        "elevatorId": "MP 01",
+        "attributes": {
+          "reason": "Defekt",
+          "station": "Musterplatz",
+          "location": "Bahnsteig - Ausgang Beispielgasse",
+          "status": "außer Betrieb"
+        },
+        "relatedLines": [
+          "U9"
+        ],
+        "relatedStops": [
+          9900
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "alertCauseId": 255,
+        "alertCause": "undefined alert cause",
+        "reasonId": 0,
+        "reasonName": "undefined",
+        "name": "R9501-175",
+        "parentName": "R9501-175",
+        "title": "Störung\nKein Betrieb zwischen Musterplatz und Beispielgasse",
+        "description": "Störung\nKein Betrieb zwischen Musterplatz und Beispielgasse",
+        "time": {
+          "start": "2026-12-13T10:00:05.000+0100",
+          "end": "2026-12-13T10:59:05.000+0100"
+        },
+        "relatedLines": [
+          "75"
+        ],
+        "relatedStops": [
+          9501
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "alertCauseId": 255,
+        "alertCause": "undefined alert cause",
+        "reasonId": 0,
+        "reasonName": "undefined",
+        "name": "R9502-175",
+        "parentName": "R9502-175",
+        "title": "Störung\nKein Betrieb zwischen Musterplatz und Beispielgasse",
+        "description": "Störung\nKein Betrieb zwischen Musterplatz und Beispielgasse",
+        "time": {
+          "start": "2026-12-13T10:00:05.000+0100",
+          "end": "2026-12-13T10:59:05.000+0100"
+        },
+        "relatedLines": [
+          "75"
+        ],
+        "relatedStops": [
+          9502
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "alertCauseId": 255,
+        "alertCause": "undefined alert cause",
+        "reasonId": 0,
+        "reasonName": "undefined",
+        "name": "R9601-176",
+        "parentName": "R9601-176",
+        "title": "Demonstration\nUmleitung über Testgasse",
+        "description": "Demonstration\nUmleitung über Testgasse",
+        "time": {
+          "start": "2026-12-13T10:00:00.000+0100",
+          "end": "2026-12-13T23:30:00.000+0100"
+        },
+        "relatedLines": [
+          "76"
+        ],
+        "relatedStops": [
+          9601
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "alertCauseId": 255,
+        "alertCause": "undefined alert cause",
+        "reasonId": 0,
+        "reasonName": "undefined",
+        "name": "R9701-177",
+        "parentName": "R9701-177",
+        "title": "Kein Halt\nHaltestelle Testgasse",
+        "description": "Kein Halt\nHaltestelle Testgasse",
+        "time": {
+          "start": "2026-12-13T10:00:00.000+0100",
+          "end": "2026-12-13T23:59:00.000+0100"
+        },
+        "relatedLines": [
+          "77"
+        ],
+        "relatedStops": [
+          9701
+        ]
+      }
+    ]
+  }
+}

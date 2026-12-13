@@ -1,0 +1,98 @@
+[
+  {
+    "poll": 1,
+    "source": "wl",
+    "rawId": "ftazS_9901",
+    "change": "APPEARED"
+  },
+  {
+    "poll": 2,
+    "source": "wl",
+    "rawId": "I20261213-1601",
+    "change": "APPEARED"
+  },
+  {
+    "poll": 2,
+    "source": "wl",
+    "rawId": "I20261213-1602",
+    "change": "APPEARED"
+  },
+  {
+    "poll": 3,
+    "source": "wl",
+    "rawId": "I20261213-1601-F01",
+    "change": "APPEARED"
+  },
+  {
+    "poll": 3,
+    "source": "wl",
+    "rawId": "I20261213-1601-F02",
+    "change": "APPEARED"
+  },
+  {
+    "poll": 3,
+    "source": "wl",
+    "rawId": "I20261213-1601-F03",
+    "change": "APPEARED"
+  },
+  {
+    "poll": 3,
+    "source": "wl",
+    "rawId": "I20261213-1602-F01",
+    "change": "APPEARED"
+  },
+  {
+    "poll": 3,
+    "source": "wl",
+    "rawId": "I20261213-1602-F02",
+    "change": "APPEARED"
+  },
+  {
+    "poll": 4,
+    "source": "wl",
+    "rawId": "I20261213-1602",
+    "change": "CHANGED"
+  },
+  {
+    "poll": 4,
+    "source": "wl",
+    "rawId": "I20261213-1602-F01",
+    "change": "GONE"
+  },
+  {
+    "poll": 4,
+    "source": "wl",
+    "rawId": "R9611-102",
+    "change": "APPEARED"
+  },
+  {
+    "poll": 4,
+    "source": "wl",
+    "rawId": "R9612-102",
+    "change": "APPEARED"
+  },
+  {
+    "poll": 4,
+    "source": "wl",
+    "rawId": "R9621-105",
+    "change": "APPEARED"
+  },
+  {
+    "poll": 4,
+    "source": "wl",
+    "rawId": "R9631-112",
+    "change": "APPEARED"
+  },
+  {
+    "poll": 5,
+    "source": "wl",
+    "rawId": "I20261213-1602-F01",
+    "change": "APPEARED"
+  },
+  {
+    "poll": 6,
+    "source": "wl",
+    "rawId": "I20261213-1602-F01",
+    "change": "GONE"
+  }
+]

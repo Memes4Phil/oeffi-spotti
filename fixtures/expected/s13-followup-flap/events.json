@@ -1,0 +1,173 @@
+[
+  {
+    "id": 1,
+    "at": "2026-12-13T10:00:00.000+01:00",
+    "pollId": 1,
+    "type": "BASELINE",
+    "source": "wl",
+    "incidentId": null,
+    "kind": null,
+    "category": null,
+    "severity": null,
+    "audience": "SYSTEM",
+    "catchUp": false,
+    "wouldNotify": false,
+    "notifiedAt": null,
+    "title": null,
+    "lines": [],
+    "detail": {
+      "incidents": 1,
+      "rawItems": 1
+    }
+  },
+  {
+    "id": 2,
+    "at": "2026-12-13T10:00:30.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261213-1301@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "INFO",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "67: Schadhaftes Fahrzeug",
+    "lines": [
+      "67"
+    ],
+    "detail": {
+      "lagMs": 2670000,
+      "pollGapMs": 30000
+    }
+  },
+  {
+    "id": 3,
+    "at": "2026-12-13T10:00:30.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261213-1302@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "INFO",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "68: Schadhaftes Fahrzeug",
+    "lines": [
+      "68"
+    ],
+    "detail": {
+      "lagMs": 2670000,
+      "pollGapMs": 30000
+    }
+  },
+  {
+    "id": 4,
+    "at": "2026-12-13T10:00:30.000+01:00",
+    "pollId": 2,
+    "type": "NEW",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261213-1303@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "INFO",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "69: Schadhaftes Fahrzeug",
+    "lines": [
+      "69"
+    ],
+    "detail": {
+      "lagMs": 2670000,
+      "pollGapMs": 30000
+    }
+  },
+  {
+    "id": 5,
+    "at": "2026-12-13T10:01:00.000+01:00",
+    "pollId": 3,
+    "type": "ENDED",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261213-1303@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "INFO",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "69: Schadhaftes Fahrzeug",
+    "lines": [
+      "69"
+    ],
+    "detail": {
+      "evidence": "SOURCE_STATUS",
+      "endedBetween": [
+        "2026-12-13T10:01:00.000+01:00",
+        "2026-12-13T10:01:00.000+01:00"
+      ],
+      "statedEnd": "2026-12-13T10:00:50.000+01:00"
+    }
+  },
+  {
+    "id": 6,
+    "at": "2026-12-13T10:01:30.000+01:00",
+    "pollId": 4,
+    "type": "ENDED",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261213-1302@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "INFO",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "68: Schadhaftes Fahrzeug",
+    "lines": [
+      "68"
+    ],
+    "detail": {
+      "evidence": "ABSENT_2",
+      "endedBetween": [
+        "2026-12-13T10:00:30.000+01:00",
+        "2026-12-13T10:01:00.000+01:00"
+      ],
+      "statedEnd": null
+    }
+  },
+  {
+    "id": 7,
+    "at": "2026-12-13T10:02:00.000+01:00",
+    "pollId": 5,
+    "type": "ENDED",
+    "source": "wl",
+    "incidentId": "wl:lang:I20261213-1301@20261213T090030Z",
+    "kind": "LINE",
+    "category": "DISRUPTION",
+    "severity": "INFO",
+    "audience": "MAIN",
+    "catchUp": false,
+    "wouldNotify": true,
+    "notifiedAt": null,
+    "title": "67: Schadhaftes Fahrzeug",
+    "lines": [
+      "67"
+    ],
+    "detail": {
+      "evidence": "SOURCE_STATUS",
+      "endedBetween": [
+        "2026-12-13T10:02:00.000+01:00",
+        "2026-12-13T10:02:00.000+01:00"
+      ],
+      "statedEnd": "2026-12-13T10:01:50.000+01:00"
+    }
+  }
+]

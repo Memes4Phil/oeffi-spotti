@@ -32,6 +32,21 @@ object Notifs {
     /** More new ids than this in one poll become one summary notification. */
     const val MAX_SINGLE_ALERTS = 3
 
+    private const val PREFS = "notify"
+    private const val KEY_ALERTS_ON = "alerts_on"
+
+    /**
+     * Whether the app may ring: disruption alerts and the "did not start" notice. Off unless the user
+     * turns it on. The silent status line of watch mode does not depend on it, because Android requires
+     * that one while the service runs.
+     */
+    fun alertsOn(context: Context): Boolean =
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean(KEY_ALERTS_ON, false)
+
+    fun setAlertsOn(context: Context, on: Boolean) {
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean(KEY_ALERTS_ON, on).apply()
+    }
+
     /** A source counts as "ok" only while its last healthy answer is younger than this. */
     private const val FRESH_MS = 150_000L
     private val clockTime = DateTimeFormatter.ofPattern("HH:mm").withZone(Windows.ZONE)
@@ -114,11 +129,11 @@ object Notifs {
 
     /**
      * Alerts for new items, in the source's own German text. Returns the wall time of posting,
-     * or 0 when notifications are off.
+     * or 0 when nothing was posted (alerts switched off in the app, or notifications off in Android).
      */
     fun alerts(context: Context, src: Source, fresh: List<Item>): Long {
         val manager = manager(context)
-        if (fresh.isEmpty() || !manager.areNotificationsEnabled()) return 0L
+        if (fresh.isEmpty() || !alertsOn(context) || !manager.areNotificationsEnabled()) return 0L
         val title = context.getString(if (src.name == "wl") R.string.source_wl else R.string.source_oebb)
         if (fresh.size > MAX_SINGLE_ALERTS) {
             manager.notify("${src.name}:summary", ID_ALERT, alert(context, title, context.getString(R.string.alert_summary, fresh.size)))
@@ -141,6 +156,8 @@ object Notifs {
 
     /** The system refused an automatic start: opening the app is a user action and starts the service. */
     fun tapToStart(context: Context) {
+        // With alerts off the refusal is shown on the app's screen only.
+        if (!alertsOn(context)) return
         val notification = Notification.Builder(context, CH_HEALTH)
             .setSmallIcon(R.drawable.ic_stat_watch)
             .setContentTitle(context.getString(R.string.health_refused_title))

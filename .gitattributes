@@ -1,0 +1,9 @@
+# Text files are stored and checked out with LF on every machine; the golden files are compared byte for byte.
+* text=auto eol=lf
+# cmd needs CRLF in batch files (labels)
+*.bat text eol=crlf
+*.cmd text eol=crlf
+# recorded answers and expected files stay exactly as written
+fixtures/** -text
+*.png binary
+*.jar binary

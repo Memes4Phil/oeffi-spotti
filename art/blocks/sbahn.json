@@ -1,0 +1,48 @@
+{
+  "background": "#0b0f14",
+  "slot": { "row": 4, "col": 40, "width": 4, "drawn": "S7", "textKey": "u", "blank": "█", "blankKey": "w" },
+  "keys": {
+    "g": {
+      "name": "wire, pantograph, roof and rail",
+      "from": "#8494a6",
+      "to": "#d4dce6",
+      "dir": "h"
+    },
+    "w": {
+      "name": "white body",
+      "from": "#e9edf1",
+      "to": "#ffffff",
+      "dir": "h"
+    },
+    "b": {
+      "name": "OeBB red",
+      "from": "#e2002a",
+      "to": "#ff5a4a",
+      "dir": "h"
+    },
+    "i": {
+      "name": "window band",
+      "from": "#9fb2c6",
+      "to": "#cfe0ef",
+      "dir": "h"
+    },
+    "f": {
+      "name": "windscreen",
+      "from": "#7fd0ff",
+      "to": "#3d8fd1",
+      "dir": "d"
+    },
+    "u": {
+      "name": "S sign and line label",
+      "from": "#0089c4",
+      "to": "#2fb4f0",
+      "dir": "h"
+    },
+    "k": {
+      "name": "skirt and wheels",
+      "from": "#5b6b7e",
+      "to": "#8796a8",
+      "dir": "h"
+    }
+  }
+}

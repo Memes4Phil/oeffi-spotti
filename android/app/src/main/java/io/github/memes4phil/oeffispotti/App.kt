@@ -13,6 +13,7 @@ import io.github.memes4phil.oeffispotti.poll.AndroidClock
 import io.github.memes4phil.oeffispotti.poll.Clock
 import io.github.memes4phil.oeffispotti.poll.Graph
 import io.github.memes4phil.oeffispotti.poll.Ticker
+import io.github.memes4phil.oeffispotti.ui.UiPrefs
 import io.github.memes4phil.oeffispotti.watch.Notifs
 import io.github.memes4phil.oeffispotti.watch.Watch
 import io.github.memes4phil.oeffispotti.watch.WatchPrefs
@@ -50,6 +51,10 @@ class App : Application() {
                 Ticker.drop("ui")
             }
         })
+        // Phase 1 shows no time windows: a window or manual session stored by phase 0 is removed once, before
+        // anything is reconciled, also when the process was started by an update, a boot or the worker.
+        UiPrefs.init(this)
+        UiPrefs.clearWatchWindowOnce(this)
         Watch.reconcile(this, "proc_start")
     }
 

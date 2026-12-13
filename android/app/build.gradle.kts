@@ -2,6 +2,8 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.kotlin.serialization)
+    alias(libs.plugins.ksp)
+    alias(libs.plugins.androidx.room)
 }
 
 android {
@@ -39,6 +41,13 @@ val fixturesDir: String = rootProject.layout.projectDirectory.dir("../fixtures")
 
 tasks.withType<Test>().configureEach {
     systemProperty("fixtures.dir", fixturesDir)
+    // A change in fixtures must run the tests again, not come from the build cache.
+    inputs.dir(fixturesDir).withPathSensitivity(PathSensitivity.RELATIVE).withPropertyName("fixtures")
+}
+
+// Room writes the schema of every database version here; the files are tracked.
+room {
+    schemaDirectory("$projectDir/schemas")
 }
 
 dependencies {
@@ -51,8 +60,12 @@ dependencies {
     implementation(libs.okhttp)
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.kotlinx.coroutines.android)
+    implementation(libs.androidx.room.runtime)
+    implementation(libs.androidx.room.ktx)
+    ksp(libs.androidx.room.compiler)
 
     testImplementation(libs.junit)
     testImplementation(libs.kotlinx.coroutines.test)
     testImplementation(libs.okhttp.mockwebserver)
+    testImplementation(libs.androidx.sqlite.bundled.jvm)
 }

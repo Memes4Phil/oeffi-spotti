@@ -1,0 +1,18 @@
+{
+  "name": "him-adhoc-comp",
+  "rulesVersion": 1,
+  "zone": "Europe/Vienna",
+  "sources": {
+    "oebb": {
+      "maxNum": 100
+    }
+  },
+  "polls": [
+    {"at":"2026-12-12T22:00:00.000+01:00","source":"oebb","status":200,"body":"../../synthetic/him/base.json"},
+    {"at":"2026-12-12T22:01:00.000+01:00","source":"oebb","status":200,"body":"../../synthetic/him/adhoc.json"},
+    {"at":"2026-12-12T22:02:00.000+01:00","source":"oebb","status":200,"body":"../../synthetic/him/adhoc.json","patch":[{"op":"setField","name":"HIM_FREETEXT_9000007","path":"comp","value":"XYZ"}],"synthetic":"unknown comp value"},
+    {"at":"2026-12-12T22:03:00.000+01:00","source":"oebb","status":200,"body":"../../synthetic/him/adhoc.json","patch":[{"op":"setField","name":"HIM_FREETEXT_9000007","path":"comp","value":"KI HIM BAU"}],"synthetic":"comp changed to construction"},
+    {"at":"2026-12-12T22:04:00.000+01:00","source":"oebb","status":200,"body":"../../synthetic/him/base.json"},
+    {"at":"2026-12-12T22:05:00.000+01:00","source":"oebb","status":200,"body":"../../synthetic/him/base.json"}
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "background": "#0b0f14",
+  "slot": { "row": 1, "col": 41, "width": 4, "drawn": "U1", "textKey": "t", "blank": "█", "blankKey": "s" },
+  "keys": {
+    "s": {
+      "name": "silver body",
+      "from": "#b9c4cf",
+      "to": "#f4f7fa",
+      "dir": "h"
+    },
+    "t": {
+      "name": "red stripe and line label",
+      "from": "#e3000f",
+      "to": "#ff6a3d",
+      "dir": "h"
+    },
+    "i": {
+      "name": "side windows",
+      "from": "#fff1c4",
+      "to": "#ffc76b",
+      "dir": "v"
+    },
+    "f": {
+      "name": "windscreen",
+      "from": "#9fe3ff",
+      "to": "#4fa3d9",
+      "dir": "d"
+    },
+    "r": {
+      "name": "rail",
+      "from": "#8a9bb0",
+      "to": "#d0dae6",
+      "dir": "h"
+    },
+    "l": {
+      "name": "headlight",
+      "from": "#fff3b0",
+      "to": "#ffffff",
+      "dir": "h"
+    },
+    "k": {
+      "name": "undercarriage and wheels",
+      "from": "#56667a",
+      "to": "#7f8ea2",
+      "dir": "h"
+    }
+  }
+}

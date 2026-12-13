@@ -1,0 +1,161 @@
+{
+  "data": {
+    "trafficInfoCategories": [
+      {
+        "id": 1,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "aufzugsinfo",
+        "title": "Aufzugsstörungen"
+      },
+      {
+        "id": 2,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "stoerunglang",
+        "title": "Störung Lang"
+      },
+      {
+        "id": 3,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "stoerungkurz",
+        "title": "Störung Kurz"
+      },
+      {
+        "id": 4,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "fahrtreppeninfo",
+        "title": "Fahrtreppenstörungen"
+      }
+    ],
+    "trafficInfos": [
+      {
+        "refTrafficInfoCategoryId": 2,
+        "alertCauseId": 53,
+        "alertCause": "defective vehicle",
+        "reasonId": 20,
+        "reasonName": "Schadhaftes Fahrzeug",
+        "name": "I20261212-0099",
+        "parentName": "I20261212-0099",
+        "priority": "1",
+        "owner": "WL",
+        "title": "U2: Schadhaftes Fahrzeug",
+        "description": "Die Linie U2 fährt derzeit zwischen den Stationen Schottenring und Taborstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 21:40 Uhr. Grund: Schadhaftes Fahrzeug.",
+        "descriptionHTML": "<p>Die Linie U2 fährt derzeit zwischen den Stationen Schottenring und Taborstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 21:40 Uhr.</p><p>Grund: Schadhaftes Fahrzeug.</p>",
+        "languages": [
+          {
+            "de": {
+              "title": "U2: Schadhaftes Fahrzeug",
+              "descriptionPlain": "Die Linie U2 fährt derzeit zwischen den Stationen Schottenring und Taborstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Voraussichtliche Dauer: 21:40 Uhr. Grund: Schadhaftes Fahrzeug.",
+              "descriptionHtml": "<p>Die Linie U2 fährt derzeit zwischen den Stationen Schottenring und Taborstraße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 21:40 Uhr.</p><p>Grund: Schadhaftes Fahrzeug.</p>"
+            }
+          }
+        ],
+        "time": {
+          "start": "2026-12-12T22:19:00.000+0100",
+          "created": "2026-12-12T22:20:00.000+0100",
+          "lastUpdate": "2026-12-12T22:20:00.000+0100"
+        },
+        "status": "active",
+        "attributes": {
+          "relatedLineTypes": {
+            "U2": "ptMetro"
+          }
+        },
+        "relatedLines": [
+          "U2"
+        ],
+        "relatedLinesDetails": [
+          {
+            "lineId": 302,
+            "lineName": "U2",
+            "vehicleType": "ptMetro"
+          }
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "alertCauseId": 255,
+        "alertCause": "undefined alert cause",
+        "reasonId": 0,
+        "reasonName": "undefined",
+        "name": "R8647-0",
+        "parentName": "R8647-0",
+        "priority": "1",
+        "owner": "WL",
+        "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring",
+        "description": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring",
+        "time": {
+          "start": "2026-12-12T22:20:41.000+0100",
+          "end": "2026-12-12T23:19:00.000+0100"
+        },
+        "relatedStops": [
+          8647
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "alertCauseId": 255,
+        "alertCause": "undefined alert cause",
+        "reasonId": 0,
+        "reasonName": "undefined",
+        "name": "R8648-0",
+        "parentName": "R8648-0",
+        "priority": "1",
+        "owner": "WL",
+        "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring",
+        "description": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring",
+        "time": {
+          "start": "2026-12-12T22:20:41.000+0100",
+          "end": "2026-12-12T23:19:00.000+0100"
+        },
+        "relatedStops": [
+          8648
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "alertCauseId": 255,
+        "alertCause": "undefined alert cause",
+        "reasonId": 0,
+        "reasonName": "undefined",
+        "name": "R8649-0",
+        "parentName": "R8649-0",
+        "priority": "1",
+        "owner": "WL",
+        "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring",
+        "description": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring",
+        "time": {
+          "start": "2026-12-12T22:20:41.000+0100",
+          "end": "2026-12-12T23:19:00.000+0100"
+        },
+        "relatedStops": [
+          8649
+        ]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "alertCauseId": 255,
+        "alertCause": "undefined alert cause",
+        "reasonId": 0,
+        "reasonName": "undefined",
+        "name": "R8650-0",
+        "parentName": "R8650-0",
+        "priority": "1",
+        "owner": "WL",
+        "title": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring",
+        "description": "U2 Störung\nKein Betrieb zwischen Rathaus und Schottenring",
+        "time": {
+          "start": "2026-12-12T22:20:41.000+0100",
+          "end": "2026-12-12T23:19:00.000+0100"
+        },
+        "relatedStops": [
+          8650
+        ]
+      }
+    ]
+  },
+  "message": {
+    "value": "OK",
+    "messageCode": 1,
+    "serverTime": "2026-12-12T22:20:00.000+0100"
+  }
+}

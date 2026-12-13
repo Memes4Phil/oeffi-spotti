@@ -1,0 +1,20 @@
+{
+  "name": "s8-line31-order",
+  "rulesVersion": 1,
+  "zone": "Europe/Vienna",
+  "sources": {
+    "wl": {}
+  },
+  "polls": [
+    {"at":"2026-12-12T22:20:30.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json"},
+    {"at":"2026-12-12T22:21:00.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"addItemsFrom","body":"../../raw/20261212T1657/wl/03-trafficInfoList-all4.json","names":["R2198-131","R2160-131","R2161-131","R2162-131"]}],"synthetic":"recorded line-31 items of 16:57 added to the last recorded answer; invented order"},
+    {"at":"2026-12-12T22:21:30.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"addItemsFrom","body":"../../raw/20261212T1657/wl/03-trafficInfoList-all4.json","names":["R2198-131","R2160-131","R2161-131","R2162-131","R2193-131","R2195-131","R2196-131"]}],"synthetic":"recorded line-31 items of 16:57 added to the last recorded answer; invented order"},
+    {"at":"2026-12-12T22:22:00.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"addItemsFrom","body":"../../raw/20261212T1657/wl/03-trafficInfoList-all4.json","names":["R2198-131","R2160-131","R2161-131","R2162-131","R2193-131","R2195-131","R2196-131","I20261212-0029-F01"]}],"synthetic":"recorded line-31 items of 16:57 added to the last recorded answer; invented order"},
+    {"at":"2026-12-12T22:22:30.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"addItemsFrom","body":"../../raw/20261212T1657/wl/03-trafficInfoList-all4.json","names":["R2198-131","R2160-131","R2161-131","R2162-131","R2193-131","R2195-131","R2196-131","I20261212-0029-F01"]}],"synthetic":"recorded line-31 items of 16:57 added to the last recorded answer; invented order"},
+    {"at":"2026-12-12T22:23:00.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"addItemsFrom","body":"../../raw/20261212T1657/wl/03-trafficInfoList-all4.json","names":["R2198-131","R2160-131","R2161-131","R2162-131","R2193-131","R2195-131","R2196-131"]}],"synthetic":"recorded line-31 items of 16:57 added to the last recorded answer; invented order"},
+    {"at":"2026-12-12T22:23:30.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"addItemsFrom","body":"../../raw/20261212T1657/wl/03-trafficInfoList-all4.json","names":["R2198-131","R2160-131","R2161-131","R2162-131","R2193-131","R2195-131","R2196-131"]}],"synthetic":"recorded line-31 items of 16:57 added to the last recorded answer; invented order"},
+    {"at":"2026-12-12T22:24:00.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json"},
+    {"at":"2026-12-12T22:24:30.000+01:00","source":"wl","status":200,"body":"input/answer-mc316.json","synthetic":"invented refusal"},
+    {"at":"2026-12-12T22:25:00.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json"}
+  ]
+}

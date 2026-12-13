@@ -1,0 +1,813 @@
+[
+  {
+    "id": "oebb:him:9000001@20261212T210100Z",
+    "key": "oebb:him:9000001",
+    "rulesVersion": 1,
+    "operator": "OEBB",
+    "kind": "RAIL",
+    "category": "WORKS",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "CONSTRUCTION",
+    "causeRaw": {
+      "comp": "KI HIM BAU",
+      "cat": [
+        1
+      ],
+      "prio": 100
+    },
+    "effect": "REDUCED_SERVICE",
+    "effectRule": "kurzfuehrung",
+    "severity": "WARNING",
+    "title": "Bauarbeiten zwischen Wien Beispielbahnhof und Wien Musterstraße",
+    "lines": [],
+    "stops": [],
+    "stations": [
+      {
+        "extId": "9900001",
+        "inVienna": true
+      },
+      {
+        "extId": "9900002",
+        "inVienna": true
+      }
+    ],
+    "activePeriod": {
+      "start": "2026-12-12T21:00:00.000+01:00",
+      "end": "2026-12-14T05:00:00.000+01:00"
+    },
+    "expectedEnd": {
+      "kind": "AT",
+      "at": "2026-12-14T05:00:00.000+01:00",
+      "precision": "MINUTE",
+      "from": "field:eDate+eTime",
+      "raw": "20261214 050000"
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": "Bauarbeiten zwischen Wien Beispielbahnhof und Wien Musterstraße",
+      "body": "Wegen Bauarbeiten verkehrt zwischen Wien Beispielbahnhof und Wien Musterstraße ein Schienenersatzverkehr mit Bussen.",
+      "headRawId": "HIM_FREETEXT_9000001"
+    },
+    "parts": [
+      {
+        "id": "oebb:him:9000001@20261212T210100Z",
+        "key": "oebb:him:9000001",
+        "type": "HIM",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-12T22:01:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "Bauarbeiten zwischen Wien Beispielbahnhof und Wien Musterstraße",
+          "body": "Wegen Bauarbeiten verkehrt zwischen Wien Beispielbahnhof und Wien Musterstraße ein Schienenersatzverkehr mit Bussen.",
+          "headRawId": "HIM_FREETEXT_9000001"
+        },
+        "category": "WORKS",
+        "effect": "REDUCED_SERVICE",
+        "effectRule": "kurzfuehrung",
+        "severity": "WARNING",
+        "stops": [],
+        "copies": 1,
+        "statedStart": "2026-12-12T21:00:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-12T22:01:00.000+01:00",
+        "lastSeen": "2026-12-12T22:02:00.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "oebb.HimSearch",
+        "category": "him",
+        "rawId": "HIM_FREETEXT_9000001",
+        "part": "oebb:him:9000001",
+        "role": "MESSAGE",
+        "n": 0,
+        "firstSeen": "2026-12-12T22:01:00.000+01:00",
+        "lastSeen": "2026-12-12T22:02:00.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-12T21:00:00.000+01:00",
+      "sourceCreated": "2026-12-05T08:00:00.000+01:00",
+      "firstSeen": "2026-12-12T22:01:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-12T22:00:00.000+01:00",
+      "pollGapMs": 60000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-12T22:01:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-12T22:01:00.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "oebb:him:9000002@20261212T210100Z",
+    "key": "oebb:him:9000002",
+    "rulesVersion": 1,
+    "operator": "OEBB",
+    "kind": "RAIL",
+    "category": "WORKS",
+    "status": "ACTIVE",
+    "longRunning": true,
+    "scope": "TOUCHES",
+    "cause": "CONSTRUCTION",
+    "causeRaw": {
+      "comp": "KI HIM BAU",
+      "cat": [
+        1
+      ],
+      "prio": 100
+    },
+    "effect": "DETOUR",
+    "effectRule": "umleitung",
+    "severity": "WARNING",
+    "title": "Gleiserneuerung zwischen Wien Erfundenplatz und Obersdorf Test",
+    "lines": [],
+    "stops": [],
+    "stations": [
+      {
+        "extId": "9900004",
+        "inVienna": false
+      },
+      {
+        "extId": "9900005",
+        "inVienna": true
+      }
+    ],
+    "activePeriod": {
+      "start": "2026-12-01T00:00:00.000+01:00",
+      "end": "2027-06-30T23:59:00.000+02:00"
+    },
+    "expectedEnd": {
+      "kind": "AT",
+      "at": "2027-06-30T23:59:00.000+02:00",
+      "precision": "MINUTE",
+      "from": "field:eDate+eTime",
+      "raw": "20270630 235900"
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": "Gleiserneuerung zwischen Wien Erfundenplatz und Obersdorf Test",
+      "body": "<p>Die Züge werden über die Ausweichstrecke <b>umgeleitet</b>.<br>Bitte rechnen Sie mit längeren Fahrzeiten.</p>",
+      "headRawId": "HIM_FREETEXT_9000002"
+    },
+    "parts": [
+      {
+        "id": "oebb:him:9000002@20261212T210100Z",
+        "key": "oebb:him:9000002",
+        "type": "HIM",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-12T22:01:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "Gleiserneuerung zwischen Wien Erfundenplatz und Obersdorf Test",
+          "body": "<p>Die Züge werden über die Ausweichstrecke <b>umgeleitet</b>.<br>Bitte rechnen Sie mit längeren Fahrzeiten.</p>",
+          "headRawId": "HIM_FREETEXT_9000002"
+        },
+        "category": "WORKS",
+        "effect": "DETOUR",
+        "effectRule": "umleitung",
+        "severity": "WARNING",
+        "stops": [],
+        "copies": 1,
+        "statedStart": "2026-12-01T00:00:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-12T22:01:00.000+01:00",
+        "lastSeen": "2026-12-12T22:02:00.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "oebb.HimSearch",
+        "category": "him",
+        "rawId": "HIM_FREETEXT_9000002",
+        "part": "oebb:him:9000002",
+        "role": "MESSAGE",
+        "n": 0,
+        "firstSeen": "2026-12-12T22:01:00.000+01:00",
+        "lastSeen": "2026-12-12T22:02:00.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-01T00:00:00.000+01:00",
+      "sourceCreated": "2026-11-20T08:00:00.000+01:00",
+      "firstSeen": "2026-12-12T22:01:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-12T22:00:00.000+01:00",
+      "pollGapMs": 60000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-12T22:01:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-12T22:01:00.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "oebb:him:9000003@20261212T210100Z",
+    "key": "oebb:him:9000003",
+    "rulesVersion": 1,
+    "operator": "OEBB",
+    "kind": "RAIL",
+    "category": "WORKS",
+    "status": "ACTIVE",
+    "longRunning": true,
+    "scope": "ELSEWHERE",
+    "cause": "CONSTRUCTION",
+    "causeRaw": {
+      "comp": "KI HIM BAU",
+      "cat": [
+        1
+      ],
+      "prio": 100
+    },
+    "effect": "NO_SERVICE",
+    "effectRule": "kein_betrieb",
+    "severity": "SEVERE",
+    "title": "Bauarbeiten zwischen Neustadt Probe und Obersdorf Test",
+    "lines": [],
+    "stops": [],
+    "stations": [
+      {
+        "extId": "9900003",
+        "inVienna": false
+      },
+      {
+        "extId": "9900004",
+        "inVienna": false
+      }
+    ],
+    "activePeriod": {
+      "start": "2026-11-15T00:00:00.000+01:00",
+      "end": "2027-01-15T23:59:00.000+01:00"
+    },
+    "expectedEnd": {
+      "kind": "AT",
+      "at": "2027-01-15T23:59:00.000+01:00",
+      "precision": "MINUTE",
+      "from": "field:eDate+eTime",
+      "raw": "20270115 235900"
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": "Bauarbeiten zwischen Neustadt Probe und Obersdorf Test",
+      "body": "Zwischen Neustadt Probe und Obersdorf Test fahren keine Züge. Ersatzbusse sind eingerichtet.",
+      "headRawId": "HIM_FREETEXT_9000003"
+    },
+    "parts": [
+      {
+        "id": "oebb:him:9000003@20261212T210100Z",
+        "key": "oebb:him:9000003",
+        "type": "HIM",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-12T22:01:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "Bauarbeiten zwischen Neustadt Probe und Obersdorf Test",
+          "body": "Zwischen Neustadt Probe und Obersdorf Test fahren keine Züge. Ersatzbusse sind eingerichtet.",
+          "headRawId": "HIM_FREETEXT_9000003"
+        },
+        "category": "WORKS",
+        "effect": "NO_SERVICE",
+        "effectRule": "kein_betrieb",
+        "severity": "SEVERE",
+        "stops": [],
+        "copies": 1,
+        "statedStart": "2026-11-15T00:00:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-12T22:01:00.000+01:00",
+        "lastSeen": "2026-12-12T22:02:00.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "oebb.HimSearch",
+        "category": "him",
+        "rawId": "HIM_FREETEXT_9000003",
+        "part": "oebb:him:9000003",
+        "role": "MESSAGE",
+        "n": 0,
+        "firstSeen": "2026-12-12T22:01:00.000+01:00",
+        "lastSeen": "2026-12-12T22:02:00.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-11-15T00:00:00.000+01:00",
+      "sourceCreated": "2026-11-01T08:00:00.000+01:00",
+      "firstSeen": "2026-12-12T22:01:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-12T22:00:00.000+01:00",
+      "pollGapMs": 60000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-12T22:01:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-12T22:01:00.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "oebb:him:9000004@20261212T210100Z",
+    "key": "oebb:him:9000004",
+    "rulesVersion": 1,
+    "operator": "OEBB",
+    "kind": "LIFT",
+    "category": "FACILITY",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "TECHNICAL_PROBLEM",
+    "causeRaw": {
+      "comp": "VL KI HIM ADHOC",
+      "cat": [
+        4
+      ],
+      "prio": 50
+    },
+    "effect": "ACCESSIBILITY_ISSUE",
+    "effectRule": "facility",
+    "severity": "INFO",
+    "title": "Aufzug außer Betrieb",
+    "lines": [],
+    "stops": [],
+    "stations": [
+      {
+        "extId": "9900001",
+        "inVienna": true
+      }
+    ],
+    "activePeriod": {
+      "start": "2026-12-12T06:00:00.000+01:00",
+      "end": "2026-12-19T23:59:00.000+01:00"
+    },
+    "expectedEnd": {
+      "kind": "AT",
+      "at": "2026-12-19T23:59:00.000+01:00",
+      "precision": "MINUTE",
+      "from": "field:eDate+eTime",
+      "raw": "20261219 235900"
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": "Aufzug außer Betrieb",
+      "body": "In Wien Beispielbahnhof ist der Aufzug zu Bahnsteig 2 außer Betrieb.",
+      "headRawId": "HIM_FREETEXT_9000004"
+    },
+    "parts": [
+      {
+        "id": "oebb:him:9000004@20261212T210100Z",
+        "key": "oebb:him:9000004",
+        "type": "HIM",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-12T22:01:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "Aufzug außer Betrieb",
+          "body": "In Wien Beispielbahnhof ist der Aufzug zu Bahnsteig 2 außer Betrieb.",
+          "headRawId": "HIM_FREETEXT_9000004"
+        },
+        "category": "FACILITY",
+        "effect": "ACCESSIBILITY_ISSUE",
+        "effectRule": "facility",
+        "severity": "INFO",
+        "stops": [],
+        "copies": 1,
+        "statedStart": "2026-12-12T06:00:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-12T22:01:00.000+01:00",
+        "lastSeen": "2026-12-12T22:02:00.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "oebb.HimSearch",
+        "category": "him",
+        "rawId": "HIM_FREETEXT_9000004",
+        "part": "oebb:him:9000004",
+        "role": "MESSAGE",
+        "n": 0,
+        "firstSeen": "2026-12-12T22:01:00.000+01:00",
+        "lastSeen": "2026-12-12T22:02:00.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-12T06:00:00.000+01:00",
+      "sourceCreated": "2026-12-12T08:00:00.000+01:00",
+      "firstSeen": "2026-12-12T22:01:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-12T22:00:00.000+01:00",
+      "pollGapMs": 60000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-12T22:01:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-12T22:01:00.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "oebb:him:9000005@20261212T210100Z",
+    "key": "oebb:him:9000005",
+    "rulesVersion": 1,
+    "operator": "OEBB",
+    "kind": "ESCALATOR",
+    "category": "FACILITY",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "LOCAL",
+    "cause": "TECHNICAL_PROBLEM",
+    "causeRaw": {
+      "comp": "VL KI HIM ADHOC",
+      "cat": [
+        4
+      ],
+      "prio": 50
+    },
+    "effect": "ACCESSIBILITY_ISSUE",
+    "effectRule": "facility",
+    "severity": "INFO",
+    "title": "Rolltreppe außer Betrieb",
+    "lines": [],
+    "stops": [],
+    "stations": [
+      {
+        "extId": "9900005",
+        "inVienna": true
+      }
+    ],
+    "activePeriod": {
+      "start": "2026-12-11T12:00:00.000+01:00",
+      "end": "2026-12-22T23:59:00.000+01:00"
+    },
+    "expectedEnd": {
+      "kind": "AT",
+      "at": "2026-12-22T23:59:00.000+01:00",
+      "precision": "MINUTE",
+      "from": "field:eDate+eTime",
+      "raw": "20261222 235900"
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": "Rolltreppe außer Betrieb",
+      "body": "In Wien Erfundenplatz ist die Rolltreppe zum Ausgang Nord außer Betrieb.",
+      "headRawId": "HIM_FREETEXT_9000005"
+    },
+    "parts": [
+      {
+        "id": "oebb:him:9000005@20261212T210100Z",
+        "key": "oebb:him:9000005",
+        "type": "HIM",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-12T22:01:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "Rolltreppe außer Betrieb",
+          "body": "In Wien Erfundenplatz ist die Rolltreppe zum Ausgang Nord außer Betrieb.",
+          "headRawId": "HIM_FREETEXT_9000005"
+        },
+        "category": "FACILITY",
+        "effect": "ACCESSIBILITY_ISSUE",
+        "effectRule": "facility",
+        "severity": "INFO",
+        "stops": [],
+        "copies": 1,
+        "statedStart": "2026-12-11T12:00:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-12T22:01:00.000+01:00",
+        "lastSeen": "2026-12-12T22:02:00.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "oebb.HimSearch",
+        "category": "him",
+        "rawId": "HIM_FREETEXT_9000005",
+        "part": "oebb:him:9000005",
+        "role": "MESSAGE",
+        "n": 0,
+        "firstSeen": "2026-12-12T22:01:00.000+01:00",
+        "lastSeen": "2026-12-12T22:02:00.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-11T12:00:00.000+01:00",
+      "sourceCreated": "2026-12-11T08:00:00.000+01:00",
+      "firstSeen": "2026-12-12T22:01:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-12T22:00:00.000+01:00",
+      "pollGapMs": 60000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-12T22:01:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-12T22:01:00.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  },
+  {
+    "id": "oebb:him:9000006@20261212T210100Z",
+    "key": "oebb:him:9000006",
+    "rulesVersion": 1,
+    "operator": "OEBB",
+    "kind": "RAIL",
+    "category": "WORKS",
+    "status": "ACTIVE",
+    "longRunning": false,
+    "scope": "UNKNOWN",
+    "cause": "CONSTRUCTION",
+    "causeRaw": {
+      "comp": "KI HIM BAU",
+      "cat": [
+        1
+      ],
+      "prio": 100
+    },
+    "effect": "MODIFIED_SERVICE",
+    "effectRule": "fahrplan",
+    "severity": "INFO",
+    "title": "Geänderte Fahrzeiten im Nachtverkehr",
+    "lines": [],
+    "stops": [],
+    "stations": [],
+    "activePeriod": {
+      "start": "2026-12-12T00:00:00.000+01:00",
+      "end": "2026-12-13T23:59:00.000+01:00"
+    },
+    "expectedEnd": {
+      "kind": "AT",
+      "at": "2026-12-13T23:59:00.000+01:00",
+      "precision": "MINUTE",
+      "from": "field:eDate+eTime",
+      "raw": "20261213 235900"
+    },
+    "displayUntil": null,
+    "followUp": 0,
+    "text": {
+      "lang": "de",
+      "title": "Geänderte Fahrzeiten im Nachtverkehr",
+      "body": "Einzelne Nachtzüge fahren mit geänderten Fahrzeiten.",
+      "headRawId": "HIM_FREETEXT_9000006"
+    },
+    "parts": [
+      {
+        "id": "oebb:him:9000006@20261212T210100Z",
+        "key": "oebb:him:9000006",
+        "type": "HIM",
+        "link": {
+          "rule": "FOUNDER",
+          "pollAt": "2026-12-12T22:01:00.000+01:00",
+          "evidence": null
+        },
+        "open": true,
+        "line": null,
+        "text": {
+          "lang": "de",
+          "title": "Geänderte Fahrzeiten im Nachtverkehr",
+          "body": "Einzelne Nachtzüge fahren mit geänderten Fahrzeiten.",
+          "headRawId": "HIM_FREETEXT_9000006"
+        },
+        "category": "WORKS",
+        "effect": "MODIFIED_SERVICE",
+        "effectRule": "fahrplan",
+        "severity": "INFO",
+        "stops": [],
+        "copies": 1,
+        "statedStart": "2026-12-12T00:00:00.000+01:00",
+        "displayUntil": null,
+        "firstSeen": "2026-12-12T22:01:00.000+01:00",
+        "lastSeen": "2026-12-12T22:02:00.000+01:00",
+        "firstAbsent": null,
+        "end": null
+      }
+    ],
+    "sources": [
+      {
+        "feed": "oebb.HimSearch",
+        "category": "him",
+        "rawId": "HIM_FREETEXT_9000006",
+        "part": "oebb:him:9000006",
+        "role": "MESSAGE",
+        "n": 0,
+        "firstSeen": "2026-12-12T22:01:00.000+01:00",
+        "lastSeen": "2026-12-12T22:02:00.000+01:00",
+        "present": true
+      }
+    ],
+    "times": {
+      "statedStart": "2026-12-12T00:00:00.000+01:00",
+      "sourceCreated": "2026-12-08T08:00:00.000+01:00",
+      "firstSeen": "2026-12-12T22:01:00.000+01:00",
+      "notified": null
+    },
+    "firstSeenDetail": {
+      "kind": "LIVE",
+      "previousOkPoll": "2026-12-12T22:00:00.000+01:00",
+      "pollGapMs": 60000
+    },
+    "end": null,
+    "extra": {},
+    "timeline": [
+      {
+        "at": "2026-12-12T22:01:00.000+01:00",
+        "type": "FIRST_SEEN",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      },
+      {
+        "at": "2026-12-12T22:01:00.000+01:00",
+        "type": "EVENT:NEW",
+        "rawId": null,
+        "part": null,
+        "n": null,
+        "sourceAt": null,
+        "rule": null,
+        "evidence": null,
+        "facets": null,
+        "text": null
+      }
+    ]
+  }
+]

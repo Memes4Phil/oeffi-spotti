@@ -1,0 +1,19 @@
+{
+  "name": "s3-follow-up",
+  "rulesVersion": 1,
+  "zone": "Europe/Vienna",
+  "sources": {
+    "wl": {}
+  },
+  "polls": [
+    {"at":"2026-12-12T22:20:30.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"removeItems","names":["I20261212-0041-F01"]}],"synthetic":"last recorded answer without I20261212-0041-F01"},
+    {"at":"2026-12-12T22:21:00.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"removeItems","names":["I20261212-0041-F01"]},{"op":"addItemsFrom","body":"../../raw/20261212T2123-phone/wl/20261212T212318-484-seed.json","names":["I20261212-0041"]},{"op":"setField","name":"I20261212-0041","path":"status","value":"active"},{"op":"setField","name":"I20261212-0041","path":"time","value":{"start":"2026-12-12T21:15:00.000+0100","created":"2026-12-12T21:16:00.000+0100","lastUpdate":"2026-12-12T21:16:00.000+0100"}}],"synthetic":"root I20261212-0041 of file 1 set back to active, without its end time; invented order"},
+    {"at":"2026-12-12T22:21:30.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"removeItems","names":["I20261212-0041-F01"]},{"op":"addItemsFrom","body":"../../raw/20261212T2123-phone/wl/20261212T212318-484-seed.json","names":["I20261212-0041"]},{"op":"setField","name":"I20261212-0041","path":"status","value":"active"},{"op":"setField","name":"I20261212-0041","path":"time","value":{"start":"2026-12-12T21:15:00.000+0100","created":"2026-12-12T21:16:00.000+0100","lastUpdate":"2026-12-12T21:16:00.000+0100"}}],"synthetic":"root I20261212-0041 of file 1 set back to active, without its end time; invented order"},
+    {"at":"2026-12-12T22:22:00.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"removeItems","names":["I20261212-0041-F01"]},{"op":"addItemsFrom","body":"../../raw/20261212T2123-phone/wl/20261212T212318-484-seed.json","names":["I20261212-0041","I20261212-0041-F01"]}],"synthetic":"root and follow-up as recorded in file 1"},
+    {"at":"2026-12-12T22:22:30.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"removeItems","names":["I20261212-0041-F01"]},{"op":"addItemsFrom","body":"../../raw/20261212T2123-phone/wl/20261212T212318-484-seed.json","names":["I20261212-0041-F01"]}],"synthetic":"only the follow-up of file 1"},
+    {"at":"2026-12-12T22:23:00.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"removeItems","names":["I20261212-0041-F01"]},{"op":"addItemsFrom","body":"../../raw/20261212T2123-phone/wl/20261212T212318-484-seed.json","names":["I20261212-0041-F01"]}],"synthetic":"only the follow-up of file 1"},
+    {"at":"2026-12-12T22:23:30.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"removeItems","names":["I20261212-0041-F01"]}],"synthetic":"last recorded answer without I20261212-0041-F01"},
+    {"at":"2026-12-12T22:24:00.000+01:00","source":"wl","error":"SocketTimeoutException"},
+    {"at":"2026-12-12T22:24:30.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"removeItems","names":["I20261212-0041-F01"]}],"synthetic":"last recorded answer without I20261212-0041-F01"}
+  ]
+}

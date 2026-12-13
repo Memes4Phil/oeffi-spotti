@@ -1,0 +1,16 @@
+{
+  "name": "s1-reopen-message",
+  "rulesVersion": 1,
+  "zone": "Europe/Vienna",
+  "sources": {
+    "wl": {}
+  },
+  "polls": [
+    {"at":"2026-12-12T22:20:30.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"addItemsFrom","body":"../../raw/20261212T2123-phone/wl/20261212T220950-012-change.json","names":["I20261212-0042"]}],"synthetic":"recorded item I20261212-0042 (file 8) added to the last recorded answer; invented order"},
+    {"at":"2026-12-12T22:21:00.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json"},
+    {"at":"2026-12-12T22:21:30.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json"},
+    {"at":"2026-12-12T22:22:00.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json"},
+    {"at":"2026-12-12T22:22:30.000+01:00","source":"wl","status":200,"body":"../../raw/20261212T2123-phone/wl/20261212T221449-638-gone.json","patch":[{"op":"addItemsFrom","body":"../../raw/20261212T2123-phone/wl/20261212T220950-012-change.json","names":["I20261212-0042"]}],"synthetic":"recorded item I20261212-0042 (file 8) added to the last recorded answer; invented order"},
+    {"at":"2026-12-12T22:23:00.000+01:00","source":"wl","status":200,"body":"@same","synthetic":"recorded item I20261212-0042 (file 8) added to the last recorded answer; invented order"}
+  ]
+}

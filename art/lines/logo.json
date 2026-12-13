@@ -1,0 +1,41 @@
+{
+  "background": "#0b0f14",
+  "keys": {
+    "a": {
+      "name": "OEFFI",
+      "from": "#e3000f",
+      "to": "#ff8a3d",
+      "dir": "h"
+    },
+    "h": {
+      "name": "hyphen",
+      "from": "#a9bccf",
+      "to": "#dfe7ef",
+      "dir": "h"
+    },
+    "b": {
+      "name": "SPOTTI",
+      "from": "#38c6ff",
+      "to": "#8f7cff",
+      "dir": "h"
+    },
+    "o": {
+      "name": "radar scope",
+      "from": "#3dff9a",
+      "to": "#b6ffd9",
+      "dir": "d"
+    },
+    "r": {
+      "name": "rails",
+      "from": "#6f8296",
+      "to": "#b8c7d6",
+      "dir": "h"
+    },
+    "t": {
+      "name": "tagline",
+      "from": "#c9d6e3",
+      "to": "#8fa8ff",
+      "dir": "h"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+name: Wiener Linien snapshot
+
+on:
+  # The schedule is added by a second commit, after one dispatched run was checked (website.md 9.7):
+  # schedule:
+  #   - cron: '3-58/5 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: wl-snapshot
+  cancel-in-progress: false
+
+jobs:
+  poll:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    permissions:
+      contents: write   # push to the data branch
+      actions: read     # start time of the previous run
+    steps:
+      - name: Check out the job code
+        uses: actions/checkout@v7
+        with:
+          path: code
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: |
+            tools/golden
+            tools/snapshot
+      - name: Check out the data branch
+        uses: actions/checkout@v7
+        with:
+          ref: data
+          path: data
+          fetch-depth: 1
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Previous run and repository size
+        id: gh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          prev=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/snapshot.yml/runs?status=completed&per_page=1" --jq '.workflow_runs[0].run_started_at // ""' || true)
+          size=$(gh api "repos/${GITHUB_REPOSITORY}" --jq '.size' || true)
+          echo "prev=${prev}" >> "$GITHUB_OUTPUT"
+          echo "size=${size}" >> "$GITHUB_OUTPUT"
+      - name: Poll Wiener Linien once
+        env:
+          PREV_RUN: ${{ steps.gh.outputs.prev }}
+          REPO_SIZE_KB: ${{ steps.gh.outputs.size }}
+        run: node code/tools/snapshot/run.mjs --data data --prev-run "$PREV_RUN" --repo-size-kb "$REPO_SIZE_KB" --message-file msg.txt
+      - name: Commit and push if the file changed
+        if: ${{ !cancelled() }}
+        working-directory: data
+        run: |
+          if [ ! -f wl/window.json ] || [ ! -f ../msg.txt ]; then echo "nothing written"; exit 0; fi
+          git add wl/window.json
+          if git diff --cached --quiet; then echo "unchanged, nothing committed"; exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -q -F ../msg.txt
+          git push -q origin HEAD:data

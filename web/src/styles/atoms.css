@@ -1,0 +1,325 @@
+/* The small pieces of every page (atoms.ts), sized and coloured as the app's Common.kt, NowScreen.kt and
+   FeedScreen.kt draw them. Colours come from tokens.css, so the light theme follows on its own. */
+
+/* ---------- icons ---------- */
+.icon {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  vertical-align: middle;
+}
+
+/* ---------- line badges and the operator chip ---------- */
+.badges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  align-items: center;
+  min-width: 0;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  min-width: 30px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: var(--badge-bg);
+  color: var(--badge-fg);
+  font: 700 0.78125rem/1.25rem var(--font);
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.badge--bordered {
+  box-shadow: inset 0 0 0 1.5px var(--badge-border);
+}
+
+.badge--sm {
+  min-width: 24px;
+  padding: 1px 5px;
+  border-radius: 5px;
+  font: 700 0.75rem/1rem var(--font);
+}
+
+.badge--sm.badge--bordered {
+  box-shadow: inset 0 0 0 1px var(--badge-border);
+}
+
+/* ---------- severity marks: shape and colour, never colour alone ---------- */
+.sev {
+  display: inline-flex;
+  flex: none;
+  width: 16px;
+  height: 16px;
+  vertical-align: middle;
+}
+
+.sev--sm {
+  width: 13px;
+  height: 13px;
+}
+
+.sev--lg {
+  width: 17px;
+  height: 17px;
+}
+
+.sev__svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.sev--severe .sev__shape { fill: var(--severe); }
+.sev--warning .sev__shape { fill: var(--warning); }
+.sev--info .sev__shape { fill: var(--info); }
+/* The cut-outs take the page background, as in the app. */
+.sev__cut { fill: var(--bg); }
+
+/* ---------- event chips of the feed ---------- */
+.type-chip {
+  --tone: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 1px 6px;
+  border-radius: 5px;
+  border: 1px solid color-mix(in srgb, var(--tone) 60%, transparent);
+  background: color-mix(in srgb, var(--tone) 16%, transparent);
+  color: var(--tone);
+  font: var(--t-label-s);
+  letter-spacing: var(--ls-label-s);
+  white-space: nowrap;
+}
+
+.type-chip--accent { --tone: var(--accent); }
+.type-chip--warn { --tone: var(--warn); }
+.type-chip--fresh { --tone: var(--fresh); }
+.type-chip--muted { --tone: var(--text-muted); }
+.type-chip--accent2 { --tone: var(--accent-2); }
+.type-chip--bad { --tone: var(--bad); }
+
+.type-chip--quiet {
+  --tone: var(--text-faint);
+  background: transparent;
+  border-color: color-mix(in srgb, var(--tone) 45%, transparent);
+}
+
+/* In the light palette the tone alone is under 4.5:1 on its own 16 % tint (NEW 3.6); a fifth of the text colour
+   lifts every tone to at least 4.78, also on a hovered card */
+@media (prefers-color-scheme: light) {
+  .type-chip { color: color-mix(in srgb, var(--tone) 80%, var(--text)); }
+}
+
+/* ---------- the freshness dot ---------- */
+.fdot {
+  display: inline-block;
+  flex: none;
+  width: 12px;
+  height: 12px;
+  vertical-align: middle;
+}
+
+.fdot__halo { fill: var(--fresh); opacity: 0.28; }
+.fdot__fill { fill: var(--fresh); }
+.fdot--ring .fdot__ring { stroke: var(--warn); }
+.fdot--faint-ring .fdot__ring { stroke: var(--text-faint); }
+.fdot__cross { stroke: var(--bad); }
+.fdot__dash { stroke: var(--text-faint); }
+
+/* ---------- section headers ---------- */
+.section-header {
+  display: block;
+  margin: 0;
+  font: inherit;
+}
+
+.section-header__button,
+.section-header__static {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  min-height: var(--target);
+  padding: 8px 4px;
+  border-radius: var(--radius-s);
+}
+
+.section-header__row {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 10px;
+}
+
+.section-header__title {
+  flex: 0 1 auto;
+  min-width: 0;
+  color: var(--text);
+  font: var(--t-label-l);
+  letter-spacing: var(--ls-label-l);
+  text-transform: uppercase;
+}
+
+.section-header__count {
+  flex: none;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--surface-higher);
+  color: var(--text-muted);
+  font: var(--t-label-m);
+  letter-spacing: var(--ls-label-m);
+  font-variant-numeric: tabular-nums;
+}
+
+.section-header__chevron {
+  display: inline-flex;
+  margin-left: auto;
+  color: var(--text-muted);
+  transition: transform 0.2s ease;
+}
+
+.section-header__chevron .icon {
+  width: 22px;
+  height: 22px;
+}
+
+.section-header--closed .section-header__chevron {
+  transform: rotate(-90deg);
+}
+
+.section-header__rule {
+  display: block;
+  width: 40px;
+  height: 3px;
+  margin-top: 6px;
+  border-radius: 2px;
+  background: var(--grad-red);
+}
+
+.section-header__rule--amber { background: var(--grad-amber); }
+.section-header__rule--cyan { background: var(--grad-cyan); }
+.section-header__rule--steel { background: var(--grad-steel); }
+.section-header__rule--mint { background: var(--grad-mint); }
+
+/* ---------- cards ---------- */
+.card {
+  --sev-bar: transparent;
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: var(--radius-m);
+  border: 1px solid var(--outline-soft);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+}
+
+/* The left bar in the severity colour. */
+.card::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--sev-bar);
+}
+
+.card--severe { --sev-bar: var(--severe); }
+.card--warning { --sev-bar: var(--warning); }
+.card--info { --sev-bar: var(--info); }
+
+.card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 12px 12px 16px;
+}
+
+.card--action {
+  cursor: pointer;
+  min-height: var(--target);
+}
+
+.card--action:hover {
+  background: var(--surface-high);
+}
+
+.card:focus-visible {
+  border-radius: var(--radius-m);
+}
+
+.card--quiet {
+  background: var(--surface);
+}
+
+.card--quiet .card__body {
+  gap: 3px;
+  padding: 9px 12px;
+}
+
+/* ---------- filter chips: a 48 px target around the app's pill ---------- */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+  flex: none;
+}
+
+.chip__pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 16px;
+  border-radius: 8px;
+  border: 1px solid var(--outline);
+  background: var(--surface);
+  color: var(--text-muted);
+  font: var(--t-label-l);
+  letter-spacing: var(--ls-label-l);
+  white-space: nowrap;
+}
+
+.chip--selected .chip__pill {
+  border-color: color-mix(in srgb, var(--accent) 70%, transparent);
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+  color: var(--text);
+}
+
+.chip:focus-visible {
+  outline: none;
+}
+
+.chip:focus-visible .chip__pill {
+  outline: 2px solid var(--accent-2);
+  outline-offset: 2px;
+}
+
+/* ---------- tags ---------- */
+.tag {
+  --tone: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  max-width: 100%;
+  padding: 1px 8px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--tone) 55%, transparent);
+  color: var(--tone);
+  font: var(--t-label-m);
+  letter-spacing: var(--ls-label-m);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tag--accent2 { --tone: var(--accent-2); }
+.tag--warn { --tone: var(--warn); }
+.tag--bad { --tone: var(--bad); }
+.tag--fresh { --tone: var(--fresh); }

@@ -1,0 +1,89 @@
+/* The app's palette (Theme.kt), dark first; the light palette follows the system, as the app's theme does.
+   Art cards keep their dark background in both themes (art.css). */
+:root {
+  color-scheme: dark;
+
+  --bg: #0b0f14;
+  --surface: #11171e;
+  --surface-high: #161e27;
+  --surface-higher: #1d2733;
+  --outline: #2a3644;
+  --outline-soft: #1b242e;
+  --text: #e8eef4;
+  --text-muted: #9aa7b4;
+  --text-faint: #768392;
+  --accent: #ff6a3d;
+  --accent-2: #38c6ff;
+  --fresh: #3ddc97;
+  --warn: #ffb547;
+  --bad: #ff5c6c;
+  --severe: #ff4d5e;
+  --warning: #ffb020;
+  --info: #5ab0ff;
+  --on-accent: #0b0f14;
+
+  /* Gradients of the art, for section rules and accents */
+  --grad-red: linear-gradient(90deg, #e3000f, #ff8a3d);
+  --grad-amber: linear-gradient(90deg, #ffb347, #ffe08a);
+  --grad-cyan: linear-gradient(90deg, #38c6ff, #8f7cff);
+  --grad-steel: linear-gradient(90deg, #6f8296, #b8c7d6);
+  --grad-mint: linear-gradient(90deg, #3dff9a, #b6ffd9);
+
+  /* The art card, the same in both themes */
+  --art-bg: #0b0f14;
+  --art-border: #1b242e;
+
+  /* Shapes (Theme.kt AppShapes) */
+  --radius-xs: 6px;
+  --radius-s: 10px;
+  --radius-m: 16px;
+  --radius-l: 20px;
+  --radius-xl: 28px;
+
+  /* System fonts only: Roboto on the phone, no web font request */
+  --font: system-ui, -apple-system, "Roboto", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "Roboto Mono", "Droid Sans Mono", "Cascadia Mono", Menlo, Consolas, monospace;
+
+  /* Type scale of the app (Theme.kt typography), in rem so that the reader's text size applies */
+  --t-headline: 600 1.5rem/2rem var(--font);
+  --t-title-l: 600 1.3125rem/1.6875rem var(--font);
+  --t-title-m: 600 1rem/1.375rem var(--font);
+  --t-title-s: 600 0.9375rem/1.3125rem var(--font);
+  --t-body-l: 400 1rem/1.4375rem var(--font);
+  --t-body-m: 400 0.875rem/1.25rem var(--font);
+  --t-body-s: 400 0.78125rem/1.0625rem var(--font);
+  --t-label-l: 600 0.78125rem/1.25rem var(--font);
+  --t-label-m: 600 0.75rem/1rem var(--font);
+  --t-label-s: 700 0.6875rem/1rem var(--font);
+  --ls-label-l: 0.069rem;
+  --ls-label-m: 0.0375rem;
+  --ls-label-s: 0.05rem;
+
+  --target: 48px;
+  --page-max: 720px;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+
+    --bg: #f3f5f8;
+    --surface: #ffffff;
+    --surface-high: #edf1f5;
+    --surface-higher: #e2e8ef;
+    --outline: #c4ced9;
+    --outline-soft: #dde3ea;
+    --text: #0b0f14;
+    --text-muted: #465464;
+    --text-faint: #5b6876;
+    --accent: #c9400e;
+    --accent-2: #0a6e9c;
+    --fresh: #0e7a50;
+    --warn: #955800;
+    --bad: #b80f2a;
+    --severe: #c8102e;
+    --warning: #9a5b00;
+    --info: #1c64c2;
+    --on-accent: #ffffff;
+  }
+}

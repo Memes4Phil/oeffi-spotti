@@ -13,6 +13,6 @@
     "noUnusedParameters": true,
     "noFallthroughCasesInSwitch": true
   },
-  "include": ["src", "vite.config.ts"],
+  "include": ["src", "../tools/golden/*.d.mts", "../tools/snapshot/*.d.mts"],
   "exclude": ["src/**/*.test.ts"]
 }

@@ -1,0 +1,51 @@
+// Site-only words of the incident detail (website.md 5.5). Everything the app already says comes from strings.ts.
+import { defineStrings } from './strings';
+
+export const detailWords = defineStrings({
+  de: {
+    'text.note': 'So von der Quelle veröffentlicht, auf Deutsch.',
+    'lookup.rekeyed': 'Neu aufgezeichnet seit {1}: Das Aufzeichnungsfenster hat neu begonnen, es ist dieselbe Meldung.',
+    'lookup.gone': 'Nicht mehr im Aufzeichnungsfenster',
+    'lookup.goneText': 'Diese Meldung ist älter als das Fenster, das die Seite gerade kennt, oder der Link stammt aus einem anderen Browser.',
+    'lookup.toFeed': 'Zum Feed',
+    'facts.stopIds': 'Haltestellen-IDs: {1}',
+    'facts.reason': 'Grund',
+    'facts.window': 'Zeitfenster laut Wiener Linien',
+    'facts.windowFrom': 'ab {1}',
+    'facts.windowTo': 'bis {1}',
+    'timing.firstSeen': 'Zuerst gesehen',
+    'timing.viaSnapshot': 'Vom Snapshot-Job (Abruf alle 5 min, Zeit entsprechend grob).',
+    'timing.viaBrowser': 'In diesem Browser.',
+    'timing.baselineSnapshot': 'Schon beim Beginn des Aufzeichnungsfensters gemeldet: Diese Verzögerungen sagen nichts darüber, wie schnell die Seite ist.',
+    'timing.baselineBrowser': 'Beim ersten Abruf dieses Browsers gesehen: Diese Verzögerungen sagen nichts darüber, wie schnell die Seite ist.',
+    'timing.lagSourceSeen': 'Quelle → zuerst gesehen',
+    'timing.noNotifications': 'Die Website sendet keine Benachrichtigungen.',
+    'role.copy': 'Anzeigetext je Haltestelle',
+    'role.message': 'Meldung',
+    'action.confirm': 'Bestätigung für Arbeit/Schule',
+  },
+  en: {
+    'text.note': 'As published by the source, in German.',
+    'lookup.rekeyed': 'Recorded anew since {1}: the recorded window started again, it is the same message.',
+    'lookup.gone': 'No longer in the recorded window',
+    'lookup.goneText': 'This message is older than the window the site knows right now, or the link comes from another browser.',
+    'lookup.toFeed': 'Open the feed',
+    'facts.stopIds': 'Stop ids: {1}',
+    'facts.reason': 'Reason',
+    'facts.window': 'Time window according to Wiener Linien',
+    'facts.windowFrom': 'from {1}',
+    'facts.windowTo': 'until {1}',
+    'timing.firstSeen': 'First seen',
+    'timing.viaSnapshot': 'By the snapshot job (it checks every 5 min, so the time is rough).',
+    'timing.viaBrowser': 'In this browser.',
+    'timing.baselineSnapshot': 'Already listed when the recorded window began: these delays say nothing about how fast this site is.',
+    'timing.baselineBrowser': 'Seen at the first check of this browser: these delays say nothing about how fast this site is.',
+    'timing.lagSourceSeen': 'Source → first seen',
+    'timing.noNotifications': 'The website sends no notifications.',
+    'role.copy': 'Display text per stop',
+    'role.message': 'Message',
+    'action.confirm': 'Confirmation for work or school',
+  },
+});
+
+export type DetailWord = Parameters<typeof detailWords>[1];

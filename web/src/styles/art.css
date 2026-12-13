@@ -1,0 +1,43 @@
+/* The text-art card, as the app's ArtView.kt: its own dark background and border in both themes, 16 px padding,
+   radius 20, the grid drawn on a canvas, and a blurred copy behind it for the glow (opacity 0.55, blur tied to the
+   cell size by paint.ts, 6 px until the first paint). */
+.art {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 16px;
+  overflow: hidden;
+  border-radius: var(--radius-l);
+  border: 1px solid var(--art-border);
+  background: var(--art-bg);
+  color: #e8eef4;
+}
+
+.art--tap {
+  cursor: pointer;
+  min-height: var(--target);
+  text-align: center;
+}
+
+.art:focus-visible {
+  border-radius: var(--radius-l);
+}
+
+.art__stage {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.art__stage > canvas {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: block;
+  pointer-events: none;
+}
+
+.art__glow {
+  filter: blur(var(--art-glow, 6px));
+  opacity: 0.55;
+}

@@ -2,47 +2,19 @@
 <html lang="de">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#c8102e" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#0b0f14" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f3f5f8" media="(prefers-color-scheme: light)" />
+    <meta name="description" content="Störungsradar Wien: Störungen von Wiener Linien und ÖBB auf einen Blick." />
     <title>Öffi-Spotti</title>
     <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
-    <link rel="icon" type="image/png" href="%BASE_URL%icons/icon-192.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="%BASE_URL%icons/icon-192.png" />
     <link rel="apple-touch-icon" href="%BASE_URL%icons/icon-192.png" />
   </head>
   <body>
-    <header>
-      <h1 id="title">Öffi-Spotti</h1>
-      <button type="button" id="lang"></button>
-    </header>
-    <main>
-      <p id="intro"></p>
-      <label for="snapshot-url" id="snapshot-url-label"></label>
-      <input type="url" id="snapshot-url" spellcheck="false" autocomplete="off" />
-      <button type="button" id="run"></button>
-
-      <section>
-        <h2 id="c1-title"></h2>
-        <div id="c1" class="result"></div>
-      </section>
-      <section>
-        <h2 id="c2-title"></h2>
-        <div id="c2" class="result"></div>
-      </section>
-      <section>
-        <h2 id="c3-title"></h2>
-        <div id="c3" class="result"></div>
-      </section>
-      <section>
-        <h2 id="report-title"></h2>
-        <textarea id="report" readonly rows="16"></textarea>
-        <button type="button" id="copy"></button>
-        <span id="copy-status" role="status"></span>
-      </section>
-    </main>
-    <footer>
-      <p id="attribution-wl"></p>
-      <p id="attribution-oebb"></p>
-    </footer>
+    <div id="app"></div>
+    <noscript>Öffi-Spotti braucht JavaScript. / Öffi-Spotti needs JavaScript.</noscript>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

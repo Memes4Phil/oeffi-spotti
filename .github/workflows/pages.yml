@@ -6,6 +6,12 @@ on:
     paths:
       - 'web/**'
       - '.github/workflows/pages.yml'
+      - 'tools/golden/**'
+      - 'tools/snapshot/**'
+      - 'fixtures/**'
+      - 'android/app/src/main/assets/art/**'
+      - 'android/app/src/main/res/values/strings.xml'
+      - 'android/app/src/main/res/values-de/strings.xml'
   workflow_dispatch:
 
 permissions:
@@ -31,6 +37,11 @@ jobs:
           cache: npm
           cache-dependency-path: web/package-lock.json
       - run: npm ci
+      - name: Golden files (reference reducer)
+        run: node ../tools/golden/check.mjs
+      - name: Packed art is up to date
+        run: node ../tools/build-art.mjs --check
+      - run: npm test
       - run: npm run build
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5

@@ -1,0 +1,180 @@
+/* The report hub (views/report.ts): fields, the German preview, and the channels as large link rows. The shared
+   panels, lists and buttons come from detail.css. */
+
+.report .report__title {
+  padding: 8px 4px 0;
+}
+
+.report .report__intro,
+.report .report__note {
+  padding: 0 4px;
+  color: var(--text-muted);
+  font: var(--t-body-m);
+}
+
+.report .report__ctx-title {
+  font: var(--t-title-s);
+  color: var(--text);
+}
+
+.report .report__ctx-sub {
+  color: var(--text-muted);
+  font: var(--t-body-s);
+}
+
+.report .report__h2 {
+  padding: 8px 4px 0;
+  font: var(--t-label-l);
+  letter-spacing: var(--ls-label-l);
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+/* ---------- fields ---------- */
+.report .report__fields {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: var(--radius-m);
+  border: 1px solid var(--outline-soft);
+  background: var(--surface);
+}
+
+.report .field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.report .field__label {
+  color: var(--text-muted);
+  font: var(--t-label-l);
+  letter-spacing: var(--ls-label-m);
+}
+
+.report .field__input {
+  width: 100%;
+  min-height: var(--target);
+  padding: 10px 12px;
+  border-radius: var(--radius-s);
+  border: 1px solid var(--outline);
+  background: var(--surface-high);
+  color: var(--text);
+  font: var(--t-body-l);
+  font-variant-numeric: tabular-nums;
+}
+
+.report .field__input:focus-visible {
+  outline: 2px solid var(--accent-2);
+  outline-offset: 1px;
+}
+
+.report .field__area {
+  min-height: 6rem;
+  resize: vertical;
+  line-height: 1.4;
+}
+
+.report .field__row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.report .field__row .field__input {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.report .field__chips {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 8px;
+}
+
+/* ---------- the preview: the text exactly as it will be pasted ---------- */
+.report .report__preview {
+  padding: 12px 14px;
+  border-radius: var(--radius-s);
+  border: 1px dashed var(--outline);
+  background: var(--surface-high);
+  color: var(--text);
+  font: var(--t-body-m);
+  font-variant-numeric: tabular-nums;
+  white-space: pre-wrap;
+  user-select: text;
+}
+
+.report .report__manual {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* ---------- channels ---------- */
+.report .report__channels {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.report .channels__group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.report .channels__title {
+  padding: 0 4px;
+  color: var(--text-muted);
+  font: var(--t-label-m);
+  letter-spacing: var(--ls-label-l);
+  text-transform: uppercase;
+}
+
+.report .channels {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.report .channel {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 8px 14px;
+  border-radius: var(--radius-m);
+  border: 1px solid var(--outline-soft);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.report .channel:hover {
+  background: var(--surface-high);
+}
+
+.report .channel__icon {
+  display: inline-flex;
+  flex: none;
+  color: var(--accent);
+}
+
+.report .channel__text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.report .channel__label {
+  font: var(--t-title-s);
+}
+
+.report .channel__sub {
+  color: var(--text-muted);
+  font: var(--t-body-s);
+}

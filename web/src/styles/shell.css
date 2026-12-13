@@ -1,0 +1,210 @@
+/* The frame of every page (shell.ts): a sticky top bar with the snapshot time, at most one banner, the page in a
+   centred column of at most 720 px, the bottom navigation and the toast. Mobile first; colours from tokens.css. */
+html {
+  scroll-padding-top: calc(6rem + env(safe-area-inset-top));
+  scroll-padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ---------- top bar ---------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding-top: env(safe-area-inset-top);
+  background: var(--bg);
+  border-bottom: 1px solid var(--outline-soft);
+}
+
+.topbar__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 12px;
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.topbar__title {
+  flex: 1 1 auto;
+  padding: 6px 4px;
+  color: var(--text-muted);
+  font: var(--t-label-l);
+  letter-spacing: var(--ls-label-l);
+  text-transform: uppercase;
+}
+
+.topbar__stand {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: var(--target);
+  margin-left: auto;
+  padding: 0 4px;
+  color: var(--text-muted);
+  font: var(--t-label-m);
+  text-decoration: none;
+}
+
+.topbar__source {
+  flex: none;
+  font-weight: 700;
+}
+
+.topbar__line {
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+}
+
+.topbar__stand--warn { color: var(--warn); }
+.topbar__stand--bad { color: var(--bad); }
+.topbar__stand--muted { color: var(--text-faint); }
+
+/* ---------- banner ---------- */
+.banner {
+  width: 100%;
+  max-width: var(--page-max);
+  margin: 10px auto 0;
+  padding: 0 16px;
+}
+
+.banner__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 14px;
+  border-radius: var(--radius-s);
+  border: 1px solid color-mix(in srgb, var(--tone) 55%, transparent);
+  background: color-mix(in srgb, var(--tone) 12%, transparent);
+  color: var(--text);
+  font: var(--t-body-m);
+}
+
+.banner--bad { --tone: var(--bad); }
+.banner--warn { --tone: var(--warn); }
+
+.banner__hint {
+  color: var(--text-muted);
+  font: var(--t-body-s);
+}
+
+.banner__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: var(--target);
+  width: fit-content;
+}
+
+.banner__link .icon {
+  width: 18px;
+  height: 18px;
+}
+
+/* accent-2 on the tinted banner is under 4.5:1 in the light palette (4.2); the text colour is 14:1 */
+@media (prefers-color-scheme: light) {
+  .banner__link { color: var(--text); }
+}
+
+/* ---------- the page ---------- */
+.app__main {
+  flex: 1 0 auto;
+  width: 100%;
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: 10px 16px calc(104px + env(safe-area-inset-bottom));
+}
+
+.page--error {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 4px;
+}
+
+/* ---------- bottom navigation: four tabs of at least 48 px ---------- */
+.bottomnav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+  padding-bottom: env(safe-area-inset-bottom);
+  background: var(--surface);
+  border-top: 1px solid var(--outline-soft);
+}
+
+.bottomnav__list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  max-width: var(--page-max);
+  margin: 0 auto;
+}
+
+.bottomnav__link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 64px;
+  padding: 8px 2px;
+  color: var(--text-muted);
+  font: var(--t-label-m);
+  letter-spacing: var(--ls-label-m);
+  text-align: center;
+  text-decoration: none;
+}
+
+.bottomnav__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 30px;
+  border-radius: 999px;
+}
+
+.bottomnav__link--active {
+  color: var(--text);
+}
+
+.bottomnav__link--active .bottomnav__icon {
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  color: var(--accent);
+}
+
+.bottomnav__link:focus-visible {
+  outline-offset: -2px;
+}
+
+/* ---------- toast ---------- */
+.toast-region {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: calc(84px + env(safe-area-inset-bottom));
+  z-index: 20;
+  display: flex;
+  justify-content: center;
+  padding: 0 16px;
+  pointer-events: none;
+}
+
+.toast {
+  max-width: 560px;
+  padding: 10px 16px;
+  border-radius: var(--radius-s);
+  border: 1px solid var(--outline);
+  background: var(--surface-higher);
+  color: var(--text);
+  font: var(--t-body-m);
+  box-shadow: 0 6px 24px rgb(0 0 0 / 35%);
+}

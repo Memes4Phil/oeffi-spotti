@@ -1,9 +1,9 @@
 name: Wiener Linien snapshot
 
 on:
-  # The schedule is added by a second commit, after one dispatched run was checked (website.md 9.7):
-  # schedule:
-  #   - cron: '3-58/5 * * * *'
+  # Every 5 minutes, offset from the full hour; the job's own guard skips a run within 4 minutes of the last one.
+  schedule:
+    - cron: '3-58/5 * * * *'
   workflow_dispatch:
 
 permissions: {}

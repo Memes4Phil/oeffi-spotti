@@ -83,7 +83,7 @@ function row(it: Extract<FeedItem, { kind: 'row' }>, ctx: ViewContext): VNode {
         typeChip(r.type, lang, { quiet: it.quiet }),
         badges,
         r.severity != null && !it.quiet ? h('span', { class: 'feed-row__sev' }, severityMark(r.severity, lang, 'sm')) : null),
-      h('span', { class: 'feed-row__headline', lang: r.title != null ? 'de' : undefined }, it.headline),
+      h('span', { class: 'feed-row__headline', lang: it.headline === r.title ? 'de' : undefined }, it.headline),
       it.detail != null ? h('span', { class: 'feed-row__detail tnum' }, it.detail) : null,
       !it.quiet && r.type === 'ENDED' && r.evidence != null
         ? h('span', { class: 'feed-row__evidence' }, labels.evidence(r.evidence, lang))

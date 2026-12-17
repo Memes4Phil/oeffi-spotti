@@ -48,6 +48,12 @@ data class Palette(
     val warning: Color,
     val info: Color,
 ) {
+    /**
+     * Text of a departure that cannot be reached any more. Grey and not faded: it stays readable, at least 4.5:1 on a
+     * card; the smaller and lighter type tells it from the others.
+     */
+    val late: Color get() = textFaint
+
     fun severity(s: Severity?): Color = when (s) {
         Severity.SEVERE -> severe
         Severity.WARNING -> warning

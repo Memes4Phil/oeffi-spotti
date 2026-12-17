@@ -79,9 +79,16 @@ export function time(row: FeedRow): string | null {
   return row.catchUp ? null : hm(row.at);
 }
 
-/** The main line: the source's own title, or what a folded or system row stands for. */
+/**
+ * The main line: the source's own title, or what a folded or system row stands for. Wiener Linien titles a lift or
+ * escalator with its station only, so the row says what is out of service there.
+ */
 export function headline(row: FeedRow, lang: Lang): string {
-  if (row.title != null) return row.title;
+  if (row.title != null) {
+    if (row.source === 'wl' && row.kind === 'LIFT') return appString(lang, 'feed_text_lift', row.title);
+    if (row.source === 'wl' && row.kind === 'ESCALATOR') return appString(lang, 'feed_text_escalator', row.title);
+    return row.title;
+  }
   if (row.count > 1) {
     const id = row.kind === 'LIFT' ? 'feed_folded_lifts' : row.kind === 'ESCALATOR' ? 'feed_folded_escalators' : 'feed_folded_devices';
     return appPlural(lang, id, row.count);

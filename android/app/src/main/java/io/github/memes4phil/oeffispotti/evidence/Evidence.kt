@@ -72,7 +72,7 @@ import kotlinx.serialization.json.putJsonArray
  * - `batt` int percent · `uah` int charge counter in µAh · `chg` bool charging
  *
  * `http`: one call at a rate gate
- * - `key` string wl | oebb:HimSearch | oebb:config
+ * - `key` string wl | oebb:HimSearch | oebb:config | oebb:StationBoard | oebb:LocGeoPos
  * - `out` string ok | refused (answered, but no usable data) | failed (no HTTP answer) |
  *   skip (nothing sent) | cancel (caller cancelled after the gate opened; a request may have left)
  * - `why` string reason token, "" for ok and cancel
@@ -107,7 +107,7 @@ import kotlinx.serialization.json.putJsonArray
  *
  * `err`: an exception was caught where none is expected
  * - `where` string: tick | work | proc_start | periodic_ensure | refresh | sink_<src> |
- *   store_load | store_write | store_prune | engine_apply
+ *   store_load | store_write | store_prune | engine_apply | times
  * - `cls` string exception class
  */
 object Evidence {

@@ -5,6 +5,7 @@ import { describe, expect, it } from 'vitest';
 import { findAll, textOf, type BoardJson, type VNode } from '../contract';
 import { DEFAULT_NOW, fakeCtx, fakeState, golden } from '../../test/support/golden';
 import { fakeDocument } from '../../test/support/fakeDom';
+import { UI_STOP_LABELS, loadStopLabels } from '../ui/stopLabels';
 import { render } from '../ui/dom';
 import { UI_OFFLINE, UI_REFRESH } from '../ui/shell';
 import { UI_FOLD, UI_LINE, UI_OPEN, UI_STATION, nowView, shownNotice } from './now';
@@ -74,6 +75,16 @@ describe('Aktuell on pc-1657', () => {
     const en = rowsOf(sectionOf(nowView(state, fakeCtx({ lang: 'en' })), 'NOW'))[1]!;
     expect(textOf(byClass(en, 'row__meta')[0]!)).toBe('since 16:15 · until about 17:09 · 7 stops');
     expect(textOf(byClass(en, 'row__title')[0]!)).toBe('31: Falschparker');
+  });
+
+  it('a row names its stops once the names are loaded, instead of their number', async () => {
+    const v = nowView(state, fakeCtx({ ui: { [UI_STOP_LABELS]: await loadStopLabels() } }));
+    const [row31, noStop] = [1, 3].map((k) => rowsOf(sectionOf(v, 'NOW'))[k]!);
+    expect(textOf(byClass(row31!, 'row__meta')[0]!)).toBe('seit 16:15 · bis ca. 17:09');
+    expect(textOf(byClass(row31!, 'row__stops')[0]!)).toMatch(/^[^·]+ · [^·]+ · [^·]+ · \+3$/);
+    expect(textOf(byClass(noStop!, 'row__stops')[0]!)).toBe('Rathausplatz, Burgtheater');
+    // Three lines in one row: the stops of all of them.
+    expect(textOf(byClass(rowsOf(sectionOf(v, 'PLANNED'))[0]!, 'row__stops')[0]!)).toMatch(/ · \+[0-9]+$/);
   });
 
   it('the fold row "1A, 2A, 3A" unfolds into its three incidents', () => {

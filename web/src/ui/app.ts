@@ -12,9 +12,10 @@ import { shellWords } from '../i18n/site-shell';
 import { resolveLang } from '../i18n/strings';
 import { render } from './dom';
 import { currentRoute, go, onRoute } from './router';
+import { UI_STOP_LABELS, type StopLabels } from './stopLabels';
 import { UI_OFFLINE, UI_REFRESH, UI_TOAST, shell, type RefreshUi } from './shell';
 
-export interface AppDeps { radar: Radar; root: HTMLElement; views: Record<Route['name'], View>; win: Window; rng?: () => number }
+export interface AppDeps { radar: Radar; root: HTMLElement; views: Record<Route['name'], View>; win: Window; rng?: () => number; stopLabels?: () => Promise<StopLabels> }
 
 /** How long a toast stays. */
 export const TOAST_MS = 4_000;
@@ -190,6 +191,8 @@ export function startApp(deps: AppDeps): { stop(): void } {
   listen('offline', () => setUi(UI_OFFLINE, true));
 
   draw();
+  // Without the names the pages show the number of stops.
+  deps.stopLabels?.().then((labels) => setUi(UI_STOP_LABELS, labels), () => undefined);
 
   return {
     stop() {

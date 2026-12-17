@@ -1,0 +1,20 @@
+{
+  "requestedAt": "2026-12-16T22:00:57.074Z",
+  "request": {
+    "url": "https://www.wienerlinien.at/ogd_realtime/doku/ogd/wienerlinien-ogd-haltestellen.csv"
+  },
+  "status": 200,
+  "ms": 341,
+  "bytes": 127111,
+  "responseHeaders": {
+    "cache-control": "private",
+    "connection": "keep-alive",
+    "content-type": "text/csv",
+    "date": "Wed, 16 Dec 2026 22:00:57 GMT",
+    "etag": "W/\"1f087-662c741c5c849:dtagent10347260902154543/3KR\"",
+    "last-modified": "Wed, 16 Dec 2026 21:50:00 GMT",
+    "ntcoent-length": "127111",
+    "server-timing": "dtSInfo;desc=\"1\"",
+    "transfer-encoding": "chunked"
+  }
+}

@@ -32,6 +32,7 @@
     <string name="health_refused_text">Tippen, um die App zu öffnen und ihn zu starten.</string>
 
     <!-- Navigation -->
+    <string name="nav_departures">Abfahrten</string>
     <string name="nav_now">Aktuell</string>
     <string name="nav_feed">Feed</string>
     <string name="nav_more">Mehr</string>
@@ -39,6 +40,97 @@
     <string name="a11y_expanded">ausgeklappt</string>
     <string name="a11y_collapsed">eingeklappt</string>
     <string name="top_line">Störungsradar Wien</string>
+
+    <!-- Departures screen -->
+    <string name="dep_mine">Deine Linien</string>
+    <string name="dep_nearby">In deiner Nähe</string>
+    <string name="dep_trains">Züge</string>
+    <string name="dep_source_oebb">Quelle: ÖBB</string>
+    <string name="dep_now">jetzt</string>
+    <string name="dep_min">min</string>
+    <string name="dep_cancelled">entfällt</string>
+    <string name="dep_metres">%1$d m</string>
+    <string name="dep_kilometres">%1$s km</string>
+    <string name="dep_walk">~%1$d min zu Fuß</string>
+    <string name="dep_loading">Lade Abfahrten …</string>
+    <string name="dep_unanswered">Noch keine Antwort</string>
+    <string name="dep_none">Derzeit keine Abfahrten gemeldet</string>
+    <string name="dep_none_at">Derzeit keine Abfahrten gemeldet: %1$s</string>
+    <string name="dep_unknown">Keine Abfahrten bekannt</string>
+    <string name="dep_unknown_at">Keine Abfahrten bekannt: %1$s</string>
+    <string name="dep_same_lines">Auch in deiner Nähe, mit denselben Linien: %1$s</string>
+    <string name="dep_elsewhere">%1$s: siehe %2$s</string>
+    <plurals name="dep_only_nearest">
+        <item quantity="one">Nur %d Station in deiner Nähe wird gezeigt, die Suche findet die anderen</item>
+        <item quantity="other">Nur %d Stationen in deiner Nähe werden gezeigt, die Suche findet die anderen</item>
+    </plurals>
+    <plurals name="dep_notice_part">
+        <item quantity="one">An %1$d Haltepunkt: %2$s</item>
+        <item quantity="other">An %1$d Haltepunkten: %2$s</item>
+    </plurals>
+    <string name="dep_trains_no_marks">Für Züge gibt es hier keine Störungszeichen, siehe Aktuell</string>
+    <string name="dep_train_nearer">Näher: %1$s. Abgefragt wird nur ein Bahnhof.</string>
+    <string name="dep_position_age">Position %1$d min alt</string>
+    <string name="dep_not_asked">Nicht abgefragt: In eine Anfrage passen 8 Stationen und 1 Bahnhof</string>
+    <string name="dep_mine_far">Keine deiner Linien fährt hier in der Nähe ab.</string>
+    <plurals name="dep_mine_more">
+        <item quantity="one">%d weitere deiner Linien fährt weiter entfernt ab</item>
+        <item quantity="other">%d weitere deiner Linien fahren weiter entfernt ab</item>
+    </plurals>
+    <string name="dep_star_hint">Tippe auf einen Stern, damit die Linie oben bleibt.</string>
+    <string name="dep_old">%1$s: Uhrzeiten mit Stand %2$s bis zur nächsten Antwort</string>
+    <string name="dep_no_answer">Keine Antwort von %1$s, keine Abfahrten bekannt</string>
+    <string name="dep_no_data">Gerade keine Abfahrtsdaten von %1$s</string>
+    <string name="dep_no_data_old">Gerade keine Abfahrtsdaten von %1$s, Uhrzeiten mit Stand %2$s</string>
+    <string name="dep_no_answer_old">Keine Antwort von %1$s, Uhrzeiten mit Stand %2$s</string>
+    <string name="dep_refused">Anfrage an %1$s abgelehnt, keine Abfahrten bekannt</string>
+    <string name="dep_refused_old">Letzte Anfrage an %1$s abgelehnt, Uhrzeiten mit Stand %2$s</string>
+    <string name="dep_no_station">%1$s kennt hier keinen Zughalt</string>
+    <string name="dep_next">nächste Anfrage um %1$s</string>
+    <string name="dep_as_of">%1$s: Stand %2$s</string>
+    <string name="dep_marks_old">Störungszeichen mit Stand %1$s</string>
+    <string name="dep_marks_none">Noch keine Störungsdaten</string>
+    <string name="dep_marks_partial">Unvollständige Störungsdaten von %1$s</string>
+    <string name="dep_legend_timetable">laut Fahrplan, nicht live</string>
+    <string name="dep_legend_too_late">Klein und grau: zu Fuß wahrscheinlich zu spät</string>
+    <string name="dep_search">Station suchen</string>
+    <string name="dep_search_close">Suche schließen</string>
+    <string name="dep_search_none">Keine Station der Wiener Linien mit diesem Namen. Züge erscheinen nur für den nächstgelegenen Bahnhof.</string>
+    <string name="dep_close">%1$s schließen</string>
+    <string name="dep_a11y_row">%1$s Richtung %2$s: %3$s</string>
+    <string name="dep_a11y_at">um %1$s</string>
+    <string name="dep_a11y_timetable">%1$s laut Fahrplan</string>
+    <string name="dep_a11y_too_late">%1$s, zu Fuß wahrscheinlich zu spät</string>
+    <string name="dep_a11y_cancelled">%1$s entfällt</string>
+    <string name="dep_a11y_star">%1$s Richtung %2$s oben behalten</string>
+    <string name="dep_a11y_mark">Störung der Linie %1$s zeigen</string>
+    <string name="dep_a11y_notice">Meldung zu %1$s zeigen</string>
+    <plurals name="dep_a11y_in">
+        <item quantity="one">in %d Minute</item>
+        <item quantity="other">in %d Minuten</item>
+    </plurals>
+
+    <!-- Departures screen: where the user is -->
+    <string name="place_ask_title">Sieh, was in deiner Nähe abfährt</string>
+    <string name="place_ask_text">Dafür braucht die App deinen Standort. Die genaue Position bleibt auf diesem Telefon; Wiener Linien und ÖBB sehen nur, bei welcher Station du bist.</string>
+    <string name="place_ask_button">Standort erlauben</string>
+    <string name="place_denied_title">Standort nicht erlaubt</string>
+    <string name="place_denied_text">Ohne ihn weiß die App nicht, welche Stationen in deiner Nähe sind. Deine Linien und die Suche gehen trotzdem.</string>
+    <string name="place_denied_button">Nochmals fragen</string>
+    <string name="place_blocked_title">Standort für diese App gesperrt</string>
+    <string name="place_blocked_text">Android fragt nicht mehr. Du kannst ihn in den App-Einstellungen unter „Berechtigungen“ erlauben. Deine Linien und die Suche gehen trotzdem.</string>
+    <string name="place_app_settings">App-Einstellungen öffnen</string>
+    <string name="place_rough_title">Nur der ungefähre Standort ist erlaubt</string>
+    <string name="place_rough_text">Er umfasst ein rund 1,7 km breites Gebiet, zu ungenau, um die Stationen um dich zu reihen. Deine Linien und die Suche gehen trotzdem.</string>
+    <string name="place_rough_button">Genauen Standort erlauben</string>
+    <string name="place_off_title">Standort ist auf diesem Telefon ausgeschaltet</string>
+    <string name="place_off_text">Schalte ihn ein, um die Stationen in deiner Nähe zu sehen. Deine Linien und die Suche gehen trotzdem.</string>
+    <string name="place_off_button">Standorteinstellungen öffnen</string>
+    <string name="place_searching_title">Suche deine Position …</string>
+    <string name="place_searching_text">In Gebäuden kann das etwas länger dauern.</string>
+    <string name="place_loading_title">Lade die Stationen …</string>
+    <string name="place_nothing_title">Keine Station im Umkreis von 1 km</string>
+    <string name="place_nothing_text">Du kannst trotzdem jede Station über ihren Namen finden.</string>
 
     <!-- Text art -->
     <string name="art_logo">Zeichnung: Öffi-Spotti-Logo</string>
@@ -63,7 +155,7 @@
     <string name="refresh_wait">%1$s: nächste Anfrage um %2$s</string>
     <string name="refresh_running">Frage die Quellen ab, so schnell es die Anfragegrenzen erlauben …</string>
 
-    <!-- Start screen -->
+    <!-- Now screen -->
     <string name="board_as_of">Stand %1$s</string>
     <string name="board_loading">Lade gespeicherte Meldungen …</string>
     <string name="section_now">Störungen</string>
@@ -199,6 +291,8 @@
     <string name="feed_text_baseline">Erster Abruf von %1$s: Der aktuelle Stand wurde ohne Einzelmeldungen gespeichert.</string>
     <string name="feed_text_source_down">%1$s antwortet nicht mehr.</string>
     <string name="feed_text_source_back">%1$s antwortet wieder.</string>
+    <string name="feed_text_lift">Aufzug außer Betrieb: %1$s</string>
+    <string name="feed_text_escalator">Rolltreppe außer Betrieb: %1$s</string>
     <string name="feed_text_untitled">Eintrag ohne Titel</string>
     <string name="feed_text_missed">Zwischen zwei Abrufen gemeldet und schon beendet</string>
     <string name="feed_empty">Noch keine Einträge.</string>

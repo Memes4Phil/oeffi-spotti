@@ -8,6 +8,8 @@ Recorded real responses, hand-written inputs and the expected output of the inci
 raw/<timestamp>/wl/                   recorded Wiener Linien answers, stored unchanged (tracked)
 raw/20261212T1657/wl/                 PC recording, one file per call, each with a .meta.json and a summary.txt
 raw/20261212T2123-phone/wl/           the 11 trafficInfoList answers the phone recorded on 2026-12-12, 21:23 to 22:14
+raw/20261216T2255/wl/                 departures (monitor) of 8 stations in one answer, and the three station lists
+raw/20261216T2255/city/               109 train stations, an excerpt of the City of Vienna's stop layer
 raw/<timestamp>/oebb/                 recorded ÖBB answers (git-ignored, see below)
 synthetic/him/*.json                  hand-written HimSearch-shaped answers (tracked)
 expected/<scenario>/scenario.json     the sequence of polls of one scenario

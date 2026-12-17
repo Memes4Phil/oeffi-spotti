@@ -6,6 +6,7 @@ import { createRadar } from './data/radar';
 import { devRadarOptions } from './data/dev';
 import { registerServiceWorker } from './pwa';
 import { startApp } from './ui/app';
+import { loadStopLabels } from './ui/stopLabels';
 import { detailView } from './views/detail';
 import { feedView } from './views/feed';
 import { moreView } from './views/more';
@@ -19,6 +20,7 @@ if (root) {
     radar,
     root,
     win: window,
+    stopLabels: loadStopLabels,
     views: { now: nowView, feed: feedView, incident: detailView, report: reportView, more: moreView },
   });
   radar.start();

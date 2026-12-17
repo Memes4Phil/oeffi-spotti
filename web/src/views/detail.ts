@@ -8,6 +8,7 @@ import { kit } from '../i18n/kit';
 import { detailWords } from '../i18n/site-detail';
 import { icon, lineBadges, sectionHeader, severityMark, tag, timeEl } from '../ui/atoms';
 import * as labels from '../ui/labels';
+import { stopLabelsOf, type StopLabels } from '../ui/stopLabels';
 import { moment, parseIso } from '../ui/time';
 import { deviceReason, deviceWindow, originalText, deviceLocation, sources, timeline, timing } from '../ui/detailModel';
 import { DRAFT_KEY, draftFrom, storedDraft } from '../report/compose';
@@ -105,7 +106,7 @@ function original(i: IncidentJson, lang: Lang): VNode {
     h('p', { class: 'panel__note' }, detailWords(lang, 'text.note')));
 }
 
-function facts(i: IncidentJson, state: RadarState, now: number, lang: Lang): VNode {
+function facts(i: IncidentJson, state: RadarState, now: number, lang: Lang, stopLabels: StopLabels): VNode {
   const rows: KvRow[] = [];
   if (i.end) {
     const confirmed = parseIso(i.end.confirmedAt);
@@ -116,7 +117,10 @@ function facts(i: IncidentJson, state: RadarState, now: number, lang: Lang): VNo
   rows.push({ key: 'end', label: appString(lang, 'detail_expected_end'), value: labels.expectedEndOrUnknown(i.expectedEnd, i.displayUntil, now, lang) });
   if (i.cause !== 'UNKNOWN_CAUSE') rows.push({ key: 'cause', label: appString(lang, 'detail_cause'), value: labels.cause(i.cause, lang) });
   if (i.stops.length) {
-    rows.push({ key: 'stops', label: appString(lang, 'detail_affected'), value: appPlural(lang, 'board_stops', i.stops.length), note: detailWords(lang, 'facts.stopIds', i.stops.join(', ')) });
+    const names = stopLabels.all(i.stops);
+    rows.push(names.length
+      ? { key: 'stops', label: appString(lang, 'detail_affected'), value: names.join('\n'), lang: 'de' }
+      : { key: 'stops', label: appString(lang, 'detail_affected'), value: appPlural(lang, 'board_stops', i.stops.length), note: detailWords(lang, 'facts.stopIds', i.stops.join(', ')) });
   }
   if (i.stations.length) {
     const names = i.stations.map((s) => (state.stations[s.extId]?.name ?? s.extId) + (s.inVienna ? '' : ' *'));
@@ -168,7 +172,7 @@ export const detailView: View = (state, ctx) => {
     head(i, lang),
     rekeyed && firstSeen != null ? h('p', { key: 'rekeyed', class: 'detail__notice' }, detailWords(lang, 'lookup.rekeyed', moment(firstSeen, now, lang))) : null,
     original(i, lang),
-    facts(i, state, now, lang),
+    facts(i, state, now, lang, stopLabelsOf(ctx.ui)),
     h('div', { key: 'actions', class: 'actions' },
       h('a', { class: 'btn btn--primary', href: reportHref }, icon('report'), kit(lang, 'ui.report')),
       i.operator === 'WL'

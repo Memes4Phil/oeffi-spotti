@@ -18,10 +18,12 @@ import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 
 /**
- * The only caller of the sources. One poll asks Wiener Linien first, then ÖBB, each through its gate.
+ * The only caller of the sources. One poll asks Wiener Linien first, then ÖBB, each through its gate; while the app
+ * is visible the two go their own ways ([pollWl], [pollOebb]).
  *
  * Every outcome of every source (ok, refused, no answer, skipped, cancelled, and both sources skipped
- * while offline) goes to the [sink] as a [PollInput]; what changed is decided there. Polls never overlap.
+ * while offline) goes to the [sink] as a [PollInput]; what changed is decided there. Two polls of one source never
+ * overlap, and the sink gets one after the other.
  */
 class Poller(
     private val wl: Source,
@@ -38,6 +40,9 @@ class Poller(
     private val appVersion: Int = 0,
 ) {
     private val mutex = Mutex()
+    private val wlTurn = Mutex()
+    private val oebbTurn = Mutex()
+    private val digesting = Mutex()
     private val lastRefusal = HashMap<String, String>()
     private val state = MutableStateFlow(
         PollStatus(
@@ -55,33 +60,59 @@ class Poller(
 
     /**
      * One poll of both sources. A source whose gate does not open within [maxGateWaitMs] is skipped.
-     * Polls never overlap: a second caller waits for the first. [trigger] is ui, watch or work; null
-     * asks the trigger function given to the constructor.
+     * A second caller waits for the first. [trigger] is ui, watch or work; null asks the trigger function
+     * given to the constructor.
      */
     suspend fun pollOnce(maxGateWaitMs: Long, trigger: String? = null): TickResult = mutex.withLock {
         val who = trigger ?: this.trigger()
-        if (!online()) {
-            // Nothing is sent; the store only counts the skip.
-            val now = clock.wall()
-            withContext(NonCancellable) {
+        if (!online()) return@withLock offline(who)
+        val at = clock.wall()
+        val (wlOk, wlNew) = askWl(maxGateWaitMs, who)
+        val oebbNew = askOebb(maxGateWaitMs, peerOk = wlOk, who)
+        result(at, wlNew + oebbNew)
+    }
+
+    /** One poll of the disruption list alone. Offline it counts a skip for both sources, as [pollOnce] does. */
+    suspend fun pollWl(maxGateWaitMs: Long): TickResult {
+        val who = trigger()
+        if (!online()) return offline(who)
+        val at = clock.wall()
+        return result(at, askWl(maxGateWaitMs, who).second)
+    }
+
+    /** One poll of ÖBB alone, not even counted while offline; [peerOk] tells whether Wiener Linien answered a moment ago. */
+    suspend fun pollOebb(maxGateWaitMs: Long, peerOk: Boolean): TickResult {
+        if (!online()) return snapshot(online = false)
+        val at = clock.wall()
+        return result(at, askOebb(maxGateWaitMs, peerOk, trigger()))
+    }
+
+    private fun result(at: Long, newIds: Int): TickResult = state.value.let { TickResult(at, online = true, it.wl, it.oebb, newIds) }
+
+    /** Nothing is sent; the store only counts the skip. */
+    private suspend fun offline(who: String): TickResult {
+        withContext(NonCancellable) {
+            digesting.withLock {
+                val now = clock.wall()
                 for (id in SourceId.entries) hand(id.token, PollInput(id, now, now, who, PollResult.Skipped(OFFLINE), appVersion = appVersion))
             }
-            return@withLock snapshot(online = false)
         }
-        val at = clock.wall()
+        return snapshot(online = false)
+    }
 
-        val wlCall = fetch(wl, SourceId.WL, maxGateWaitMs, peerOk = false, who)
-        val wlNew = digest(wl, SourceId.WL, wlCall, who)
+    /** Whether the answer was healthy, and the number of new incidents. */
+    private suspend fun askWl(maxGateWaitMs: Long, who: String): Pair<Boolean, Int> = wlTurn.withLock {
+        val call = fetch(wl, SourceId.WL, maxGateWaitMs, peerOk = false, who)
+        (call.outcome is Outcome.Ok) to digest(wl, SourceId.WL, call, who)
+    }
 
+    private suspend fun askOebb(maxGateWaitMs: Long, peerOk: Boolean, who: String): Int = oebbTurn.withLock {
         if (oebbConfig != null && oebb.nextAllowedWall() - clock.wall() <= maxGateWaitMs) {
             val configCall = oebbConfig.refresh()
             if (configCall.outcome !is Outcome.Skipped) events.http(HttpLine.of(Gates.OEBB_CONFIG, configCall, clock))
         }
-        val oebbCall = fetch(oebb, SourceId.OEBB, maxGateWaitMs, peerOk = wlCall.outcome is Outcome.Ok, who)
-        val oebbNew = digest(oebb, SourceId.OEBB, oebbCall, who)
-
-        val now = state.value
-        TickResult(at, online = true, now.wl, now.oebb, wlNew + oebbNew)
+        val call = fetch(oebb, SourceId.OEBB, maxGateWaitMs, peerOk, who)
+        digest(oebb, SourceId.OEBB, call, who)
     }
 
     /**
@@ -92,8 +123,10 @@ class Poller(
         src.fetch(maxGateWaitMs, peerOk)
     } catch (e: CancellationException) {
         withContext(NonCancellable) {
-            val now = clock.wall()
-            hand(src.name, PollInput(id, now, now, trigger, PollResult.Cancelled, appVersion = appVersion))
+            digesting.withLock {
+                val now = clock.wall()
+                hand(src.name, PollInput(id, now, now, trigger, PollResult.Cancelled, appVersion = appVersion))
+            }
         }
         throw e
     }
@@ -103,6 +136,10 @@ class Poller(
      * also when the caller is cancelled meanwhile. Returns the number of new incidents.
      */
     private suspend fun digest(src: Source, id: SourceId, call: Gated<Fetched>, trigger: String): Int = withContext(NonCancellable) {
+        digesting.withLock { digestNow(src, id, call, trigger) }
+    }
+
+    private suspend fun digestNow(src: Source, id: SourceId, call: Gated<Fetched>, trigger: String): Int {
         val now = clock.wall()
         val elapsed = clock.elapsed()
         val next = now + (call.nextUp - elapsed).coerceAtLeast(0)
@@ -150,7 +187,7 @@ class Poller(
                 newIncidents = hand(src.name, input(PollResult.Cancelled)).newIncidents
             }
         }
-        newIncidents
+        return newIncidents
     }
 
     private fun setStatus(id: SourceId, status: SourceStatus) {

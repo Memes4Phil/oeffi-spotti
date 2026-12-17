@@ -10,6 +10,7 @@ on:
       - 'tools/snapshot/**'
       - 'fixtures/**'
       - 'android/app/src/main/assets/art/**'
+      - 'android/app/src/main/assets/stop-names/**'
       - 'android/app/src/main/res/values/strings.xml'
       - 'android/app/src/main/res/values-de/strings.xml'
   workflow_dispatch:
@@ -41,6 +42,8 @@ jobs:
         run: node ../tools/golden/check.mjs
       - name: Packed art is up to date
         run: node ../tools/build-art.mjs --check
+      - name: Packed stop names are up to date
+        run: node ../tools/build-stop-names.mjs --check
       - run: npm test
       - run: npm run build
       - uses: actions/configure-pages@v6

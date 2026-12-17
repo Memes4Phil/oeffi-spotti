@@ -1,0 +1,103 @@
+48.08091;16.37800;Achau Bahnhof
+48.23470;16.50446;Aspern Nord
+48.14717;16.28863;Atzgersdorf
+48.00409;16.24273;Baden bei Wien Bahnhof
+48.31642;16.34725;Bisamberg Bahnhof
+48.13896;16.36928;Blumental
+48.19826;16.30634;Breitensee
+48.10512;16.28809;Brunn-Maria Enzersdorf Bahnhof
+48.26780;16.40359;Brünner Straße
+48.30304;16.56398;Deutsch-Wagram Bahnhof
+48.22959;16.45323;Erzherzog-Karl-Straße
+48.11663;16.61498;Fischamend Bahnhof
+48.25667;16.40021;Floridsdorf
+48.12059;16.56366;Flughafen Wien Bahnhof
+48.22624;16.36122;Franz-Josefs-Bahnhof
+48.17506;16.40704;Geiselbergstraße
+48.29334;16.48373;Gerasdorf bei Wien Bahnhof
+48.23117;16.32906;Gersthof
+48.24233;16.64010;Glinzendorf Bahnhof
+48.03552;16.49039;Gramatneusiedl Bahnhof
+48.34485;16.23974;Greifenstein-Altenberg Bahnhof
+48.16686;16.40741;Grillgasse
+48.04132;16.28539;Gumpoldskirchen Bahnhof
+48.04452;16.32527;Guntramsdorf Kaiserau Bf
+48.05199;16.29755;Guntramsdorf-Thallern Bahnhof
+48.02571;16.58756;Götzendorf/Leitha Bahnhof
+48.21036;16.22387;Hadersdorf
+48.17918;16.42648;Haidestraße
+48.24182;16.38523;Handelskai
+48.18521;16.37641;Hauptbahnhof
+48.24909;16.36572;Heiligenstadt
+48.31035;16.59698;Helmahof Bahnhof
+48.11237;16.35821;Hennersdorf bei Wien Bahnhof
+48.22328;16.31485;Hernals
+48.16625;16.31448;Hetzendorf
+48.08201;16.44509;Himberg (bei Wien) Bahnhof
+48.23271;16.46845;Hirschstetten
+48.35008;16.27203;Höflein an der Donau Bahnhof
+48.19741;16.26107;Hütteldorf
+48.27327;16.39687;Jedlersdorf
+48.14644;16.46574;Kaiserebersdorf
+48.31665;16.49497;Kapellerfeld Bahnhof
+48.13248;16.43973;Kledering Bahnhof
+48.30977;16.32631;Klosterneuburg Kierling Bahnhof
+48.29761;16.33459;Klosterneuburg Weidling Bahnhof
+48.34360;16.32847;Korneuburg Bahnhof
+48.33593;16.29911;Kritzendorf Bahnhof
+48.24008;16.34096;Krottenbachstraße
+48.32755;16.12205;Langenlebarn Bahnhof
+48.30691;16.35546;Langenzersdorf Bahnhof
+48.11351;16.44748;Lanzendorf-Rannersdorf Bahnhof
+48.07772;16.35701;Laxenburg Bahnhof
+48.36449;16.30210;Leobendorf-Burg Kreuzenstein Bahnhof
+48.27762;16.45069;Leopoldau
+48.13488;16.28423;Liesing
+48.13670;16.50693;Mannswörth Bahnhof
+48.10242;16.41934;Maria Lanzendorf Bahnhof
+48.18045;16.35882;Matzleinsdorfer Platz
+48.17430;16.33190;Meidling
+48.20607;16.38459;Mitte-Landstraße
+48.32831;16.14994;Muckendorf-Wipfing Bahnhof
+48.08565;16.29547;Mödling Bahnhof
+48.02989;16.31322;Möllersdorf Aspangbahn
+48.03255;16.38625;Münchendorf Bahnhof
+48.26023;16.36768;Nußdorf
+48.24448;16.34428;Oberdöbling
+48.36238;16.51669;Obersdorf (NÖ) Bahnhof
+48.21182;16.31138;Ottakring
+48.19268;16.30533;Penzing
+48.12305;16.28556;Perchtoldsdorf Bahnhof
+48.01828;16.25899;Pfaffstätten Bahnhof
+48.19967;16.44123;Praterkai
+48.21894;16.39215;Praterstern
+48.20638;16.20110;Purkersdorf bei Wien Sanatorium Bhf.
+48.20616;16.17578;Purkersdorf bei Wien Zentrum Bahnhof
+48.18802;16.38136;Quartier Belvedere
+48.23901;16.58207;Raasdorf (NÖ) Bahnhof
+48.19479;16.38628;Rennweg
+48.14322;16.48205;Schwechat Bahnhof
+48.33063;16.50176;Seyring Bahnhof
+48.27096;16.42075;Siemensstraße
+48.17028;16.41987;Simmering
+48.37593;16.25630;Spillern Bahnhof
+48.23563;16.35821;Spittelau
+48.33389;16.20898;St. Andrä-Wördern Bahnhof
+48.18825;16.39910;St. Marx
+48.21932;16.44853;Stadlau
+48.38234;16.21302;Stockerau Bahnhof
+48.31851;16.63390;Strasshof (Nordbahn) Bahnhof
+48.28609;16.38108;Strebersdorf
+48.28538;16.48454;Süßenbrunn
+48.23430;16.38396;Traisengasse
+48.01787;16.30332;Traiskirchen Aspangbahn
+48.02410;16.64231;Trautmannsdorf/Leitha Bahnhof
+48.32409;16.30931;Unterkritzendorf Bahnhof
+48.20777;16.18975;Unterpurkersdorf Bahnhof
+48.19130;16.12725;Untertullnerbach Bahnhof
+48.21050;16.21229;Weidlingau Bahnhof
+48.19668;16.33765;Westbahnhof
+48.20476;16.23640;Wolf in der Au
+48.37846;16.51267;Wolkersdorf Bahnhof
+48.32664;16.17522;Zeiselmauer Bahnhof
+48.15384;16.42629;Zentralfriedhof

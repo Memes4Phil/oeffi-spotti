@@ -61,6 +61,8 @@ data class BoardRow(
     val displayUntil: Long?,
     val stopCount: Int,
     val firstSeenKind: FirstSeenKind,
+    /** The Wiener Linien numbers (StopID) of all these stops, also of those without a known name. */
+    val stops: List<Int> = emptyList(),
 )
 
 /** The lifts and escalators of one station. [station] is the station name, or an ÖBB station id without a known name. */

@@ -219,6 +219,12 @@
   font: var(--t-body-s);
 }
 
+.row__stops {
+  display: block;
+  color: var(--text);
+  font: var(--t-body-s);
+}
+
 .row__effect {
   display: block;
   color: var(--text-faint);

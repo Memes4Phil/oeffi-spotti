@@ -68,6 +68,17 @@ class FreshnessTest {
     }
 
     @Test
+    fun theBoardStandsForTheOlderOfTheLastGoodAnswers() {
+        val wl = health(SourceId.WL, lastOkAgoMs = 10_000)
+        assertEquals(now - 40_000, SourceFreshness.asOf(listOf(wl, health(SourceId.OEBB, lastOkAgoMs = 40_000))))
+        // A source that fails keeps the time of its last good answer.
+        assertEquals(now - 600_000, SourceFreshness.asOf(listOf(wl, health(SourceId.OEBB, lastOkAgoMs = 600_000, outcome = "NO_ANSWER"))))
+        assertEquals(null, SourceFreshness.asOf(listOf(wl, health(SourceId.OEBB, lastOkAgoMs = null, outcome = "NONE"))))
+        assertEquals(null, SourceFreshness.asOf(listOf(wl)))
+        assertEquals(null, SourceFreshness.asOf(emptyList()))
+    }
+
+    @Test
     fun healthStripLines() {
         val fresh = health(lastOkAgoMs = 21_482)
         assertEquals("aktuell · 22:29:38" to "current · 22:29:38", SourceFreshness.line(Freshness.FRESH, fresh, now, Lang.DE).inBoth())

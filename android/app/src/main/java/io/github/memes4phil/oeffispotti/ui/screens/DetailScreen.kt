@@ -70,6 +70,7 @@ import io.github.memes4phil.oeffispotti.ui.model.Labels
 import io.github.memes4phil.oeffispotti.ui.model.LineStyle
 import io.github.memes4phil.oeffispotti.ui.model.TimeFmt
 import io.github.memes4phil.oeffispotti.ui.model.UiText
+import io.github.memes4phil.oeffispotti.ui.rememberStopLabels
 import kotlin.random.Random
 import kotlinx.coroutines.flow.map
 
@@ -211,6 +212,7 @@ private fun Facts(detail: IncidentDetail, now: Long) {
     val p = LocalPalette.current
     val lang = rememberLang()
     val i = detail.incident
+    val stopLabels = rememberStopLabels()
     Panel {
         val end = i.end
         if (end != null) {
@@ -226,7 +228,10 @@ private fun Facts(detail: IncidentDetail, now: Long) {
         }
         KeyValue(UiText.res(R.string.detail_expected_end).text(), Labels.expectedEndOrUnknown(i.expectedEnd, i.displayUntil, now, lang).text())
         if (i.cause != Cause.UNKNOWN_CAUSE) KeyValue(UiText.res(R.string.detail_cause).text(), Labels.cause(i.cause).text())
-        if (i.stops.isNotEmpty()) KeyValue(UiText.res(R.string.detail_affected).text(), UiText.Plural(R.plurals.board_stops, i.stops.size).text())
+        if (i.stops.isNotEmpty()) {
+            val names = stopLabels.all(i.stops).joinToString("\n")
+            KeyValue(UiText.res(R.string.detail_affected).text(), names.ifEmpty { UiText.Plural(R.plurals.board_stops, i.stops.size).text() })
+        }
         if (i.stations.isNotEmpty()) {
             val names = i.stations.map { s -> (detail.stationNames[s.extId] ?: s.extId) + if (s.inVienna) "" else " *" }
             KeyValue(UiText.res(R.string.detail_stations).text(), names.joinToString("\n"))

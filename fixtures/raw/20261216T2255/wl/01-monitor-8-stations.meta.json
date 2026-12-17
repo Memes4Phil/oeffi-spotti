@@ -1,0 +1,17 @@
+{
+  "requestedAt": "2026-12-16T22:00:20.299Z",
+  "request": {
+    "url": "https://www.wienerlinien.at/ogd_realtime/monitor?diva=60201040&diva=60201848&diva=60201875&diva=60200899&diva=60201421&diva=60201747&diva=60201427&diva=60201042"
+  },
+  "status": 200,
+  "ms": 264,
+  "bytes": 33874,
+  "responseHeaders": {
+    "connection": "keep-alive",
+    "content-encoding": "gzip",
+    "content-type": "application/json;charset=UTF-8",
+    "date": "Wed, 16 Dec 2026 22:00:20 GMT",
+    "server-timing": "dtSInfo;desc=\"1\"",
+    "transfer-encoding": "chunked"
+  }
+}

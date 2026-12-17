@@ -1,0 +1,8 @@
+{
+  "requestedAt": "2026-12-16T22:00:20.678Z",
+  "request": {
+    "url": "https://data.wien.gv.at/daten/geo?service=WFS&request=GetFeature&version=1.1.0&typeName=ogdwien:OEFFHALTESTOGD&srsName=EPSG:4326&outputFormat=json"
+  },
+  "status": 200,
+  "note": "Excerpt of the answer: the 109 features with LTYP 5 (train stations), columns HTXT, position, HLINIEN. Source: Stadt Wien - data.wien.gv.at, CC BY 4.0."
+}

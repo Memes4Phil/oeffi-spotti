@@ -6,6 +6,7 @@ import { findAll, hrefOf, textOf, type IncidentJson, type RadarState, type VNode
 import { golden, fakeCtx, fakeState, trackedScenarios } from '../../test/support/golden';
 import { fakeDocument } from '../../test/support/fakeDom';
 import { render } from '../ui/dom';
+import { UI_STOP_LABELS, loadStopLabels } from '../ui/stopLabels';
 import { detailView, keyOfId } from './detail';
 import { DRAFT_KEY, isDraft } from '../report/compose';
 
@@ -69,6 +70,15 @@ describe('a Wiener Linien line (line 31, pc-1657)', () => {
       ['Betroffen', '7 Haltestellen'],
     ]);
     expect(textOf(one(facts, 'kv__note'))).toBe('Haltestellen-IDs: 2160, 2161, 2162, 2193, 2195, 2196, 2198');
+  });
+
+  it('facts: the names of the stops once they are loaded, each on its line', async () => {
+    const ctx = fakeCtx({ route: { name: 'incident', id: LINE31 }, now: state.now, ui: { [UI_STOP_LABELS]: await loadStopLabels() } });
+    const facts = one(detailView(state, ctx), 'detail__facts');
+    const value = kvRows(facts).find(([label]) => label === 'Betroffen')![1];
+    expect(value.split('\n')).toContain('Schottenring U');
+    expect(value.split('\n')).toHaveLength(6);
+    expect(byClass(facts, 'kv__note')).toHaveLength(0);
   });
 
   it('timeline oldest first, timing with the snapshot note, sources with folded copies', () => {

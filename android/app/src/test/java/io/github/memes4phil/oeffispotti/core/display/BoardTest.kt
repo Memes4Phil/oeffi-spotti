@@ -179,6 +179,49 @@ class BoardTest {
         assertNull(Board.section(incident.copy(scope = Scope.ELSEWHERE), t0))
     }
 
+    /** Line 12 listed at [seen] and missing from the next good answer at [absent], which lists only line 60. */
+    private fun missingOnce(seen: Long, absent: Long): Run = Run().also {
+        val stays = Wl.message("I20261212-0002", "60", "Rettungseinsatz", "Linie 60: Fahrtbehinderung.", t0 - 10 * MIN, lineId = 160)
+        it.wlItems(seen, Wl.message("I20261212-0001", "12", "Verkehrsunfall", "Linie 12: Fahrtbehinderung.", t0 - 20 * MIN, lineId = 112), stays)
+        it.wlItems(absent, stays)
+    }
+
+    private fun linesNow(run: Run, now: Long): List<String> {
+        val board = Board.build(run.open(), fresh(now), 0, now)
+        val rows = board.section(SectionId.NOW).rows.map { it.lines.single().name }
+        assertEquals("chips and rows name the same lines", rows.sorted(), board.lineStatus.map { it.line.name })
+        assertEquals(rows.size, board.section(SectionId.NOW).incidentCount)
+        return rows.sorted()
+    }
+
+    @Test
+    fun whatTheFirstAnswerAfterALongPauseNoLongerListsIsNotShown() {
+        val later = t0 + 4 * HOUR
+        val run = missingOnce(t0, later)
+        assertEquals("still open: only the board leaves it out", 2, run.open().size)
+        assertEquals(listOf("60"), linesNow(run, later))
+        // Listed again by the next answer: it was never confirmed as ended, so it is simply back.
+        run.wlItems(later + 30_000, Wl.message("I20261212-0001", "12", "Verkehrsunfall", "Linie 12: Fahrtbehinderung.", t0 - 20 * MIN, lineId = 112))
+        assertTrue("12" in linesNow(run, later + 30_000))
+    }
+
+    @Test
+    fun aSingleGapDuringNormalPollingStaysOnTheBoard() {
+        assertEquals(listOf("12", "60"), linesNow(missingOnce(t0, t0 + 30_000), t0 + 30_000))
+        val limit = Rules.V1.boardFreshMs
+        assertEquals(listOf("12", "60"), linesNow(missingOnce(t0, t0 + limit), t0 + limit))
+        assertEquals(listOf("60"), linesNow(missingOnce(t0, t0 + limit + 1), t0 + limit + 1))
+    }
+
+    @Test
+    fun withoutAnAnswerAfterThePauseNothingIsLeftOut() {
+        val run = Run().also {
+            it.wlItems(t0, Wl.message("I20261212-0001", "12", "Verkehrsunfall", "Linie 12: Fahrtbehinderung.", t0 - 20 * MIN, lineId = 112))
+            it.noAnswer(SourceId.WL, t0 + 4 * HOUR)
+        }
+        assertEquals(listOf("12"), linesNow(run, t0 + 4 * HOUR))
+    }
+
     @Test
     fun rowsFoldOnlyWhenAllLivePartsAreDisplayTextsWithTheSameTexts() {
         val run = Run()

@@ -16,6 +16,7 @@ import { card, freshnessDot, icon, lineBadge, lineBadges, operatorChip, sectionH
 import { visitTime } from '../ui/feedItems';
 import * as labels from '../ui/labels';
 import { lineOrder } from '../ui/lineStyle';
+import { stopLabelsOf } from '../ui/stopLabels';
 import { UI_REFRESH, freshnessTone, isOffline, type RefreshUi } from '../ui/shell';
 import { ago, moment } from '../ui/time';
 
@@ -212,25 +213,26 @@ function section(s: BoardSectionJson, state: RadarState, ctx: ViewContext, line:
     open ? h('div', { key: 'list', class: 'board-section__list' }, body) : null);
 }
 
-/** The words under a row's title: "seit 15:56 · bis ca. 16:20 · 13 Haltestellen". */
-function rowMeta(r: BoardRowJson, ctx: ViewContext): string {
+/** The words under a row's title: "seit 15:56 · bis ca. 16:20", and "13 Haltestellen" while their names are not known. */
+function rowMeta(r: BoardRowJson, ctx: ViewContext, named: boolean): string {
   return [
     labels.since(r.since, r.status, ctx.now, ctx.lang),
     labels.expectedEnd(r.expectedEnd, r.displayUntil, ctx.now, ctx.lang),
-    r.stopCount > 0 ? appPlural(ctx.lang, 'board_stops', r.stopCount) : null,
+    !named && r.stopCount > 0 ? appPlural(ctx.lang, 'board_stops', r.stopCount) : null,
   ].filter((p): p is string => p != null).join(' · ');
 }
 
 /**
- * One row of the board: badges (or the operator chip), the German headline, since and until when, the number of
- * stops, effect and operator, the severity mark and a left bar in its colour. A single row opens the detail; a row
+ * One row of the board: badges (or the operator chip), the German headline, since and until when, the names
+ * of the stops, effect and operator, the severity mark and a left bar in its colour. A single row opens the detail; a row
  * standing for several lines with the same notice unfolds into its incidents.
  */
 function boardRow(r: BoardRowJson, state: RadarState, ctx: ViewContext): VNode {
   const lang = ctx.lang;
   const folded = r.incidentIds.length > 1;
   const unfolded = folded && ctx.ui[UI_FOLD(r.rowId)] === true;
-  const meta = rowMeta(r, ctx);
+  const stops = stopLabelsOf(ctx.ui).short(r.incidentIds.flatMap((id) => state.incident(id)?.stops ?? []));
+  const meta = rowMeta(r, ctx, stops != null);
   const content: Child[] = [
     h('span', { class: 'row__top' },
       h('span', { class: 'row__badges' }, lineBadges(r.lines, r.operator, lang)),
@@ -238,6 +240,7 @@ function boardRow(r: BoardRowJson, state: RadarState, ctx: ViewContext): VNode {
       severityMark(r.severity, lang, 'lg')),
     h('span', { class: 'row__title', lang: 'de' }, r.title),
     meta ? h('span', { class: 'row__meta tnum' }, meta) : null,
+    stops ? h('span', { class: 'row__stops', lang: 'de' }, stops) : null,
     h('span', { class: 'row__effect' }, `${labels.effectRule(r.effectRule, r.effect, lang)} · ${labels.operator(r.operator, lang)}`),
   ];
   if (!folded) {

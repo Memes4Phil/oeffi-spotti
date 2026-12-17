@@ -22,6 +22,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -85,8 +86,13 @@ fun FeedScreen(reads: IncidentReads, now: Long, contentPadding: PaddingValues, o
     var chip by rememberSaveable { mutableStateOf(FeedChip.ALL) }
     val rows by remember(chip) { reads.feed(chip.filter) }.collectAsStateWithLifecycle(initialValue = null)
     val items = remember(rows, now / 60_000, lang) { rows?.let { FeedItems.build(it, now, lang) } }
+    val listState = rememberLazyListState()
+    // As on the Now screen: laying out the short list of the moment of loading would throw away the restored position.
+    val scrolled = listState.firstVisibleItemIndex > 0 || listState.firstVisibleItemScrollOffset > 0
+    if (scrolled && items == null) return
     LazyColumn(
         Modifier.fillMaxSize(),
+        state = listState,
         contentPadding = PaddingValues(top = contentPadding.calculateTopPadding() + 10.dp, bottom = contentPadding.calculateBottomPadding() + 28.dp),
     ) {
         item(key = "title") {

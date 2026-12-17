@@ -105,6 +105,25 @@ describe('feedItems (FeedPresetsTest)', () => {
     expect(detail(row(now, { type: 'MISSED' }), now, 'de')).toBe('Zwischen zwei Abrufen gemeldet und schon beendet');
     expect(detail(row(now, { type: 'ENDED', catchUp: true }), now, 'de')).toBe('genaue Zeit unbekannt');
   });
+
+  // Wiener Linien titles a lift or escalator with its station only, which reads like trouble on the line.
+  it('a single Wiener Linien lift or escalator says what it is', () => {
+    const both = (r: FeedRow): string[] => [headline(r, 'de'), headline(r, 'en')];
+    for (const type of ['NEW', 'UPDATED', 'ENDED', 'REOPENED'] as const) {
+      expect(both(row(now, { type, kind: 'LIFT', title: 'Simmering', audience: 'QUIET' })))
+        .toEqual(['Aufzug außer Betrieb: Simmering', 'Lift out of service: Simmering']);
+      expect(both(row(now, { type, kind: 'ESCALATOR', title: 'Tscherttegasse', audience: 'QUIET' })))
+        .toEqual(['Rolltreppe außer Betrieb: Tscherttegasse', 'Escalator out of service: Tscherttegasse']);
+    }
+    // ÖBB titles are full sentences already.
+    const sentence = 'Der Lift zu Bahnsteig 9 steht bis Freitag still.';
+    for (const kind of ['LIFT', 'ESCALATOR'] as const) {
+      expect(both(row(now, { kind, title: sentence, audience: 'QUIET', source: 'oebb' }))).toEqual([sentence, sentence]);
+    }
+    // Folded rows and line disruptions keep their words.
+    expect(both(row(now, { kind: 'LIFT', title: null, count: 4 }))).toEqual(['4 Aufzüge', '4 lifts']);
+    expect(both(row(now))).toEqual(['31: Falschparker', '31: Falschparker']);
+  });
 });
 
 describe('feedItems, site additions', () => {

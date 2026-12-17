@@ -2,6 +2,10 @@ package io.github.memes4phil.oeffispotti.poll
 
 import android.content.Context
 import io.github.memes4phil.oeffispotti.BuildConfig
+import io.github.memes4phil.oeffispotti.departures.DepartureTimes
+import io.github.memes4phil.oeffispotti.departures.times.FileStationNumbers
+import io.github.memes4phil.oeffispotti.departures.times.LiveTimes
+import io.github.memes4phil.oeffispotti.departures.times.NoTimes
 import io.github.memes4phil.oeffispotti.core.display.IncidentReads
 import io.github.memes4phil.oeffispotti.core.engine.PollDelta
 import io.github.memes4phil.oeffispotti.core.model.ChangeKind
@@ -13,6 +17,7 @@ import io.github.memes4phil.oeffispotti.evidence.RawRecorder
 import io.github.memes4phil.oeffispotti.store.EngineStore
 import io.github.memes4phil.oeffispotti.store.IncidentRepository
 import io.github.memes4phil.oeffispotti.store.db.AppDb
+import java.io.File
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -35,6 +40,16 @@ object Graph {
     lateinit var repository: IncidentRepository
         private set
 
+    /** Departure times for the departures screen. Before [init], and so in previews, nobody is asked. */
+    var times: DepartureTimes = NoTimes
+        private set
+
+    /** The same object as [times], as the poll loop sees it. */
+    internal lateinit var departures: DepartureWatch
+        private set
+
+    private lateinit var http: GatedHttp
+
     /** Read side for the screens: board, feed, incident detail and source health. */
     val reads: IncidentReads get() = repository
 
@@ -52,10 +67,13 @@ object Graph {
         val gates = Gates.build(PrefsGateStore(prefs("gate")), clock) { key, call ->
             Evidence.http(HttpLine.of(key, call, clock))
         }
-        val http = GatedHttp.okHttp(gates, userAgent(BuildConfig.VERSION_NAME))
+        http = GatedHttp.okHttp(gates, userAgent(BuildConfig.VERSION_NAME))
         val config = OebbConfigSource(http, PrefsOebbConfigStore(prefs("oebb")), onDiff = Evidence::oebbConfig)
         val wl = WlTrafficInfoSource(http)
         val oebb = OebbHimSource(http, clock, config::current)
+        val live = LiveTimes(http, clock, scope, FileStationNumbers(File(app.noBackupFilesDir, "stations.json")), config::current, Probe::online, LiveEvents)
+        times = live
+        departures = live
         // Building the database touches no disk; the first poll (on a background thread) opens it.
         repository = IncidentRepository(
             store = EngineStore(AppDb.open(app)),
@@ -75,6 +93,9 @@ object Graph {
             appVersion = BuildConfig.VERSION_CODE,
         )
     }
+
+    /** One of [Gates], for its times; requests go through [GatedHttp] only. */
+    internal fun gate(key: String): Gate = http.gate(key)
 
     /** Who polls: the watch service, the visible app, or the periodic worker. */
     private fun trigger(): String = when {
@@ -109,7 +130,7 @@ object Graph {
      */
     fun storageBytes(): Long {
         val db = app.getDatabasePath(AppDb.NAME)
-        return listOf("", "-wal", "-shm", "-journal").sumOf { suffix -> java.io.File(db.path + suffix).let { if (it.isFile) it.length() else 0L } }
+        return listOf("", "-wal", "-shm", "-journal").sumOf { suffix -> File(db.path + suffix).let { if (it.isFile) it.length() else 0L } }
     }
 
     private object LiveEvents : PollEvents {

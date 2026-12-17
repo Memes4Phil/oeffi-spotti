@@ -11,6 +11,7 @@ import { fakeState } from '../../test/support/golden';
 import { fakeDocument, fakeEvent } from '../../test/support/fakeDom';
 import { feedView } from '../views/feed';
 import { nowView } from '../views/now';
+import { parseStopLabels, stopLabelsOf, type StopLabels } from './stopLabels';
 import { ACTIVITY_MS, TOAST_MS, startApp, titleOf } from './app';
 
 // ---------- fakes ----------
@@ -127,13 +128,13 @@ afterEach(() => {
   vi.useRealTimers();
 });
 
-function start(o: { hash?: string; settings?: Partial<Settings>; language?: string; onLine?: boolean; clipboard?: boolean | 'fail'; views?: Record<Route['name'], View>; rng?: () => number } = {}) {
+function start(o: { hash?: string; settings?: Partial<Settings>; language?: string; onLine?: boolean; clipboard?: boolean | 'fail'; views?: Record<Route['name'], View>; rng?: () => number; stopLabels?: () => Promise<StopLabels> } = {}) {
   const w = fakeWindow(o);
   const radar = fakeRadar(fakeState(), o.settings);
   const seen = { ctx: null as ViewContext | null, art: [] as ArtChoice[] };
   let n = 0;
   const rng = o.rng ?? (() => ((n++ * 0.37) % 1));
-  const app = startApp({ radar, root: w.root, views: o.views ?? testViews(seen), win: w.win, rng });
+  const app = startApp({ radar, root: w.root, views: o.views ?? testViews(seen), win: w.win, rng, stopLabels: o.stopLabels });
   stops.push(() => app.stop());
   return { ...w, radar, seen, app };
 }
@@ -148,6 +149,17 @@ describe('startApp', () => {
     expect(root.querySelector('nav [aria-current="page"]')?.getAttribute('href')).toBe('#/more');
     expect(doc.documentElement.getAttribute('lang')).toBe('de');
     expect(doc.title).toBe('(7) Öffi-Spotti');
+  });
+
+  it('hands the stop names to the views when they are loaded, and goes on without them', async () => {
+    const labels = parseStopLabels('Am Platz;1');
+    const { seen } = start({ stopLabels: () => Promise.resolve(labels) });
+    expect(stopLabelsOf(seen.ctx!.ui).short([1])).toBe(null);
+    await tick();
+    expect(stopLabelsOf(seen.ctx!.ui).short([1])).toBe('Am Platz');
+    const failed = start({ stopLabels: () => Promise.reject(new Error('offline')) });
+    await tick();
+    expect(failed.root.querySelector('main h1')?.textContent).toBe('Seite now');
   });
 
   it('a route change renders the other view and moves the focus to its h1', async () => {

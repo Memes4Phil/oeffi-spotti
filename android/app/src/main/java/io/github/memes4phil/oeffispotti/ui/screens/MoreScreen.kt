@@ -343,7 +343,7 @@ private fun notificationsAllowed(context: Context): Boolean {
     return granted && enabled
 }
 
-private fun open(context: Context, intent: Intent) {
+internal fun open(context: Context, intent: Intent) {
     try {
         context.startActivity(intent)
     } catch (e: ActivityNotFoundException) {

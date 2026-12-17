@@ -120,7 +120,7 @@ describe('feed on evening-20261212', () => {
     expect(shape(v)).toBe('DEEEVEEEEE');
     expect(textOf(byClass(v, 'feed-visit')[0]!)).toBe('seit deinem letzten Besuch (Sa 21:50)');
     expect(headlines(v)).toEqual([
-      '60: Rettungseinsatz', '95A: Verspätungen', '60: Rettungseinsatz', 'Tscherttegasse', 'Volkstheater',
+      '60: Rettungseinsatz', '95A: Verspätungen', '60: Rettungseinsatz', 'Aufzug außer Betrieb: Tscherttegasse', 'Aufzug außer Betrieb: Volkstheater',
       'Beginn der Wiener-Linien-Aufzeichnung: 54 Meldungen', 'Wiener Linien antwortet wieder.', 'Wiener Linien antwortet nicht mehr.',
     ]);
     const updated = rows(v)[2]!;
@@ -134,6 +134,14 @@ describe('feed on evening-20261212', () => {
     expect(cls(lift)).toContain('feed-row--quiet');
     expect(byClass(lift, 'sev')).toHaveLength(0);
     expect(byClass(lift, 'feed-row__evidence')).toHaveLength(0);
+  });
+
+  it('only an unchanged source title is marked German; a lift row in our own words follows the page language', () => {
+    const state = fakeState({ scenario: 'evening-20261212' });
+    const v = feedView(state, fakeCtx({ now: state.now, lang: 'en' }));
+    const headlineOf = (text: string): VNode => byClass(v, 'feed-row__headline').find((n) => textOf(n) === text)!;
+    expect(headlineOf('Lift out of service: Tscherttegasse').attrs.lang).toBeUndefined();
+    expect(headlineOf('95A: Verspätungen').attrs.lang).toBe('de');
   });
 
   it('no divider on a first visit', () => {

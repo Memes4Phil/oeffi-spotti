@@ -43,6 +43,9 @@ tasks.withType<Test>().configureEach {
     systemProperty("fixtures.dir", fixturesDir)
     // A change in fixtures must run the tests again, not come from the build cache.
     inputs.dir(fixturesDir).withPathSensitivity(PathSensitivity.RELATIVE).withPropertyName("fixtures")
+    // Tests read the string files and the shipped assets directly, so a change there must run them again too.
+    inputs.dir("src/main/res").withPathSensitivity(PathSensitivity.RELATIVE).withPropertyName("res")
+    inputs.dir("src/main/assets").withPathSensitivity(PathSensitivity.RELATIVE).withPropertyName("assets")
 }
 
 // Room writes the schema of every database version here; the files are tracked.

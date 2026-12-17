@@ -5,6 +5,7 @@ import io.github.memes4phil.oeffispotti.core.display.FeedFilter
 import io.github.memes4phil.oeffispotti.core.display.FeedRow
 import io.github.memes4phil.oeffispotti.core.model.FeedType
 import io.github.memes4phil.oeffispotti.core.model.Kind
+import io.github.memes4phil.oeffispotti.core.model.SourceId
 import java.time.LocalDate
 import java.time.ZoneId
 
@@ -64,9 +65,18 @@ object FeedItems {
     /** The time column; null for catch-up rows, whose exact time is unknown. */
     fun time(row: FeedRow, zone: ZoneId = TimeFmt.VIENNA): String? = if (row.catchUp) null else TimeFmt.hm(row.at, zone)
 
-    /** The main line: the source's own title, or what a folded or system row stands for. */
+    /**
+     * The main line: the source's own title, or what a folded or system row stands for. Wiener Linien titles a lift or
+     * escalator with its station only, so the row says what is out of service there.
+     */
     fun headline(row: FeedRow): UiText {
-        row.title?.let { return UiText.raw(it) }
+        row.title?.let {
+            return when {
+                row.source == SourceId.WL && row.kind == Kind.LIFT -> UiText.res(R.string.feed_text_lift, it)
+                row.source == SourceId.WL && row.kind == Kind.ESCALATOR -> UiText.res(R.string.feed_text_escalator, it)
+                else -> UiText.raw(it)
+            }
+        }
         if (row.count > 1) {
             return when (row.kind) {
                 Kind.LIFT -> UiText.Plural(R.plurals.feed_folded_lifts, row.count)

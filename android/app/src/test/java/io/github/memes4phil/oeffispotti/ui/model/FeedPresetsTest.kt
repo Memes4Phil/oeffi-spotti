@@ -150,4 +150,30 @@ class FeedPresetsTest {
         )
         assertNull(FeedItems.detail(row(now), now, Lang.DE))
     }
+
+    /** Wiener Linien titles a lift or escalator with its station only, which reads like trouble on the line. */
+    @Test
+    fun aSingleWienerLinienLiftOrEscalatorSaysWhatItIs() {
+        for (type in listOf(FeedType.NEW, FeedType.UPDATED, FeedType.ENDED, FeedType.REOPENED)) {
+            assertEquals(
+                "Aufzug außer Betrieb: Simmering" to "Lift out of service: Simmering",
+                FeedItems.headline(row(now, type, kind = Kind.LIFT, title = "Simmering", audience = Audience.QUIET)).inBoth(),
+            )
+            assertEquals(
+                "Rolltreppe außer Betrieb: Tscherttegasse" to "Escalator out of service: Tscherttegasse",
+                FeedItems.headline(row(now, type, kind = Kind.ESCALATOR, title = "Tscherttegasse", audience = Audience.QUIET)).inBoth(),
+            )
+        }
+        // ÖBB titles are full sentences already.
+        val sentence = "Der Lift zu Bahnsteig 9 steht bis Freitag still."
+        for (kind in listOf(Kind.LIFT, Kind.ESCALATOR)) {
+            assertEquals(
+                sentence to sentence,
+                FeedItems.headline(row(now, kind = kind, title = sentence, audience = Audience.QUIET, source = SourceId.OEBB)).inBoth(),
+            )
+        }
+        // Folded rows and line disruptions keep their words.
+        assertEquals("4 Aufzüge" to "4 lifts", FeedItems.headline(row(now, kind = Kind.LIFT, title = null, count = 4)).inBoth())
+        assertEquals("31: Falschparker" to "31: Falschparker", FeedItems.headline(row(now)).inBoth())
+    }
 }

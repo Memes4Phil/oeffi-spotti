@@ -255,6 +255,181 @@ class RateGateTest {
         assertEquals(15 * min, r.nextUp - r.endUp)
     }
 
+    // --- two services behind one gate -----------------------------------------------------------
+
+    @Test
+    fun theSuccessOfOneServiceKeepsTheLadderOfTheOther() = runTest {
+        val clock = clock()
+        val gates = Gates.build(MemGateStore(), clock)
+        val list = gates.getValue(Gates.WL)
+        val departures = gates.getValue(Gates.WL_DEPARTURES)
+        val refused = Outcome.Refused("http_403", 403)
+        for (pause in listOf(5 * min, 10 * min, 15 * min, 15 * min)) {
+            assertEquals(pause, list.once(clock, refused).let { it.nextUp - it.endUp })
+            departures.once(clock, Outcome.Ok(Unit)).let {
+                assertEquals(0, it.fails)
+                assertEquals(15 * sec, it.nextUp - it.endUp)
+            }
+        }
+        // Silence of the other service has steps of its own.
+        assertEquals(30 * sec, departures.once(clock, Outcome.Failed("ConnectException")).let { it.nextUp - it.endUp })
+        // Its own success is what resets it.
+        list.once(clock, Outcome.Ok(Unit))
+        assertEquals(5 * min, list.once(clock, refused).let { it.nextUp - it.endUp })
+    }
+
+    @Test
+    fun refusalsOfBothCountTogether() = runTest {
+        val clock = clock()
+        val gates = Gates.build(MemGateStore(), clock)
+        val refused = Outcome.Refused("http_403", 403)
+        // Everything is refused: the pauses grow as fast as for a single service.
+        val pauses = listOf(Gates.WL_DEPARTURES, Gates.WL, Gates.WL_DEPARTURES, Gates.WL).map { key ->
+            gates.getValue(key).once(clock, refused).let { it.nextUp - it.endUp }
+        }
+        assertEquals(listOf(5 * min, 10 * min, 15 * min, 15 * min), pauses)
+    }
+
+    @Test
+    fun theyShareTheSpacingAndThePauses() = runTest {
+        val clock = clock()
+        val gates = Gates.build(MemGateStore(), clock)
+        val spans = Collections.synchronizedList(ArrayList<LongArray>())
+        List(10) { i ->
+            launch {
+                gates.getValue(if (i % 2 == 0) Gates.WL else Gates.WL_DEPARTURES).call(longWait) {
+                    val s = clock.elapsed()
+                    delay(700L * i)
+                    spans += longArrayOf(s, clock.elapsed())
+                    Outcome.Ok(Unit)
+                }
+            }
+        }.joinAll()
+        spans.sortBy { it[0] }
+        for ((a, b) in spans.zipWithNext()) assertTrue("${b[0] - a[1]} ms", b[0] - a[1] >= 15 * sec)
+
+        gates.getValue(Gates.WL).once(clock, Outcome.Refused("http_403"))
+        var ran = false
+        val r = gates.getValue(Gates.WL_DEPARTURES).call(20 * sec) { ran = true; Outcome.Ok(Unit) }
+        assertFalse(ran)
+        assertEquals(5 * min, (r.outcome as Outcome.Skipped).waitMs)
+    }
+
+    @Test
+    fun theLadderOfAServiceSurvivesARestart() = runTest {
+        val clock = clock()
+        val store = MemGateStore()
+        val refused = Outcome.Refused("http_403")
+        val first = Gates.build(store, clock)
+        repeat(2) {
+            first.getValue(Gates.WL).once(clock, refused)
+            first.getValue(Gates.WL_DEPARTURES).once(clock, Outcome.Ok(Unit))
+        }
+        val second = Gates.build(store, clock)
+        assertEquals(2, second.getValue(Gates.WL).failures)
+        assertEquals(0, second.getValue(Gates.WL_DEPARTURES).failures)
+        assertEquals(15 * min, second.getValue(Gates.WL).once(clock, refused).let { it.nextUp - it.endUp })
+    }
+
+    @Test
+    fun aStampWithoutServicesCountsForBoth() = runTest {
+        val clock = clock()
+        for (key in listOf(Gates.WL, Gates.WL_DEPARTURES)) {
+            val store = MemGateStore()
+            val now = clock.elapsed()
+            store.map[Gates.WL] = GateStamp(1, now + 7 * min, clock.wall() + 7 * min, fails = 2)
+            val gate = Gates.build(store, clock).getValue(key)
+            assertEquals(now + 7 * min, gate.nextAllowedUp)
+            assertEquals(15 * min, gate.once(clock, Outcome.Refused("http_403")).let { it.nextUp - it.endUp })
+        }
+    }
+
+    @Test
+    fun theGateKnowsWhenEachServiceWasAskedLast() = runTest {
+        val clock = clock()
+        val gates = Gates.build(MemGateStore(), clock)
+        val list = gates.getValue(Gates.WL)
+        val departures = gates.getValue(Gates.WL_DEPARTURES)
+        assertEquals(null, list.lastStartUp)
+        list.once(clock, Outcome.Failed("ConnectException"))
+        val asked = list.lastStartUp
+        assertEquals(15 * sec, asked)
+        assertEquals(null, list.lastOkUp)
+        departures.once(clock, Outcome.Ok(Unit))
+        assertEquals(asked, list.lastStartUp)
+        assertEquals(clock.elapsed(), list.lastOkUp)
+        // Cut off half way: that was no poll.
+        val job = launch { list.call<Unit>(longWait) { awaitCancellation() } }
+        advanceTimeBy(20 * sec)
+        assertTrue(list.lastStartUp!! > asked!!)
+        job.cancel()
+        job.join()
+        assertEquals(asked, list.lastStartUp)
+    }
+
+    // --- a slow disk ----------------------------------------------------------------------------
+
+    /** The first write takes 400 ms, the others 5 ms: the requests themselves keep their distance all the same. */
+    @Test
+    fun aSlowDiskDoesNotBringTwoCallsCloser() = runTest {
+        for ((key, gap) in listOf(Gates.OEBB_HIM to 60 * sec, Gates.OEBB_BOARD to 60 * sec, Gates.OEBB_GEO to 60 * sec, Gates.WL to 15 * sec)) {
+            val clock = clock()
+            val writes = ArrayDeque(listOf(400L))
+            val mem = MemGateStore()
+            mem.map[key] = GateStamp(1, 0, 0, 0)
+            val gate = Gates.build(
+                object : GateStore by mem {
+                    override fun commit(key: String, stamp: GateStamp): Boolean {
+                        clock.elapsedOffset += writes.removeFirstOrNull() ?: 5
+                        return mem.commit(key, stamp)
+                    }
+                },
+                clock,
+            ).getValue(key)
+            val calls = ArrayList<LongArray>()
+            repeat(3) {
+                writes.clear()
+                if (it == 0) writes += 400L
+                gate.call(longWait) {
+                    val s = clock.elapsed()
+                    delay(300)
+                    calls += longArrayOf(s, clock.elapsed())
+                    Outcome.Ok(Unit)
+                }
+            }
+            for ((a, b) in calls.zipWithNext()) {
+                val distance = b[0] - if (key == Gates.WL) a[1] else a[0]
+                assertTrue("$key: only $distance ms", distance >= gap)
+            }
+        }
+    }
+
+    /** The stamp on the disk was made before the write: the call must end by the time that stamp assumes. */
+    @Test
+    fun aSlowWriteShortensTheCallAndNotThePause() = runTest {
+        val clock = clock()
+        val mem = MemGateStore()
+        mem.map[Gates.WL] = GateStamp(1, 0, 0, 0)
+        var slow = 3 * sec
+        val store = object : GateStore by mem {
+            override fun commit(key: String, stamp: GateStamp): Boolean {
+                if (key == Gates.WL) {
+                    clock.elapsedOffset += slow
+                    slow = 0
+                }
+                return mem.commit(key, stamp)
+            }
+        }
+        val job = launch { Gates.build(store, clock).getValue(Gates.WL).call<Unit>(0) { awaitCancellation() } }
+        advanceTimeBy(1)
+        val stamp = mem.map.getValue(Gates.WL).nextElapsed
+        advanceTimeBy(60 * sec)
+        assertTrue(job.isCompleted)
+        // Cut off at 12 s and not at 15 s; a process that died meanwhile would have waited until 27 s.
+        assertEquals(12 * sec + 15 * sec, stamp)
+        assertEquals(12 * sec + 30 * sec, mem.map.getValue(Gates.WL).nextElapsed)
+    }
+
     @Test
     fun failingStoreSkipsTheCallInsteadOfSendingUnrecorded() = runTest {
         val clock = clock()

@@ -31,7 +31,7 @@ object Board {
 
     /**
      * @param open the incidents to show. Resolved incidents and incidents with scope ELSEWHERE are left
-     * out without being counted
+     * out without being counted, and so are those of [goneAfterPause]
      * @param hiddenCount the number of stored open incidents that are hidden (scope ELSEWHERE)
      * @param stationNames ÖBB station id to name, for the station groups
      */
@@ -44,7 +44,7 @@ object Board {
         rules: Rules = Rules.V1,
     ): BoardModel {
         // Sort: severity descending, then stated start descending (unknown last), then id.
-        val bySection = open.sortedWith(INCIDENT_ORDER).groupBy { section(it, now, rules) }
+        val bySection = open.filterNot { goneAfterPause(it, rules) }.sortedWith(INCIDENT_ORDER).groupBy { section(it, now, rules) }
         val sections = SectionId.entries.map { id ->
             val incidents = bySection[id].orEmpty()
             if (id == SectionId.FACILITIES) {
@@ -61,6 +61,16 @@ object Board {
             hiddenCount = hiddenCount,
             allFresh = SourceId.entries.all { id -> health.firstOrNull { it.source == id }?.let { fresh(it, now, rules) } ?: false },
         )
+    }
+
+    /**
+     * The engine ends a part only at the second good answer without it. That bridges a short dropout, but after a
+     * pause the first answer would show what ended hours ago as current. So an incident is left out when the newest
+     * good answer lists none of its open parts and each was last seen longer ago than the freshness limit.
+     */
+    private fun goneAfterPause(incident: Incident, rules: Rules): Boolean {
+        val live = incident.parts.filter { it.open }
+        return live.isNotEmpty() && live.all { part -> part.firstAbsent?.let { it - part.lastSeen > rules.boardFreshMs } ?: false }
     }
 
     /** The section of an incident; null when it is shown nowhere (resolved, or outside Vienna). */
@@ -117,6 +127,7 @@ object Board {
         } else {
             first.title
         }
+        val stops = group.flatMap { it.stops }.distinct().sorted()
         return BoardRow(
             rowId = first.id,
             incidentIds = group.map { it.id },
@@ -132,7 +143,8 @@ object Board {
             since = group.mapNotNull { it.times.statedStart }.minOrNull(),
             expectedEnd = first.expectedEnd,
             displayUntil = group.mapNotNull { it.displayUntil }.maxOrNull(),
-            stopCount = group.flatMap { it.stops }.distinct().size,
+            stopCount = stops.size,
+            stops = stops,
             firstSeenKind = first.firstSeenDetail.kind,
         )
     }

@@ -25,6 +25,7 @@ import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
@@ -45,6 +46,7 @@ import io.github.memes4phil.oeffispotti.ui.art.ArtStyleSetting
 import io.github.memes4phil.oeffispotti.ui.components.AppIcons
 import io.github.memes4phil.oeffispotti.ui.components.text
 import io.github.memes4phil.oeffispotti.ui.model.UiText
+import io.github.memes4phil.oeffispotti.ui.screens.DeparturesScreen
 import io.github.memes4phil.oeffispotti.ui.screens.DetailScreen
 import io.github.memes4phil.oeffispotti.ui.screens.FeedScreen
 import io.github.memes4phil.oeffispotti.ui.screens.MoreScreen
@@ -56,8 +58,9 @@ import androidx.lifecycle.repeatOnLifecycle
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 
-/** The three destinations of the bottom bar. */
+/** The four destinations of the bottom bar. The first one is the start screen. */
 enum class Tab(val label: Int, val icon: () -> ImageVector) {
+    DEPARTURES(R.string.nav_departures, { AppIcons.Departures }),
     NOW(R.string.nav_now, { AppIcons.Now }),
     FEED(R.string.nav_feed, { AppIcons.Feed }),
     MORE(R.string.nav_more, { AppIcons.More }),
@@ -120,18 +123,20 @@ internal fun statusBarScrimColor(p: Palette): Color = p.background
  * returns to the start screen.
  */
 @Composable
-fun AppRoot(reads: IncidentReads, actions: AppActions) {
+fun AppRoot(reads: IncidentReads, departures: DeparturesSources, departuresState: DeparturesState, actions: AppActions) {
     val p = LocalPalette.current
-    var tab by rememberSaveable { mutableStateOf(Tab.NOW) }
+    var tab by rememberSaveable { mutableStateOf(Tab.DEPARTURES) }
     val stack = rememberSaveable(saver = listSaver(save = { it.toList() }, restore = { mutableStateListOf(*it.toTypedArray()) })) {
         mutableStateListOf<String>()
     }
     val now = rememberNow()
     val moreList = rememberLazyListState()
+    val departuresShown = tab == Tab.DEPARTURES && stack.isEmpty()
+    SideEffect { departuresState.shown = departuresShown }
     val openIncident: (String) -> Unit = { id -> if (stack.lastOrNull() != id) stack.add(id) }
 
     BackHandler(enabled = stack.isNotEmpty()) { stack.removeAt(stack.lastIndex) }
-    BackHandler(enabled = stack.isEmpty() && tab != Tab.NOW) { tab = Tab.NOW }
+    BackHandler(enabled = stack.isEmpty() && tab != Tab.DEPARTURES) { tab = Tab.DEPARTURES }
 
     Scaffold(
         containerColor = p.background,
@@ -168,6 +173,15 @@ fun AppRoot(reads: IncidentReads, actions: AppActions) {
                 AnimatedContent(targetState = tab, transitionSpec = { fadeIn(tween(180)) togetherWith fadeOut(tween(140)) }, label = "tab") { t ->
                     saved.SaveableStateProvider(t.name) {
                         when (t) {
+                            Tab.DEPARTURES -> DeparturesScreen(
+                                reads = reads,
+                                sources = departures,
+                                state = departuresState,
+                                now = now,
+                                visible = departuresShown,
+                                contentPadding = padding,
+                                openIncident = openIncident,
+                            )
                             Tab.NOW -> NowScreen(
                                 reads = reads,
                                 now = now,

@@ -26,7 +26,7 @@ export const kit = defineStrings({
     'catchUp.snapshot': 'Lücke im Snapshot-Job, {1} bis {2}',
     // Banners (5.2), at most one, by priority
     'banner.jobStopped': 'Der Snapshot-Job für Wiener Linien hat seit {1} nichts aufgezeichnet.',
-    'banner.jobStoppedFix': 'GitHub schaltet geplante Workflows nach 60 Tagen ohne Aktivität im Repository ab. Auf der Workflow-Seite „Enable workflow“ wählen.',
+    'banner.jobStoppedFix': 'GitHub startet den geplanten Job oft erst nach Stunden. Aktuelle Störungen zeigt die App. Bleibt es tagelang so, ist der Job vielleicht abgeschaltet:',
     'banner.workflowLink': 'Workflow-Seite öffnen',
     'banner.loadFailed': 'Der Wiener-Linien-Snapshot ist nicht ladbar ({1}). ÖBB läuft weiter, die App ist nicht betroffen.',
     'banner.schema': 'Die Daten haben ein neueres Format. Bitte die Seite neu laden.',
@@ -64,7 +64,7 @@ export const kit = defineStrings({
     'ago.days': '{1} days ago',
     'catchUp.snapshot': 'Gap in the snapshot job, {1} to {2}',
     'banner.jobStopped': 'The Wiener Linien snapshot job has recorded nothing since {1}.',
-    'banner.jobStoppedFix': 'GitHub turns scheduled workflows off after 60 days without activity in the repository. Choose "Enable workflow" on the workflow page.',
+    'banner.jobStoppedFix': 'GitHub often starts the scheduled job hours late. The app shows current disruptions. If this goes on for days, the job may be switched off:',
     'banner.workflowLink': 'Open the workflow page',
     'banner.loadFailed': 'The Wiener Linien snapshot cannot be loaded ({1}). ÖBB carries on, the app is not affected.',
     'banner.schema': 'The data has a newer format. Please reload the page.',

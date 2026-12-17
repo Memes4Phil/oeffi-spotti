@@ -3,6 +3,7 @@
 import { sha } from './engine.mjs';
 
 export const SECTIONS = ['NOW', 'PLANNED', 'FACILITIES', 'LONG_RUNNING'];
+const FRESH_MS = 150_000; // a source is fresh while its last good answer is not older than this
 const SEV = { INFO: 1, WARNING: 2, SEVERE: 3 };
 const cmp = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
 
@@ -21,6 +22,14 @@ export function boardOrder(a, b) {
 }
 
 const openParts = (i) => i.parts.filter((p) => p.open).sort((a, b) => cmp(a.key, b.key) || a.firstSeen - b.firstSeen);
+
+// The reducer ends a part only at the second good answer without it. After a pause the first answer would show what
+// ended long ago as current, so an incident is left out when the newest good answer lists none of its open parts and
+// each was last seen longer ago than the freshness limit.
+function goneAfterPause(i) {
+  const ps = openParts(i);
+  return ps.length > 0 && ps.every((p) => p.firstAbsent != null && p.firstAbsent - p.lastSeen > FRESH_MS);
+}
 
 // fold key: incidents whose open parts are all display texts fold when their sets of text hashes are equal
 function foldKey(i) {
@@ -54,7 +63,7 @@ function stationOf(i) {
 export function buildBoard(incidents, asOf) {
   const open = incidents.filter((i) => i.status !== 'RESOLVED');
   const hiddenCount = open.filter((i) => i.scope === 'ELSEWHERE').length;
-  const shown = open.filter((i) => i.scope !== 'ELSEWHERE');
+  const shown = open.filter((i) => i.scope !== 'ELSEWHERE' && !goneAfterPause(i));
   const sections = SECTIONS.map((id) => {
     const list = shown.filter((i) => sectionOf(i) === id).sort(boardOrder);
     if (id === 'FACILITIES') {

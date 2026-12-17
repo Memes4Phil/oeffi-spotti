@@ -45,6 +45,14 @@ object SourceFreshness {
     fun all(health: List<SourceHealth>, now: Long, rules: Rules = Rules.V1): Map<SourceId, Freshness> =
         SourceId.entries.associateWith { id -> health.firstOrNull { it.source == id }?.let { of(it, now, rules) } ?: Freshness.NO_DATA_YET }
 
+    /**
+     * The time the whole board stands for: the older of the last good answers. The board itself is built again after
+     * every poll, also when nothing was sent, so its own time says nothing about the data. Null until every source
+     * has answered once.
+     */
+    fun asOf(health: List<SourceHealth>): Long? =
+        SourceId.entries.minOf { id -> health.firstOrNull { it.source == id }?.lastOkAt ?: 0 }.takeIf { it > 0 }
+
     /** The state word of a source: "aktuell", "keine aktuellen Daten", "abgelehnt (http_403)" and so on. */
     fun state(f: Freshness, h: SourceHealth?): UiText = when (f) {
         Freshness.FRESH -> UiText.res(R.string.health_fresh)

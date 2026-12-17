@@ -24,6 +24,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -38,6 +39,7 @@ import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.mapSaver
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -89,8 +91,10 @@ import io.github.memes4phil.oeffispotti.ui.model.Freshness
 import io.github.memes4phil.oeffispotti.ui.model.Labels
 import io.github.memes4phil.oeffispotti.ui.model.RefreshWait
 import io.github.memes4phil.oeffispotti.ui.model.SourceFreshness
+import io.github.memes4phil.oeffispotti.ui.model.StopLabels
 import io.github.memes4phil.oeffispotti.ui.model.TimeFmt
 import io.github.memes4phil.oeffispotti.ui.model.UiText
+import io.github.memes4phil.oeffispotti.ui.rememberStopLabels
 import kotlin.random.Random
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
@@ -112,6 +116,12 @@ internal fun SectionId.gradient(): List<Color> = when (this) {
 
 /** Lifts and long-running works are folded until opened. */
 private fun SectionId.openByDefault(): Boolean = this == SectionId.NOW || this == SectionId.PLANNED
+
+/** What the user opened or closed (sections, stations, folded rows), kept across tab switches and activity recreation. */
+private val OpenSaver = mapSaver(
+    save = { it.toMap() },
+    restore = { saved -> mutableStateMapOf<String, Boolean>().apply { for ((key, value) in saved) put(key, value as Boolean) } },
+)
 
 /**
  * Aktuell / Now: header art, source health, the honest all-clear or no-data notice, the affected lines, and the
@@ -137,11 +147,13 @@ fun NowScreen(
 
     var header by remember(artStyle) { mutableStateOf(ArtPicker.pick(ArtPicker.HEADER, artStyle, Random.Default)) }
     val allClearArt = remember(artStyle) { ArtChoice(ArtSubject.ALL_CLEAR, ArtPicker.style(artStyle, Random.Default)) }
-    val open = remember { mutableStateMapOf<String, Boolean>() }
+    val open = rememberSaveable(saver = OpenSaver) { mutableStateMapOf<String, Boolean>() }
+    val stopLabels = rememberStopLabels()
     val scope = rememberCoroutineScope()
     var refreshing by remember { mutableStateOf(false) }
     var waits by remember { mutableStateOf(emptyList<Pair<SourceId, Long>>()) }
     val pullState = rememberPullToRefreshState()
+    val list = rememberLazyListState()
     val top = contentPadding.calculateTopPadding()
 
     PullToRefreshBox(
@@ -169,12 +181,17 @@ fun NowScreen(
             )
         },
     ) {
+        // Back on this tab the board takes a moment to load. Laying out the short list of that moment would throw away
+        // the restored position, so a list that was scrolled is drawn only once it is whole.
+        val scrolled = list.firstVisibleItemIndex > 0 || list.firstVisibleItemScrollOffset > 0
+        if (scrolled && (board == null || health == null)) return@PullToRefreshBox
         LazyColumn(
             Modifier.fillMaxSize(),
+            state = list,
             contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = top + 10.dp, bottom = contentPadding.calculateBottomPadding() + 28.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
-            item(key = "top") { TopLine(board?.asOf, now) }
+            item(key = "top") { TopLine(SourceFreshness.asOf(health.orEmpty()), now) }
             item(key = "art") {
                 ArtCard(header, onTap = { header = ArtPicker.pick(ArtPicker.HEADER, artStyle, Random.Default, avoid = header) })
             }
@@ -219,7 +236,7 @@ fun NowScreen(
                             StationCard(group, reads, now, open, openIncident)
                         }
                     } else {
-                        items(section.rows, key = { "row-${it.rowId}" }) { row -> IncidentRow(row, now, reads, open, openIncident) }
+                        items(section.rows, key = { "row-${it.rowId}" }) { row -> IncidentRow(row, now, reads, stopLabels, open, openIncident) }
                     }
                     if (section.rows.isEmpty() && section.stations.isEmpty() && section.id != SectionId.NOW) {
                         item(key = "empty-$key") { EmptyLine() }
@@ -427,12 +444,12 @@ private fun AffectedLines(board: BoardModel, openIncident: (String) -> Unit) {
 }
 
 /**
- * One row of the board: line badges, the German headline from the source, since when and until when, the number of
- * stops, the effect and the operator, and the severity mark. A row standing for several lines with the same notice
+ * One row of the board: line badges, the German headline from the source, since when and until when, the names
+ * of the stops (their number while no name is known), the effect and the operator, and the severity mark. A row standing for several lines with the same notice
  * unfolds into its incidents.
  */
 @Composable
-private fun IncidentRow(row: BoardRow, now: Long, reads: IncidentReads, open: MutableMap<String, Boolean>, openIncident: (String) -> Unit) {
+private fun IncidentRow(row: BoardRow, now: Long, reads: IncidentReads, stopLabels: StopLabels, open: MutableMap<String, Boolean>, openIncident: (String) -> Unit) {
     val p = LocalPalette.current
     val lang = rememberLang()
     val folded = row.incidentIds.size > 1
@@ -467,14 +484,16 @@ private fun IncidentRow(row: BoardRow, now: Long, reads: IncidentReads, open: Mu
                 SeverityMark(row.severity, size = 17.dp)
             }
             Text(row.title, style = MaterialTheme.typography.titleSmall, color = p.text, maxLines = 3, overflow = TextOverflow.Ellipsis)
+            val stops = stopLabels.short(row.stops)
             val meta = listOfNotNull(
                 Labels.since(row.since, row.status, now, lang),
                 Labels.expectedEnd(row.expectedEnd, row.displayUntil, now, lang),
-                if (row.stopCount > 0) UiText.Plural(R.plurals.board_stops, row.stopCount) else null,
+                if (stops == null && row.stopCount > 0) UiText.Plural(R.plurals.board_stops, row.stopCount) else null,
             )
             if (meta.isNotEmpty()) {
                 Text(UiText.Joined(meta, " · ").text(), style = MaterialTheme.typography.bodySmall.merge(Tabular), color = p.textMuted)
             }
+            if (stops != null) Text(stops, style = MaterialTheme.typography.bodySmall, color = p.text)
             Text(
                 UiText.dots(Labels.effectRule(row.effectRule, row.effect), Labels.operator(row.operator)).text(),
                 style = MaterialTheme.typography.bodySmall,
